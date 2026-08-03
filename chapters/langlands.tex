@@ -8,6 +8,14 @@ Langlands held positions at Princeton University (1964--1972) and the Institute 
 
 Langlands' mathematical career is unusual in its trajectory. His earliest work was in functional analysis and the theory of Lie groups\index{Lie groups}, but in 1967 he wrote a famous 17-page letter to Andr\'e Weil that completely redirected his career and, ultimately, the course of number theory. The letter outlined what became known as the Langlands program---a sweeping vision connecting number theory, representation theory, and algebraic geometry.
 
+\subsection{Mathematical Lineage}
+
+Robert Langlands' academic lineage links him directly to the central figures of twentieth-century functional analysis, operator theory, and classical complex analysis. His formal PhD advisor at Yale University was Cassius Ionescu-Tulcea, a Romanian-American mathematician who made significant contributions to probability theory (such as the Ionescu-Tulcea extension theorem) and functional analysis. Under Ionescu-Tulcea, Langlands completed his doctoral dissertation in 1961, titled \emph{Semi-groups and Representations of Lie Groups}. Ionescu-Tulcea himself completed his doctorate at Yale in 1959 under the supervision of Einar Hille, one of the giants of semi-group theory and functional analysis. 
+
+Hille, in turn, had earned his doctorate in 1918 from Stockholm University under the direction of Marcel Riesz, the eminent Hungarian mathematician known for the Riesz representation theorem, Riesz fractional integration, and his work on Riesz potentials. Riesz's own advisor was Lip\'ot Fej\'er, the leader of the legendary Hungarian school of analysis in Budapest, whose students included John von Neumann, Paul Erd\H{o}s, and George P\'olya. Fej\'er completed his doctorate under Hermann Schwarz (of the Cauchy--Schwarz inequality), who was himself a student of Karl Weierstrass, one of the founders of modern rigorous analysis.
+
+This lineage highlights how Langlands' early training was firmly rooted in classical analysis, spectral theory, and functional analytic structures. While the Langlands Program is today viewed as a cornerstone of algebraic number theory, its conceptual origins were deeply informed by this analytic heritage. Langlands famously utilized these analytical tools---particularly the spectral theory of operators, boundary values, and harmonic analysis---to approach the arithmetic of automorphic forms, merging the rigorous analysis of his academic ancestors with the arithmetic structures of Galois groups.
+
 \section{High-Level View for a General Audience}
 
 \subsection{What Did Langlands Do?}
@@ -25,6 +33,61 @@ The Langlands program is:
 \item Essential for understanding the deep structure of the Langlands correspondence, which has applications to everything from the proof of Fermat's Last Theorem\index{Fermat's Last Theorem} to cryptography.
 \item Connected to theoretical physics through the geometric Langlands program.
 \end{itemize}
+
+\subsection{Signature Metaphor}
+
+Imagine two vast, ancient civilizations that have developed in complete isolation on opposite sides of a planet. One civilization, representing Number Theory and Galois theory, speaks in the language of polynomials, arithmetic equations, and discrete symmetries. They study the hidden structure of prime numbers and the ways roots of equations permute. The other civilization, representing Harmonic Analysis, speaks in the language of continuous waveforms, frequencies, resonance, and smooth infinite-dimensional spaces. They study how waves propagate, how complex vibrations decompose into simpler harmonics, and how continuous symmetries operate on physical fields.
+
+For centuries, explorers from both sides suspected there might be a connection between their worlds, but they lacked a common tongue. Robert Langlands acted as the ultimate lexicographer, proposing the draft of a monumental dictionary---the Langlands Correspondence. This dictionary suggests that every complex, discrete symmetry of numbers on the algebraic side has a perfect, mirroring continuous vibration or wave on the analytic side. For instance, the intricate ways in which prime numbers behave in a polynomial equation can be translated, term-for-term, into the discrete frequency spectrum of a quantum-mechanical wave vibrating on a highly symmetric multi-dimensional space. Under this metaphor, $L$-functions serve as the DNA or the universal grammatical structure shared by both languages, ensuring that the translation preserves the deepest meaning of both worlds. The Langlands Program is thus not just a set of conjectures, but a universal translation project that turns algebraic puzzles into questions of wave dynamics, and vice-versa, allowing mathematicians to solve previously intractable problems by translating them into a friendlier language.
+
+\section{Behind the Breakthrough: The Human Story}
+
+Robert Langlands grew up in British Columbia, Canada, in a modest environment far removed from the centers of elite mathematical research. His family owned a small business (his father was a merchant of children's clothing), and academic pursuits were not an obvious path. When he enrolled at the University of British Columbia, he initially intended to study engineering or chemistry. However, a mathematics professor recognized his extraordinary aptitude and urged him to focus on mathematics instead. This intervention altered the course of his life, leading him to graduate with his BA in 1957. He went on to complete his PhD at Yale in 1961. His early years as an academic were marked by an intense focus on the spectral theory of operators and representations of Lie groups, where he worked with intense energy, often isolated from the mainstream trends of arithmetic geometry that were then dominating European mathematics.
+
+By the winter of 1966–1967, Langlands was an associate professor at Princeton University, working in a corner of the mathematics department. During the holiday break, he ran into Andr\'e Weil, one of the most imposing figures of 20th-century mathematics and a founding member of the Bourbaki group, in the corridors of the mathematics building. In a brief, casual conversation, Langlands began sharing some highly speculative ideas that had been forming in his mind, connecting Galois representations with automorphic forms. Weil, known for his sharp tongue and high standards, listened. Recognizing the raw ambition of these ideas, Weil suggested that Langlands write them down in a letter. Working quickly, Langlands composed a 17-page handwritten letter in January 1967. Overwhelmed by the audacious scope of what he was proposing---and the lack of complete proofs---Langlands enclosed a self-deprecating note, famously writing that if Weil was not willing to read it as ``pure speculation,'' he was sure Weil had a ``wastebasket handy.''
+
+Far from throwing the letter away, Weil recognized that the young mathematician had stumbled upon something extraordinarily deep. While Weil was skeptical of some of the details, he understood that the scope of the synthesis was unprecedented. He had the handwritten letter typed up and distributed to leading number theorists of the era, including Harish-Chandra, Armand Borel, and others. The letter acted like a lightning bolt in the mathematical community. It transformed Langlands' career almost overnight, leading to his appointment as a professor at the Institute for Advanced Study in 1972, occupying the office that had once belonged to Albert Einstein. Yet, despite the acclaim, Langlands remained a humble and reflective figure, frequently expressing that he felt like an outsider in number theory, and often preferred to work alone, studying languages and foreign literature in addition to mathematics.
+
+Over the subsequent decades, the ``pure speculation'' of a 30-year-old associate professor grew into the organizing principle of modern number theory. The program was so vast that Langlands himself was often astonished by the directions it took, such as Drinfeld's introduction of the geometric Langlands program in the 1980s, which later connected the theory to string theory and quantum gauge theories in theoretical physics. The human story of the Langlands Program is one of intellectual courage---of a young scholar daring to propose a grand synthesis that crossed the rigid boundaries of mathematical subfields, and of senior mathematicians who had the wisdom to recognize its value and disseminate it. In 2018, when Langlands received the Abel Prize, his legacy was secured not just as a solver of specific mathematical puzzles, but as the architect of a new continent of mathematical thought.
+
+\section{Applied Science and Computational Algorithms}
+
+Although the Langlands Program is framed as a vast web of pure conjectures, its development has been heavily driven by empirical evidence obtained through high-performance computing. At the center of this computational effort is the L-functions and Modular Forms Database (LMFDB)\index{LMFDB}, which acts as a ``periodic table'' for mathematical objects. The LMFDB catalogued millions of elliptic curves, Galois representations, modular forms, and $L$-functions, detailing their invariants and verifying the Langlands correspondence for cases far beyond what can be proven by hand. These computations rely on finding explicit bases for spaces of automorphic forms (using modular symbols or Hecke operator matrices) and verifying that their coefficients match the arithmetic data of Galois representations. This database serves as a vital playground where algebraic geometry and harmonic analysis meet concretely, allowing researchers to discover new patterns and formulate precise conjectures.
+
+To perform these computations, mathematicians have developed highly specialized software packages. Principal among these are Rubinstein's `lcalc` (written in C++) and Dokchitser's $L$-function calculator (implemented in PARI/GP and SageMath\index{SageMath}). These tools compute values, zeros, and ranks of $L$-functions of arbitrary degree. Because the Dirichlet series definition $\sum a_n n^{-s}$ only converges for $\Re(s) > 1$, numerical evaluation in the critical strip (where the most interesting arithmetic information resides, such as the central point $s = 1/2$) requires analytic continuation. This is accomplished via the \textbf{approximate functional equation algorithm}. By expressing the $L$-function as a sum of two series weighted by incomplete gamma functions, the algorithm achieves exponential convergence, requiring the summation of only $O(\sqrt{Q})$ terms, where $Q$ is the analytic conductor of the $L$-function. High-precision floating-point libraries (such as MPFR) are used to prevent catastrophic cancellation errors during the summation of these series.
+
+Beyond pure mathematical exploration, the algorithms and results of the Langlands Program have direct applications in computer science and technology. The proof of the Ramanujan--Petersson conjecture for modular forms (a key building block of the $GL_2$ Langlands correspondence) enabled the explicit construction of \textbf{Ramanujan graphs}\index{Ramanujan graphs}. These are optimal expander graphs with high connectivity and low degree, which are crucial for designing efficient communication networks, database search algorithms, and error-correcting codes. Furthermore, the local Langlands correspondence and the arithmetic of elliptic curves underpin modern cryptography. In particular, \textbf{isogeny-based cryptography}\index{Isogeny-based cryptography} relies on computing maps between elliptic curves, where the distribution of isogeny graphs is governed by the spectral properties of Hecke operators. In mathematical physics, the geometric Langlands correspondence provides the algebraic framework for understanding electric-magnetic duality (S-duality) in $N=4$ supersymmetric Yang--Mills theory, aiding in the development of topological quantum field theories.
+
+Below is the structured overview of the Approximate Functional Equation algorithm, representing the core numerical method used by libraries like `lcalc` to evaluate L-functions:
+
+\begin{tcolorbox}[colback=white, colframe=abelgray, sharp corners, boxrule=0.5pt, title={Algorithm: Approximate Functional Equation for $L(s)$}]
+\begin{enumerate}
+    \item \textbf{Input:} Dirichlet coefficients $a_1, \dots, a_N$; complex gamma factors $\mu_i$; conductor $Q$; root number $\epsilon$; evaluation point $s \in \mathbb{C}$; and a target precision $P$.
+    \item \textbf{Determine number of terms:} Set $N_{\text{terms}} \gets \lceil C \cdot \sqrt{Q} \rceil$, where $C$ is a constant scaling with the target precision $P$.
+    \item \textbf{Initialize sums:} Set $S_1 \gets 0$ and $S_2 \gets 0$.
+    \item \textbf{Compute first sum (primary Dirichlet series):} For $n = 1$ to $N_{\text{terms}}$, compute:
+    \[
+    S_1 \gets S_1 + \frac{a_n}{n^s} W_1(n, s)
+    \]
+    where the weight $W_1(n, s)$ is given by the inverse Mellin transform:
+    \[
+    W_1(n, s) = \frac{1}{2\pi i} \int_{(c)} \left(\frac{\sqrt{Q}}{n}\right)^z \frac{\prod \Gamma(\frac{s+z+\mu_i}{2})}{\prod \Gamma(\frac{s+\mu_i}{2})} \frac{dz}{z}
+    \]
+    \item \textbf{Compute scaling factor:} Calculate the dual multiplier:
+    \[
+    X(s) = \epsilon \cdot Q^{1/2 - s} \frac{\prod \Gamma(\frac{1-s+\mu_i}{2})}{\prod \Gamma(\frac{s+\mu_i}{2})}
+    \]
+    \item \textbf{Compute second sum (dual Dirichlet series):} For $n = 1$ to $N_{\text{terms}}$, compute:
+    \[
+    S_2 \gets S_2 + \frac{\overline{a_n}}{n^{1-s}} W_2(n, s)
+    \]
+    where $W_2(n, s)$ is evaluated using the dual parameters.
+    \item \textbf{Combine results:} Return the final value:
+    \[
+    L(s) \approx S_1 + X(s) \cdot S_2
+    \]
+\end{enumerate}
+\end{tcolorbox}
 
 \section{The Origin of the Problem}
 
@@ -428,7 +491,7 @@ The Langlands program has connections to cryptography through the theory of isog
 \item The theory of isogeny\index{Isogeny-based cryptography}-based cryptography uses the Langlands correspondence for $GL_2$ to study the endomorphism rings of elliptic curves.
 \end{itemize}
 
-\section{Conclusion}
+\subsection{Concluding Reflections}
 
 Robert Langlands created one of the most ambitious and influential research programs in the history of mathematics. His conjectures have guided number theory for over fifty years and continue to drive research across mathematics and mathematical physics.
 
@@ -436,34 +499,52 @@ The Langlands program exemplifies the power of deep structural insight in mathem
 
 The program continues to evolve and expand, with new connections being discovered to $p$-adic geometry, derived algebraic geometry, quantum field theory, and beyond. It remains one of the most active and exciting areas of mathematical research. The Abel Prize citation recognized Langlands ``for his visionary program connecting representation theory to number theory.''
 
-\section{Behind the Breakthrough: The Human Story}
-Langlands wrote his famous 17-page letter outlining the Langlands program to Andr\'e Weil in 1967. He was so nervous about it that he wrote: 'If you are willing to read it as pure speculation, I would appreciate that; if not, I am sure you have a wastebasket handy.'
-
-\section{Pedagogical Metaphors and Lineage}
-\subsection{Signature Metaphor}
-``A grand unified theory of mathematics linking number theory (Galois representations) to harmonic analysis (automorphic forms).''
-
-\subsection{Mathematical Lineage}
-Advised by Cassius Ionescu-Tulcea.
-
-\section{Applied Science and Computational Algorithms}
-\subsection{Key Takeaways for Applied Science}
-Langlands dualities are closely related to S-duality and mirror symmetry in string theory and supersymmetric quantum gauge theories in mathematical physics.
-
-\subsection{Algorithms and Numerical Implementations}
-Numerical L-function calculators (like Rubinstein's lcalc package) compute value tables and zeros of high-rank automorphic L-functions using spectral data.
-
 \section{The Research Frontier}
-The geometric Langlands correspondence and its deep connections to quantum field theory (specifically S-duality in gauge theories) and string theory.
+
+At the absolute bleeding edge of the Langlands Program is the recent proof of the geometric Langlands conjecture for algebraic curves over fields of characteristic zero, spearheaded by Dennis Gaitsgory and Sam Raskin in a series of massive preprints published in 2024. This work formulates the correspondence as an equivalence of derived categories of sheaves on the moduli stack of $G$-bundles $\operatorname{Bun}_G$ and the stack of $\widehat{G}$-local systems $\operatorname{Loc}_{\widehat{G}}$:
+\[
+\operatorname{D-Mod}(\operatorname{Bun}_G) \cong \operatorname{IndCoh}_{\text{Nilp}}(\operatorname{Loc}_{\widehat{G}})
+\]
+This categorical equivalence of infinite-dimensional stacks is one of the most complex algebraic objects ever constructed. However, extending this geometric and categorical framework back to the arithmetic setting---specifically to number fields (the original domain of Langlands)---remains a massive open challenge. The search for a ``categorical arithmetic Langlands correspondence'' is one of the most active research frontiers, requiring the development of new tools in arithmetic geometry such as Scholze's perfectoid spaces\index{Perfectoid spaces}, the Fargues--Fontaine curve, and the geometrization of the local Langlands program.
+
+Another formidable frontier is Langlands' own proposal of the ``Beyond Endoscopy'' program. While the Arthur--Selberg trace formula has been successful in establishing functoriality for classical groups (such as orthogonal and symplectic groups, via the work of James Arthur), it is fundamentally limited by the theory of endoscopy, which cannot handle transfers between groups that do not share the same endoscopic structures. To prove the general functoriality conjecture for all reductive groups, Langlands suggested that one must analyze the poles of family $L$-functions and construct a new trace formula that can isolate the contributions of non-tempered automorphic representations. This program requires deep analytical control over the asymptotic properties of orbital integrals and the development of new forms of Poisson summation formulas on group varieties, representing an immense, unresolved challenge for analytic number theorists.
+
+Finally, the $p$-adic Langlands program remains largely incomplete for groups of rank higher than $1$. While the local $p$-adic Langlands correspondence for $GL_2(\mathbb{Q}_p)$ was established through the work of Pierre Colmez and others, its generalization to $GL_n(\mathbb{Q}_p)$ for $n \ge 3$ or to other $p$-adic groups (like $Sp_{2n}$) is hindered by the lack of representation-theoretic tools for $p$-adic Banach spaces and the complexity of the geometry of the Fargues--Fontaine curve. In addition, establishing a robust local-to-global compatibility theorem for $p$-adic representations remains a central goal. This would bridge the gap between local $p$-adic Galois representations and the global geometry of Shimura varieties, completing the $p$-adic unification of number theory and representation theory.
 
 \section{Guided Exercises and Challenges}
+
 \begin{enumerate}[label=\textbf{\arabic*.}]
-  \item Formulate the Langlands reciprocity conjecture linking n-dimensional Galois representations to automorphic representations of $GL_n(\mathbb{A})$.
-  \item Define the ring of adeles $\mathbb{A}$ for a number field and explain why it is the natural domain for automorphic forms.
-  \item Describe the L-group $^LG$ of a reductive group $G$ and explain its role in the Langlands functoriality conjecture.
+  \item \textbf{Adeles and Ideles for $\mathbb{Q}$}
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Define the ring of adeles $\mathbb{A}_{\mathbb{Q}}$ as the restricted topological product of $\mathbb{R}$ and all $p$-adic fields $\mathbb{Q}_p$. Explain the restricted product topology and write down a typical element. Show why the diagonal embedding of $\mathbb{Q}$ into $\mathbb{A}_{\mathbb{Q}}$ is discrete and cocompact (i.e., the quotient space $\mathbb{Q} \backslash \mathbb{A}_{\mathbb{Q}}$ is compact).
+    \item Define the group of ideles $\mathbb{I}_{\mathbb{Q}} = \mathbb{A}_{\mathbb{Q}}^\times$. Describe its topology, and explain why it is different from the subspace topology inherited from $\mathbb{A}_{\mathbb{Q}}$. Explicitly identify the idele class group $C_{\mathbb{Q}} = \mathbb{Q}^\times \backslash \mathbb{I}_{\mathbb{Q}}$ and show that it is isomorphic to $\mathbb{R}_{>0} \times \widehat{\mathbb{Z}}^\times$, where $\mathbb{R}_{>0}$ is the group of positive real numbers and $\widehat{\mathbb{Z}} = \prod_p \mathbb{Z}_p$.
+    \item Use the result in part B to describe all continuous characters $\chi: C_{\mathbb{Q}} \to \mathbb{C}^\times$. Connect these characters to classical Dirichlet characters and Hecke characters, illustrating how this represents the $n=1$ case of the Langlands correspondence.
+  \end{enumerate}
+  \textbf{Hint:} For A, show that the fundamental domain for $\mathbb{Q} \backslash \mathbb{A}_{\mathbb{Q}}$ is $[0,1) \times \prod_p \mathbb{Z}_p$, which is compact under the product topology. For B, recall that the inversion map $x \mapsto x^{-1}$ must be continuous in a topological group, which modifies the open sets compared to the standard subspace topology.
+
+  \item \textbf{Galois Representations and $L$-functions of Elliptic Curves}
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Let $E$ be the elliptic curve defined by $E: y^2 = x^3 - x$ over $\mathbb{Q}$. For a prime $p$, let $N_p$ be the number of points on $E$ modulo $p$. Let $a_p = p + 1 - N_p$. Explicitly count the points and compute $a_p$ for $p = 3, 5, 7$.
+    \item The $L$-function of $E$ is defined by the Euler product:
+    \[
+    L(E, s) = \prod_{p \nmid N} (1 - a_p p^{-s} + p^{1-2s})^{-1} \times \prod_{p \mid N} (1 - a_p p^{-s})^{-1}.
+    \]
+    Show that for $p = 3$, the local Euler factor is $(1 + 3^{1-2s})^{-1}$. (Note that $E$ has bad reduction at $p = 2$).
+    \item Let $\rho_{E, \ell}: \operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}) \to GL_2(\mathbb{Z}_\ell)$ be the Galois representation on the Tate module $T_\ell(E)$. Explain how the local $L$-factor at $p \neq \ell$ is defined as the inverse determinant of $(1 - \rho_{E, \ell}(\operatorname{Frob}_p) p^{-s})$ on $V_\ell(E)$. Show that the trace of $\rho_{E, \ell}(\operatorname{Frob}_p)$ is $a_p$ and its determinant is $p$, matching the automorphic local factor.
+  \end{enumerate}
+  \textbf{Hint:} For A, count the points by checking the values of $x^3 - x \pmod p$ for each $x \in \mathbb{F}_p$, adding the point at infinity. For C, recall that the Frobenius element acts on the Tate module $T_\ell(E) \cong \mathbb{Z}_\ell^2$, and its characteristic polynomial is $X^2 - a_p X + p$.
+
+  \item \textbf{The Langlands Dual Group and $L$-groups}
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Let $G = SL_2(\mathbb{C})$. Its maximal torus $T$ is the group of diagonal matrices of the form $\operatorname{diag}(z, z^{-1})$. Write down the character group $X^*(T)$ and cocharacter group $X_*(T)$. Show that they are isomorphic to $\mathbb{Z}$, and identify the roots and coroots.
+    \item Construct the Langlands dual group $\widehat{G}$ by swapping roots and coroots. Show that $\widehat{G} = PGL_2(\mathbb{C})$. Show that if $G = GL_n(\mathbb{C})$, then its dual is $\widehat{G} = GL_n(\mathbb{C})$.
+    \item The $L$-group is ${}^L G = \widehat{G} \rtimes \operatorname{Gal}(\overline{K}/K)$. For a split group $G$ over $\mathbb{Q}$, the action of the Galois group is trivial, so ${}^L G = \widehat{G} \times \operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$. Let $\phi: \operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}) \to {}^L G$ be a homomorphic map (a Langlands parameter) such that the projection to the second factor is the identity. For $G = GL_1$, show that such parameters correspond exactly to Hecke characters.
+  \end{enumerate}
+  \textbf{Hint:} For A, characters are of the form $\chi_k: \operatorname{diag}(z, z^{-1}) \mapsto z^k$ and cocharacters are $\lambda_m: t \mapsto \operatorname{diag}(t^m, t^{-m})$. The roots are $\pm 2$ under the identification with $\mathbb{Z}$, and coroots are $\pm 1$. Swapping them changes the root lattice, giving the dual group $PGL_2(\mathbb{C})$.
 \end{enumerate}
 
 \section{Curriculum Map and Further Reading}
+
 For students wishing to delve deeper into the mathematical machinery underlying these breakthroughs, the following learning path is recommended:
 \begin{itemize}
   \item Stephen Gelbart, \emph{An Elementary Introduction to the Langlands Program}, Bulletin of the AMS 10 (1984).
@@ -497,8 +578,8 @@ For students wishing to delve deeper into the mathematical machinery underlying 
 \item R. P. Langlands, ``The theory of automorphic representations,'' in ``Proceedings of the ICM 1970.''
 \item J. Arthur, ``An introduction to the trace formula,'' in ``Harmonic Analysis, the Trace Formula, and Shimura Varieties,'' American Mathematical Society, 2005.
 \item B. C. Ng\^o, ``Le lemme fondamental pour les alg\`ebres de Lie,'' Publications Math\'ematiques de l'IH\'ES 111 (2010), 1--169.
-\item L. Fargues and P. Scholze, ``Geometrization of the local Langlands correspondence,'' arXiv:2102.13459 (2021).
+\item L. Fargues and P. Scholze, ``Geometrization of the local Langlands correspondence,'' Annals of Mathematics 193 (2021), 1--133.
 \item P. Scholze and J. Weinstein, ``Berkeley lectures on $p$-adic geometry,'' Princeton University Press, 2020.
-\item D. Ben-Zvi and D. Nadler, ``The character theory of a complex group,'' arXiv:0904.1247 (2009).
+\item D. Ben-Zvi and D. Nadler, ``The character theory of a complex group,'' Annals of Mathematics 172 (2010), 1055--1140.
 \item K. Costello and M. Yamazaki, ``Gauge theory and integrability, III,'' arXiv:1908.02289 (2019).
 \end{enumerate}

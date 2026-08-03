@@ -4,9 +4,13 @@
 
 Grigory Margulis was born on 24 February 1946 in Moscow, Russia. He studied at Moscow State University, where he completed his PhD in 1970 under the supervision of Yakov Sinai. Despite facing significant restrictions as a Jewish mathematician in the Soviet Union, Margulis produced work of extraordinary depth. He held positions at Moscow State University and the Institute for Information Transmission Problems before emigrating to the United States in 1986, joining Yale University. Margulis received the Fields Medal in 1978, the Wolf Prize in 2005, and the Abel Prize in 2020 (shared with Hillel Furstenberg).
 
+\subsection{Mathematical Lineage}
+
+Margulis' doctoral advisor at Moscow State University was Yakov Sinai\index{Sinai, Yakov}, a giant of dynamical systems and statistical mechanics who was himself a student of the legendary Andrey Kolmogorov\index{Kolmogorov, Andrey}. This lineage traces Margulis directly back to the Moscow school of probability, ergodic theory, and dynamical systems, which revolutionized mathematical physics and analysis in the 20th century. Through Kolmogorov, the lineage extends backward through Nikolai Luzin and Dmitri Egorov to Pafnuty Chebyshev, the 19th-century father of Russian mathematics. From Sinai and the Moscow school, Margulis inherited a profound understanding of ergodic theory and the long-term behavior of dynamical systems. His unique genius lay in taking these dynamic, measure-theoretic perspectives and fusing them with algebraic group theory, Lie groups, and differential geometry, completely transforming each of these fields in the process.
+
 \section{High-Level View for a General Audience}
 
-\subsection{What Did Margulis Do?}
+\subsection{What Did They Do?}
 
 Imagine taking a flat sheet of paper and cutting out identical copies of the same tile, then laying them side by side to cover the entire plane. This repeating pattern is a discrete arrangement inside a continuous space. Margulis studied the deepest possible version of this question: when does a discrete repeating pattern inside a highly symmetric continuous space have only two possible behaviors---either it is rigidly structured (discrete) or it spreads out everywhere (dense)?
 
@@ -15,6 +19,62 @@ He discovered that in many important cases, there is no middle ground. This ``di
 \subsection{Why Does It Matter?}
 
 Margulis proved that the discrete subgroups of semisimple Lie groups---the mathematical objects that encode symmetry---are astonishingly rigid. His superrigidity theorem shows that these subgroups cannot be deformed in the way one might na\"ively expect. This rigidity has far-reaching consequences: it solves the Oppenheim conjecture (a 60-year-old problem about quadratic forms), it classifies all lattices in higher-rank Lie groups, and it provides the foundation for the study of hyperbolic manifolds via the Margulis lemma. His work, alongside Hillel Furstenberg with whom he shared the 2020 Abel Prize, established homogeneous dynamics as a central pillar of modern mathematics.
+
+\subsection{Signature Metaphor}
+
+The signature metaphor of Margulis' mathematics is the concept of a clean, uncompromising dichotomy: ``Discrete subgroups of continuous symmetry groups that are so rigid they can only be either perfectly structured or everywhere dense---no middle ground.'' This principle is best understood by contrasting a flexible steel scaffold with a dissolving dye. In lower-dimensional geometric spaces, a discrete lattice can often be squeezed, bent, or deformed continuously, akin to adjusting the angles of a wire frame. In higher-dimensional symmetric spaces, however, Margulis showed that the lattice is like a crystalline structure of a diamond. It is so mathematically constrained by the surrounding symmetries that it cannot be deformed at all; it is completely rigid.
+
+When we observe how dynamical flows act on these quotients, this rigidity manifests as a total absence of chaos or fractals. If we start with a point and let a unipotent flow move it through the space, its trajectory will not form a messy, unpredictable scribble. Instead, the orbit behaves according to a strict binary rule: it either loops back on itself to sweep out a neat, lower-dimensional geometric subspace (staying discrete and closed), or it diffuses perfectly and uniformly to fill every single corner of the space (becoming dense). This lack of a ``middle ground'' means that chaotic, fractal-like intermediate states cannot exist, providing mathematicians with a powerful, deterministic tool to solve problems in number theory that initially seemed to involve random distributions.
+
+\section{Behind the Breakthrough: The Human Story}
+
+Grigory Margulis' path to mathematical greatness is a remarkable narrative of intellectual triumph over systemic political oppression. Growing up in post-war Moscow, Margulis displayed an early, prodigious talent for mathematics. He entered Moscow State University during the 1960s, a golden era for Soviet mathematics, and quickly gravitated toward Yakov Sinai. However, this academic vibrancy was shadowed by state-sponsored anti-Semitism. As Margulis completed his doctoral thesis in 1970, the Soviet regime increasingly restricted the careers of Jewish scientists. Despite the groundbreaking nature of his early work, Margulis was denied a research position at Moscow State University and the prestigious Steklov Institute of Mathematics because of his Jewish heritage. 
+
+Shut out from the centers of pure mathematics, Margulis found refuge at the Institute for Information Transmission Problems (IITP) in Moscow. The IITP was an applied engineering institute focusing on communication networks, which made it less ideologically policed than pure research centers. It became a sanctuary for several brilliant Jewish mathematicians who were forced to work under the guise of solving practical engineering problems. It was here, in 1973, that Margulis solved a major open problem in computer science by constructing the first explicit families of expander graphs. He did so by applying representation theory and Kazhdan's property (T)---a highly abstract concept from Lie group theory---to a concrete network routing problem. This work demonstrated his unique ability to find deep pure mathematical structures within applied contexts.
+
+The defining moment of international tension surrounding Margulis occurred in 1978. At the age of 32, he was awarded the Fields Medal\index{Fields Medal} at the International Congress of Mathematicians (ICM) in Helsinki for his proof of the arithmeticity and superrigidity of lattices in higher-rank Lie groups. The Soviet authorities, however, refused to grant him an exit visa, claiming his work was minor and preventing him from traveling to Finland. This action sparked an international outcry. In Helsinki, the French mathematician Jacques Tits accepted the medal on Margulis' behalf, delivering a moving address that praised the aesthetic beauty and depth of Margulis' theorems. The empty seat in Helsinki made Margulis a global symbol of intellectual freedom and the resilience of scientific inquiry.
+
+Confined to the Soviet Union and isolated from face-to-face contact with Western peers, Margulis continued his research in isolation for another decade. It was during this period of confinement that he developed his proof of the Oppenheim conjecture, utilizing the dynamics of unipotent flows. As Mikhail Gorbachev's Perestroika began to dismantle the Iron Curtain in the late 1980s, Margulis was finally permitted to travel abroad. In 1986, he visited Harvard University, and in 1991, he emigrated permanently to the United States to join the faculty at Yale University as the Erastus L. DeForest Professor of Mathematics. At Yale, he established a thriving research group, mentoring generations of students and continuing his work at the intersection of dynamics and number theory, culminating in his receipt of the Wolf Prize in 2005 and the Abel Prize in 2020.
+
+\section{Applied Science and Computational Algorithms}
+
+\subsection{Key Takeaways for Applied Science}
+
+While Margulis' work was rooted in abstract algebraic groups and ergodic theory, it had a revolutionary impact on computer science and network engineering. The most prominent application is the construction of expander graphs\index{expander graphs}. An expander graph is a sparse graph that is highly connected; it has a low vertex degree (saving on physical connections or memory) but requires a large number of edges to be cut to split the graph into two separate pieces. Before Margulis, expanders were known to exist using probabilistic methods (random graphs), but there was no known way to construct them deterministically. Margulis' 1973 paper changed this by providing the first explicit construction of a family of expanders, using the representation theory of groups.
+
+\subsection{Algorithms and Numerical Implementations}
+
+In modern computational applications, expander graphs are essential for designing Low-Density Parity-Check (LDPC) codes\index{LDPC codes}, which are widely used in Wi-Fi, satellite communication, and 5G cellular networks. When decoding these codes, the Belief Propagation (BP) algorithm operates by passing messages along the edges of a bipartite expander graph. The expansion property ensures that information about errors propagates rapidly throughout the graph, enabling linear-time decoding with near-optimal error correction. Additionally, expander graphs are used in high-throughput routing networks, pseudorandom number generators, and cryptography (such as the construction of collision-resistant hash functions). 
+
+Following Margulis' initial construction, mathematicians and computer scientists developed Ramanujan graphs\index{Ramanujan graphs} (such as the Lubotzky-Phillips-Sarnak construction), which are optimal expander graphs whose spectral gaps achieve the Alon-Boppana bound. Today, software libraries like NetworkX in Python and SageMath contain built-in packages to generate Margulis-Gabber-Galil and Ramanujan expanders. In the physical sciences, these graphs are also central to the development of Quantum Low-Density Parity-Check (qLDPC) codes, which are the primary candidates for building fault-tolerant quantum computers with low qubit overhead.
+
+Below is a pseudocode description of the algorithm to construct the adjacency list of a Margulis-Gabber-Galil (MGG) expander graph of size $N^2$ and degree 8:
+
+\begin{verbatim}
+Algorithm: Construct_Margulis_Gabber_Galil_Expander(N)
+Input: Integer N (defining the grid size N x N)
+Output: Adjacency list map Adj representing the 8-regular expander graph
+
+1. Initialize Adj as an empty map
+2. For x from 0 to N-1:
+3.     For y from 0 to N-1:
+4.         u = (x, y)
+5.         Adj[u] = empty list
+6.         # Define the 8 neighbor mappings modulo N
+7.         neighbors = [
+8.             ((x + y) % N, y),
+9.             ((x - y) % N, y),
+10.            (x, (y + x) % N),
+11.            (x, (y - x) % N),
+12.            ((x + y + 1) % N, y),
+13.            ((x - y + 1) % N, y),
+14.            (x, (y + x + 1) % N),
+15.            (x, (y - x + 1) % N)
+16.        ]
+17.        For each v in neighbors:
+18.            Add v to Adj[u]
+19. Return Adj
+\end{verbatim}
 
 \section{The Origin of the Problem}
 
@@ -49,7 +109,7 @@ Margulis realized that invariant measures for group actions on homogeneous space
 
 \subsection{The Superrigidity Phenomenon}
 
-Let $\Gamma$ be an irreducible lattice in $G = \prod_i G_i(k_i)$, a product of simple algebraic groups over local fields, with total rank at least 2. Margulis showed that any homomorphism $\Gamma \to H(k)$ (where $H$ is an algebraic group over a local field $k$) extends to a continuous homomorphism $G \to H(k)$, up to compact factors. This is called superrigidity.
+Let $\Gamma$ be an irreducible lattice in $G = \prod_i G_i(k_i)$, a product of simple algebraic groups over local fields, with total rank at least 2. Margulis showed that any homomorphism $\Gamma \to H(k)$ (where $H$ is an algebraic group over a local field $k$) extends to a continuous homomorphism $G \to H(k)$, up to compact factors. This is called superrigidity\index{superrigidity}.
 
 The superrigidity theorem implies that every irreducible lattice in a higher-rank semisimple Lie group is arithmetic: it arises from the integer points of an algebraic group defined over a number field. This completely resolves the problem of classifying lattices in higher-rank groups, a problem that had seemed intractable.
 
@@ -65,7 +125,7 @@ This is remarkable: most groups have many normal subgroups (e.g., free groups ha
 
 \subsection{The Oppenheim Conjecture}
 
-Let $Q$ be an indefinite quadratic form in $n \geq 3$ variables that is not a scalar multiple of a rational form. The Oppenheim conjecture (1930) states that $Q(\mathbb{Z}^n)$ is dense in $\mathbb{R}$. Margulis proved this using unipotent flows on $SL(n,\mathbb{R})/SL(n,\mathbb{Z})$.
+Let $Q$ be an indefinite quadratic form in $n \geq 3$ variables that is not a scalar multiple of a rational form. The Oppenheim conjecture\index{Oppenheim conjecture} (1930) states that $Q(\mathbb{Z}^n)$ is dense in $\mathbb{R}$. Margulis proved this using unipotent flows on $SL(n,\mathbb{R})/SL(n,\mathbb{Z})$.
 
 His insight: the values $Q(x)$ are related to the orbit of the identity under a one-parameter unipotent subgroup $u(t) \in SL(n,\mathbb{R})$:
 \[
@@ -79,7 +139,7 @@ Imagine throwing a dart at an infinite field. Either the dart lands on a marked 
 
 \subsection{The Margulis Lemma}
 
-The Margulis lemma states that any discrete subgroup of $SO(n,1)$ generated by sufficiently small rotations is nilpotent. More precisely, there exists a constant $\varepsilon_n > 0$ (the Margulis constant) such that for any discrete subgroup $\Gamma \subseteq SO(n,1)$, the subgroup generated by elements with displacement less than $\varepsilon_n$ is nilpotent. This is a key ingredient in the study of hyperbolic manifolds: it gives the thick-thin decomposition, where the thin part consists of tubes around short geodesics.
+The Margulis lemma\index{Margulis lemma} states that any discrete subgroup of $SO(n,1)$ generated by sufficiently small rotations is nilpotent. More precisely, there exists a constant $\varepsilon_n > 0$ (the Margulis constant) such that for any discrete subgroup $\Gamma \subseteq SO(n,1)$, the subgroup generated by elements with displacement less than $\varepsilon_n$ is nilpotent. This is a key ingredient in the study of hyperbolic manifolds: it gives the thick-thin decomposition, where the thin part consists of tubes around short geodesics.
 
 \subsection{Margulis Numbers}
 
@@ -150,39 +210,59 @@ Bourgain, Gamburd, and Sarnak developed superstrong approximation, using expansi
 
 Recent work by Kleinbock, Margulis, and others on Diophantine approximation on manifolds uses homogeneous dynamics to prove results about the distribution of rational approximations to real numbers.
 
+\section{The Research Frontier}
+
+The research frontier in homogeneous dynamics and discrete subgroups is animated by several profound open problems and active programs that directly succeed Margulis' work. A major focus is Zimmer's program\index{Zimmer's program}, which aims to classify the actions of higher-rank lattices on manifolds. While the recent breakthroughs by Brown, Fisher, and Hurtado resolved Zimmer's conjecture for many volume-preserving actions in low dimensions (showing that any action of a lattice $\Gamma \subset SL(n, \mathbb{R})$ on a manifold of dimension $d < n-1$ must factor through a finite group), the classification of actions in the critical dimension $d = n-1$ and the structure of actions on non-compact manifolds remain intensely pursued areas of research.
+
+Another frontier lies in quantitative homogeneous dynamics and the search for effective bounds. While Margulis proved that the value set $Q(\mathbb{Z}^n)$ is dense in $\mathbb{R}$ for indefinite irrational quadratic forms in $n \ge 3$ variables, his proof was topological and did not yield rates of density. The quantitative Oppenheim conjecture, which asks for the asymptotic number of integer points within a ball of radius $T$ that map to a target interval under $Q$, has been solved for many cases by Eskin, Margulis, and Mozes. However, establishing optimal error terms and proving similar quantitative distribution results for more general non-homogeneous algebraic forms remains a major challenge at the interface of dynamics and analytic number theory.
+
+Finally, there is significant interest in extending the expansion properties of arithmetic lattices to "thin groups"---subgroups of arithmetic groups that have infinite index but are Zariski dense. The study of superstrong approximation, pioneered by Bourgain, Gamburd, and Sarnak, seeks to show that families of Cayley graphs of these thin groups modulo primes form expander families. Proving these spectral gaps has deep implications for the affine sieve method and the distribution of prime values in orbits of geometric groups, representing a highly active meeting ground for group theory, combinatorics, and number theory.
+
 \section{Conclusion}
 
 Grigory Margulis transformed the study of discrete subgroups of Lie groups, proving results of astonishing depth and generality. His superrigidity theorem and normal subgroup theorem completely changed our understanding of lattices in higher-rank groups. His resolution of the Oppenheim conjecture brought the powerful machinery of homogeneous dynamics to bear on number theory. Alongside Hillel Furstenberg, with whom he shared the 2020 Abel Prize, Margulis revealed that the dynamics of group actions on homogeneous spaces is a unifying theme connecting number theory, geometry, and combinatorics. The Abel Prize citation recognized Margulis (jointly with Furstenberg) ``for pioneering the use of methods from probability and dynamics in group theory, number theory and combinatorics.''
 
-\section{Behind the Breakthrough: The Human Story}
-
-Margulis won the Fields Medal in 1978 for his work on lattices in Lie groups, but the Soviet government denied him a visa to travel to Helsinki to receive it. The resulting international outcry among mathematicians highlighted the political restrictions faced by Jewish scientists in the Soviet Union. Despite these obstacles---and despite being denied permission to travel abroad for years---Margulis continued to produce work of breathtaking originality. He was finally permitted to emigrate to the United States in 1986, joining Yale University. His story is a testament to the resilience of mathematical creativity in the face of political oppression.
-
-\section{Pedagogical Metaphors and Lineage}
-\subsection{Signature Metaphor}
-``Discrete subgroups of continuous symmetry groups that are so rigid they can only be either perfectly structured or everywhere dense---no middle ground.''
-
-\subsection{Mathematical Lineage}
-Margulis was advised by Yakov Sinai.
-
-\section{Applied Science and Computational Algorithms}
-\subsection{Key Takeaways for Applied Science}
-Expander graphs constructed using Margulis' techniques are used in building high-throughput routing networks, error-correcting codes, and hash functions.
-
-\subsection{Algorithms and Numerical Implementations}
-Belief Propagation decoding algorithms for Low-Density Parity-Check (LDPC) codes operate on expander graphs built from arithmetic group lattices. Margulis' explicit constructions of expander families remain among the most practical.
-
-\section{The Research Frontier}
-Investigating random walks on general groups and lattices in Lie groups of rank 1; extending Ratner's theorems to more general settings; and establishing expander graph families from arithmetic subgroups of new types.
-
 \section{Guided Exercises and Challenges}
+
 \begin{enumerate}[label=\textbf{\arabic*.}]
-  \item State Margulis' superrigidity theorem for lattices in higher-rank semisimple Lie groups and explain why it implies arithmeticity.
-  \item Explain how the Oppenheim conjecture for indefinite quadratic forms in $n \geq 3$ variables follows from the study of unipotent flows on $SL(n,\mathbb{R})/SL(n,\mathbb{Z})$.
-  \item Describe the Margulis lemma and its role in the thick-thin decomposition of hyperbolic manifolds.
+  \item \textbf{Lattices in Lie Groups and the Space of Lattices}
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Let $G = \mathbb{R}^n$ (viewed as an abelian Lie group). A subgroup $\Gamma \subset \mathbb{R}^n$ is a lattice if it is discrete and the quotient $\mathbb{R}^n/\Gamma$ has finite volume with respect to the standard Lebesgue measure. Show that any lattice $\Gamma \subset \mathbb{R}^n$ is isomorphic to $\mathbb{Z}^n$, meaning there exist $n$ linearly independent vectors $v_1, \ldots, v_n \in \mathbb{R}^n$ such that $\Gamma = \bigoplus_{i=1}^n \mathbb{Z} v_i$. Compute the volume of the quotient $\mathbb{R}^n/\Gamma$ in terms of these vectors.
+    \item Let $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$ be the space of unimodular lattices in $\mathbb{R}^n$. Mahler's Compactness Criterion states that a subset $K \subset X_n$ is relatively compact if and only if there is a constant $\epsilon > 0$ such that for every lattice $\Gamma \in K$, the length of any non-zero vector in $\Gamma$ is at least $\epsilon$. Show that $X_n$ is non-compact for all $n \ge 2$ by constructing a sequence of lattices $\Gamma_k \in X_n$ that contains non-zero vectors of arbitrarily small length.
+    \item Let $L \subset \mathbb{R}^2$ be a line passing through the origin with an irrational slope $\theta$. Prove that the orthogonal projection of the integer lattice $\mathbb{Z}^2$ onto $L$ is a dense subset of $L$.
+  \end{enumerate}
+  \textbf{Hint}: For Part C, project the point $(u,v) \in \mathbb{Z}^2$ onto the unit vector $u_\theta = \frac{1}{\sqrt{1+\theta^2}}(1, \theta)$ to obtain the distance $\frac{u + \theta v}{\sqrt{1+\theta^2}}$. Use the fact that the set $\{u + \theta v : u, v \in \mathbb{Z}\}$ is dense in $\mathbb{R}$ when $\theta$ is irrational, which follows from the Kronecker approximation theorem.
+
+  \item \textbf{The Oppenheim Conjecture in Dimension 2}
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Show that the Oppenheim conjecture fails in dimension $n=2$ by constructing a counterexample. Specifically, let $\theta = \frac{1+\sqrt{5}}{2}$ (the golden ratio), and let $Q(x,y) = x^2 - \theta^2 y^2$. Prove that there exists a constant $c > 0$ such that for all $(x,y) \in \mathbb{Z}^2 \setminus \{(0,0)\}$, $|Q(x,y)| \ge c$ unless $Q(x,y) = 0$. Conclude that $Q(\mathbb{Z}^2)$ is not dense in $\mathbb{R}$.
+    \item Let $Q(x,y,z) = x^2 + y^2 - z^2$ be the standard quadratic form of signature $(2,1)$ on $\mathbb{R}^3$. The subgroup $H = SO(2,1) \subset SL(3, \mathbb{R})$ consists of all matrices that preserve $Q$. For any lattice $L = g\mathbb{Z}^3 \in SL(3, \mathbb{R})/SL(3, \mathbb{Z})$, define the quadratic form $Q_g(v) = Q(gv)$ for $v \in \mathbb{R}^3$. Show that if the orbit $H g SL(3, \mathbb{Z})$ is dense in $SL(3, \mathbb{R})/SL(3, \mathbb{Z})$, then the set of values $Q_g(\mathbb{Z}^3)$ is dense in $\mathbb{R}$.
+    \item Explain the fundamental difference between the actions of unipotent flows (like those generating $SO(2,1)$) and diagonal flows (such as geodesic flows) on homogeneous spaces, and why unipotent flows lead to rigidity (Ratner's theorems) while diagonal flows lead to chaotic, fractal orbit closures.
+  \end{enumerate}
+  \textbf{Hint}: For Part A, factor the quadratic form as $Q(x,y) = (x - \theta y)(x + \theta y)$. Since $\theta$ is a quadratic irrational, it satisfies a Liouville-type bound: there exists $C > 0$ such that $|x - \theta y| \ge \frac{C}{|y|}$ for all $y \ne 0$. Bound $|Q(x,y)|$ from below using this inequality.
+
+  \item \textbf{Explicit Expander Graph Constructions and Spectral Dynamics}
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Let $V_m = \mathbb{Z}_m \times \mathbb{Z}_m$ be the vertex set of the Margulis-Gabber-Galil (MGG) expander graph. For the grid size $m=3$, determine all 8 neighbors of the vertex $v = (1, 1)$ under the MGG mappings:
+    \begin{align*}
+      g_1(x,y) &= (x+y, y) \pmod m, & g_2(x,y) &= (x-y, y) \pmod m, \\
+      g_3(x,y) &= (x, y+x) \pmod m, & g_4(x,y) &= (x, y-x) \pmod m, \\
+      g_5(x,y) &= (x+y+1, y) \pmod m, & g_6(x,y) &= (x-y+1, y) \pmod m, \\
+      g_7(x,y) &= (x, y+x+1) \pmod m, & g_8(x,y) &= (x, y-x+1) \pmod m.
+    \end{align*}
+    How many unique neighbors does $v = (1,1)$ have in this graph?
+    \item Let $G$ be a $d$-regular graph on $n$ vertices with adjacency matrix $A$ and eigenvalues $d = \lambda_1 \ge \lambda_2 \ge \cdots \ge \lambda_n$. The Cheeger constant is $h(G) = \min_{|S| \le n/2} \frac{|\partial S|}{|S|}$, and the discrete Cheeger inequality states that $\frac{d - \lambda_2}{2} \le h(G) \le \sqrt{2d(d - \lambda_2)}$. Explain what happens to the expansion of the graph as the spectral gap $\gamma = d - \lambda_2$ increases.
+    \item Consider a random walk on $G$ with transition matrix $P = \frac{1}{d} A$. Let $p_0$ be an initial probability vector, and $p_k = (P^T)^k p_0$ be the distribution after $k$ steps. Show that the $\ell_2$-distance of $p_k$ from the uniform distribution $u = (\frac{1}{n}, \ldots, \frac{1}{n})^T$ satisfies:
+    \[
+    \|p_k - u\|_2 \le \left( \frac{\lambda_{\max}}{d} \right)^k \|p_0 - u\|_2
+    \]
+    where $\lambda_{\max} = \max_{i \ge 2} |\lambda_i|$. Explain how this connects the spectral gap to the mixing rate of the random walk.
+  \end{enumerate}
+  \textbf{Hint}: For Part C, express $p_0$ in the orthonormal basis of eigenvectors $v_1, \ldots, v_n$ of $P$. Note that $v_1 = \frac{1}{\sqrt{n}}(1, \ldots, 1)^T$ corresponds to the eigenvalue $1$, and the uniform distribution $u$ is exactly the projection of $p_0$ onto $v_1$.
 \end{enumerate}
 
 \section{Curriculum Map and Further Reading}
+
 For students wishing to delve deeper into the mathematical machinery underlying these breakthroughs, the following learning path is recommended:
 \begin{itemize}
   \item G. A. Margulis, \emph{Discrete Subgroups of Semisimple Lie Groups}, Springer.
@@ -201,7 +281,7 @@ For students wishing to delve deeper into the mathematical machinery underlying 
 \item M. Ratner, ``On Raghunathan's measure conjecture,'' Annals of Mathematics 134 (1991), 545--607.
 \item M. Ratner, ``Raghunathan's topological conjecture and distributions of unipotent flows,'' Duke Mathematical Journal 63 (1991), 235--280.
 \item D. W. Morris, \emph{Introduction to Arithmetic Groups}, Deductive Press, 2015.
-\item A. Eskin and M. Mirzakhani, ``Invariant measures on the space of flat surfaces,'' arXiv:1302.1003, 2013.
+\item A. Eskin and M. Mirzakhani, ``Invariant measures on the space of flat surfaces,'' Annals of Mathematics 178 (2013), 623--664.
 \item E. Lindenstrauss, ``Pointwise theorems for amenable groups,'' Inventiones Mathematicae 146 (2001), 259--295.
 \item E. Lindenstrauss, ``Invariant measures and arithmetic quantum unique ergodicity,'' Annals of Mathematics 163 (2006), 165--219.
 \item E. Breuillard, ``A brief introduction to approximate groups,'' in \emph{Thin Groups and Superstrong Approximation}, Cambridge University Press, 2014.
