@@ -1,6 +1,12 @@
-\chapter{Yves Meyer (2017)}
+\chapter{2017: Yves Meyer}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
+
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
+
+How can a signal be analyzed simultaneously at different scales while retaining information about where its features occur? Meyer helped build wavelet and multiresolution methods that resolve the limitations of global Fourier analysis.
+
+\section{Biography}
 
 Yves Meyer was born on 19 July 1939 in Paris, France. He studied at the \'Ecole Normale Sup\'erieure (ENS) in Paris, where he earned his degree in 1960, and the University of Strasbourg, where he completed his PhD in 1966 under the supervision of Jean-Pierre Kahane. His early work on number theory and Fourier analysis established him as a gifted analyst.
 
@@ -10,15 +16,21 @@ Meyer's career can be divided into two distinct phases. In the first phase (1960
 
 The transition between these phases is itself a remarkable story. Meyer learned about wavelets\index{Wavelets} from Alex Grossmann and Jean Morlet, who had discovered them independently in the context of seismic data analysis. Meyer immediately recognized the mathematical significance of their discovery and set out to place the theory on a rigorous foundation.
 
-\section{High-Level View for a General Audience}
+\subsection{Mathematical Lineage}
 
-\subsection{What Did Meyer Do?}
+Yves Meyer's mathematical pedigree connects him to some of the most influential figures in the history of French and global analysis. His doctoral advisor at the University of Strasbourg was Jean-Pierre Kahane\index{Kahane, Jean-Pierre}, a towering figure in harmonic analysis and probability theory who himself was advised by Szolem Mandelbrojt\index{Mandelbrojt, Szolem}. Mandelbrojt, in turn, was a student of Jacques Hadamard\index{Hadamard, Jacques}, whose work on complex analysis, partial differential equations, and the prime number theorem shaped modern analysis at the turn of the twentieth century. Going back further, Hadamard was advised by \'Emile Picard\index{Picard, \'Emile}, who was a student of Charles Hermite\index{Hermite, Charles}, establishing a direct lineage that traces back through the foundational figures of European mathematics.
+
+Beyond formal advisor-student relationships, Meyer was deeply influenced by the international Calder\'on--Zygmund\index{Calder\'on--Zygmund} school of harmonic analysis. He spent significant time collaborating with and learning from Antoni Zygmund and Alberto Calder\'on, whose ideas on singular integral operators laid the groundwork for Meyer's own contributions. This lineage is reflected in Meyer's students and collaborators, most notably St\'ephane Mallat\index{Mallat, St\'ephane}, with whom he co-developed multiresolution analysis, and Ingrid Daubechies\index{Daubechies, Ingrid}, who constructed the first compactly supported orthogonal wavelets. Through his mentorship, Meyer has passed this rich heritage to a new generation of researchers in harmonic analysis, computer science, and data engineering.
+
+\section{Intuition and First Examples}
+
+\noindent\textbf{What Did Meyer Do?}\par\smallskip
 
 When you digitize an image or a sound, you need to represent it efficiently. The traditional method---Fourier analysis---uses sine waves of different frequencies. But sine waves are infinitely long, and they struggle to capture localized features like edges.
 
 Yves Meyer developed the theory of \emph{wavelets\index{Wavelets}}---mathematical functions that are localized both in space and in frequency. A wavelet is like a ``little wave'' that can be stretched and shifted to match patterns in data at different scales. With wavelets, you can zoom in on fine details (like the edge of a cat's ear in a photograph) and zoom out to see large-scale structures (like the overall shape of the cat) using the same mathematical language.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Wavelets are everywhere in modern technology:
 \begin{itemize}
@@ -29,7 +41,63 @@ Wavelets are everywhere in modern technology:
 \item Audio compression and denoising use wavelets.
 \end{itemize}
 
-\section{The Origin of the Problem}
+\noindent\textbf{Signature Metaphor}\par\smallskip
+
+To understand the difference between classical Fourier analysis and wavelets, imagine painting a landscape. Fourier analysis is like trying to paint the entire scene using only one size of brush---a very wide, flat wall brush. If you paint only with this broad brush, you can easily capture the large, smooth background of the sky and the rolling hills, but you will completely fail to paint the sharp edges of a leaf or the fine whiskers of a cat. If you switch to a tiny, fine-tipped detail brush, you can capture the whiskers, but painting the entire sky with it would take an infinite amount of time and look incredibly fragmented.
+
+A wavelet transform, by contrast, is like a painter who possesses a complete set of nested brushes that automatically scale to the level of detail they are painting. When painting the vast sky, the painter uses the broadest brush, capturing the low-frequency, large-scale structures of the image. As they move toward a tree or a cat, the brushes automatically and dynamically contract in size, allowing the artist to paint sharp transitions and fine-scale structures with high-precision, narrow brushes. The wavelet is a "little wave" that acts as this adaptive brush: it stretches out to analyze slow, global variations, and compresses tightly to zoom in on sharp, transient events. This multiscale adaptability is the core secret behind wavelets' extraordinary power in signal representation and data compression.
+
+\section{Behind the Breakthrough: The Human Story}
+
+The journey of Yves Meyer is a testament to the power of intellectual curiosity, serendipity, and an unwavering commitment to humanistic values. Born in Paris but raised in Tunis, Meyer grew up in a vibrant, multicultural environment that fostered an early appreciation for diverse perspectives. He attended the prestigious Lyc\'ee Carnot in Tunis, where his mathematical brilliance became apparent when he won the national \emph{Concours G\'en\'eral} in mathematics. In 1957, he entered the \'Ecole Normale Sup\'erieure in Paris after ranking first in its highly competitive entrance examination. However, his academic trajectory was soon interrupted by the geopolitical turbulence of the era. Opposed to the Algerian War, Meyer sought an alternative to military combat and spent three years from 1960 to 1963 teaching mathematics at the Prytan\'ee National Militaire in La Fl\`eche. This teaching stint was crucial; it convinced Meyer that he lacked the rigid organization required of a high school teacher, but it also cemented his love for mathematical discovery, where making mistakes is not a failure but an essential part of the creative process.
+
+For the first two decades of his career, Meyer established himself as a master of pure harmonic analysis, specializing in the abstract theory of Calder\'on--Zygmund operators. He was a pure mathematician's mathematician, working on singular integrals and number theory. But in the autumn of 1984, a chance encounter transformed his career and the landscape of applied science. While waiting in line to use a photocopy machine at the \'Ecole Polytechnique, his colleague Jean Lascoux handed him a preprint of a paper by geophysicist Jean Morlet and theoretical physicist Alex Grossmann. The paper described a method they called "wavelets" which they were using to analyze seismic signals for oil exploration. While Morlet and Grossmann had developed the tool empirically, Meyer immediately recognized that their "wavelets" were a concrete manifestation of the reproducing formula of Alberto Calder\'on, which had been developed decades earlier in the context of abstract mathematics.
+
+Overwhelmed with excitement, Meyer took the next train from Paris to Marseille to meet Grossmann and Morlet. He found himself entering a world far removed from the corridors of pure mathematics. Grossmann and Morlet were working with real-world signals, trying to extract meaning from complex, noisy data. Meyer's ability to translate their physical intuition into the language of rigorous analysis proved to be the catalyst that the field needed. He became a bridge between pure mathematics and applied engineering, working tirelessly to build a unified mathematical framework. In 1986, while collaborating with a brilliant young PhD student named St\'ephane Mallat, Meyer formulated the concept of multiresolution analysis (MRA), which finally explained how wavelets could be systematically constructed and implemented.
+
+Throughout this period of intense discovery, Meyer's personal philosophy remained grounded in humility and generosity. Rather than guarding his discoveries, he shared his ideas freely, welcoming researchers from all disciplines into the fold. He collaborated with Ingrid Daubechies, Ronald Coifman, Albert Cohen, and many others, fostering a collaborative, non-hierarchical atmosphere that accelerated the wavelet revolution. Meyer frequently described himself not as a founder of a dynasty, but as a "passer-by" who had the good fortune to be at the right place at the right time. His generous spirit and deep respect for the applications of mathematics ensured that wavelets did not remain a sterile branch of real analysis, but instead blossomed into a technology that continues to touch the daily lives of billions.
+
+\section{Applied Science and Computational Algorithms}
+
+The transition of wavelet theory from abstract harmonic analysis to practical applications is one of the most successful chapters in modern applied mathematics. The primary reason for this success is the existence of the Fast Wavelet Transform (FWT), also known as Mallat's pyramid algorithm. The FWT allows the computation of wavelet coefficients in $O(N)$ time, which is computationally more efficient than the Fast Fourier Transform (FFT) that runs in $O(N \log N)$ time. This linear-time complexity makes wavelets exceptionally suited for processing massive datasets in real time, such as high-definition video streams, seismic arrays, and medical imaging systems.
+
+In practical engineering, wavelets are embedded in several international technology standards. The most notable of these is the JPEG 2000 image compression standard, which replaces the Discrete Cosine Transform (DCT) used in legacy JPEG formats with the biorthogonal Cohen--Daubechies--Feauveau (CDF) 9/7 and 5/3 wavelets. The CDF 9/7 wavelet is utilized for lossy compression because its linear phase response prevents distortion around edges, eliminating the "blocking artifacts" common in highly compressed JPEG files. Similarly, the Federal Bureau of Investigation (FBI) in the United States utilizes the Wavelet Scalar Quantization (WSQ) standard, based on the CDF 9/7 wavelet, to compress and store its database of over 200 million fingerprint cards at a 15:1 compression ratio without losing the critical ridge details necessary for identification.
+
+For scientific computing, researchers rely on highly optimized software packages. MATLAB's Wavelet Toolbox provides an extensive suite of tools for signal analysis, denoising, and 2D image processing. In the open-source python ecosystem, the `PyWavelets` (`pywt`) library is the standard package for discrete and continuous wavelet transforms. For large-scale data and image processing, C/C++ libraries such as OpenCV and the FFTW-adjacent wavelet libraries are used. Furthermore, the `WaveLab` library, developed by David Donoho's research group at Stanford University, remains a foundational resource for reproducible research in wavelet denoising, compressed sensing, and multiscale analysis.
+
+The computational core of the discrete wavelet transform is based on a pair of quadrature mirror filters: a low-pass filter $H$ (with coefficients $h_n$) and a high-pass filter $G$ (with coefficients $g_n$). The decomposition of a discrete signal $x$ of length $N$ at scale $j$ into approximation coefficients $a_{j-1}$ and detail coefficients $d_{j-1}$ is defined by:
+\begin{align*}
+a_{j-1}[k] &= \sum_{n} h_{n - 2k} a_j[n], \\
+d_{j-1}[k] &= \sum_{n} g_{n - 2k} a_j[n],
+\end{align*}
+where $a_j$ is the input signal at the current level. The downsampling by a factor of 2 is represented by the index $2k$ in the filter coefficients. The following pseudocode illustrates this 1D discrete wavelet transform decomposition:
+
+\begin{verbatim}
+Algorithm: 1D Forward Discrete Wavelet Transform (1-Level DWT)
+Input: Signal vector X of length N (where N is even),
+       Low-pass filter h of length L,
+       High-pass filter g of length L.
+Output: Approximation coefficients A of length N/2,
+        Detail coefficients D of length N/2.
+
+Initialize A = zeros(N/2)
+Initialize D = zeros(N/2)
+
+for k = 0 to (N/2) - 1:
+    sum_low = 0.0
+    sum_high = 0.0
+    for n = 0 to L - 1:
+        # Wrap index periodically to handle boundary conditions
+        idx = (2 * k + n) % N
+        sum_low  += X[idx] * h[n]
+        sum_high += X[idx] * g[n]
+    A[k] = sum_low
+    D[k] = sum_high
+
+return A, D
+\end{verbatim}
+
+\section{Problem Context and Prerequisites}
 
 \subsection{The Limitations of Fourier Analysis}
 
@@ -82,7 +150,7 @@ Many interesting signals---natural images, seismic recordings, financial time se
 
 The scale parameter $j$ controls the frequency resolution: large $j$ gives high frequency resolution (zoom in), while small $j$ gives low frequency resolution (zoom out). The translation parameter $k$ controls the time localization.
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{The Morlet Wavelet}
 
@@ -126,7 +194,7 @@ capture a blurry outline and then add sharper details layer by layer.
 
 Meyer constructed the first smooth wavelet function $\psi$ that is $C^\infty$ and has compact support in the frequency domain. The Meyer wavelet is:
 \[
-\hat\psi(\omega) = 
+\hat\psi(\omega) =
 \begin{cases}
 \sin\left(\frac{\pi}{2} \nu\left(\frac{3|\omega|}{2\pi} - 1\right)\right) & \frac{2\pi}{3} \leq |\omega| \leq \frac{4\pi}{3}, \\
 \cos\left(\frac{\pi}{2} \nu\left(\frac{3|\omega|}{4\pi} - 1\right)\right) & \frac{4\pi}{3} \leq |\omega| \leq \frac{8\pi}{3}, \\
@@ -145,7 +213,7 @@ The Meyer wavelet has several important properties:
 
 The construction uses a ``window function'' $\nu$ that smoothly transitions from 0 to 1. A common choice is:
 \[
-\nu(x) = 
+\nu(x) =
 \begin{cases}
 0 & x \leq 0, \\
 1 & x \geq 1, \\
@@ -216,7 +284,7 @@ P(y) = \sum_{k=0}^{N-1} \binom{N-1+k}{k} y^k + y^N R(1/2 - y),
 \]
 where $R$ is an odd polynomial chosen to ensure positivity.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{Multiresolution Analysis}
 
@@ -418,37 +486,97 @@ The universal threshold is $\lambda = \sigma \sqrt{2\log N}$, where $\sigma$ is 
 
 \section{Conclusion}
 
-Yves Meyer created the mathematical theory of wavelets and multiresolution analysis, transforming signal processing and data analysis. His work has had an enormous impact on technology and continues to drive new developments in machine learning and data science.
+Yves Meyer played a pivotal role in developing the mathematical theory of wavelets and multiresolution analysis, helping to bring together ideas from harmonic analysis, approximation theory, and signal processing. His work contributed to a framework that is now widely used to analyze signals at multiple scales.
 
 The wavelet transform is a beautiful example of how deep mathematical ideas can lead to practical technology. The theory draws on harmonic analysis, functional analysis, and approximation theory, yet it has found applications in virtually every field that deals with digital signals and images.
 
 Meyer's contributions to Calder\'on--Zygmund theory are equally profound. His work on the $T(1)$ theorem and the wavelet characterization of function spaces has permanently changed the landscape of harmonic analysis. The Abel Prize citation recognized Meyer ``for his pivotal role in the development of the mathematical theory of wavelets.''
 
-\section{Behind the Breakthrough: The Human Story}
-Meyer discovered the Meyer wavelet while standing in a queue at a photocopy machine. He saw a paper on wavelets, realized he could construct an orthonormal wavelet basis, and wrote it down.
-
-\section{Pedagogical Metaphors and Lineage}
-\subsection{Signature Metaphor}
-``Decomposing a complex signal or image into a series of localized, oscillating wavelets of different scales.''
-
-\subsection{Mathematical Lineage}
-Advised by Jean-Pierre Kahane.
-
-\section{Applied Science and Computational Algorithms}
-\subsection{Key Takeaways for Applied Science}
-Wavelet theory is used in image and video compression (the JPEG 2000 standard uses biorthogonal wavelets), seismic data analysis, and denoising medical MRI images.
-
-\subsection{Algorithms and Numerical Implementations}
-The Discrete Wavelet Transform (DWT) and Fast Wavelet Transform (FWT) algorithms (such as Mallat's pyramid algorithm) perform multiresolution signal analysis in $O(N)$ time.
-
 \section{The Research Frontier}
-Developing wavelets and frame operators on non-Euclidean manifolds, and mathematical modeling of deep convolutional neural networks using scattering transforms.
+
+Despite the maturity of classical wavelet theory, the research frontier continues to expand into non-Euclidean geometry, high-dimensional machine learning, and deep learning theory. One of the most active areas of research is the construction of wavelets and frames on manifolds and graphs. Classical wavelets rely heavily on the algebraic structure of the real line, where translation and dilation are well-defined operations. However, modern datasets are frequently represented on complex networks, social graphs, or irregular manifolds where such operations do not exist. Researchers like Ronald Coifman and Mauro Maggioni developed "diffusion wavelets" to extend multiresolution analysis to these domains by using the powers of a diffusion operator (such as a graph Laplacian) to act as the dilation mechanism. The current frontier involves constructing tight, localized frames on directed graphs and dynamic networks that can adaptively capture localized anomalies in time-varying network flows.
+
+Another major research frontier is the mathematical explanation of deep learning architectures through the lens of multiscale analysis. St\'ephane Mallat introduced the Wavelet Scattering Transform, which constructs a deep convolutional network using fixed, hand-crafted wavelet filters rather than learned weights. This network is provably translation-invariant and stable under deformations, providing a rigorous mathematical framework to study how deep networks extract stable representations from complex signals. A key open question in this area is how to mathematically model the interaction between the fixed, multiscale geometry of wavelets and the adaptive, data-driven optimization of classical neural networks. Understanding this synergy is crucial for designing hybrid architectures that are both computationally robust and sample-efficient, especially in scientific domains like quantum chemistry and climate modeling where training data is scarce.
+
+Finally, the research frontier addresses the long-standing challenge of modeling multiscale singularities in fluid dynamics and turbulence. The Navier--Stokes equations describe fluid motion across a vast cascade of scales, from large-scale vortices to tiny dissipation eddies. Standard numerical solvers struggle to resolve these turbulent structures because the singularities are highly localized in space and time. Developing adaptive wavelet-based numerical methods that can dynamically refine the computational grid around local turbulent structures remains an active area of research. In addition, proving the global existence and smoothness of solutions to the 3D Navier--Stokes equations—one of the Millennium Prize Problems—remains open, and many mathematical physicists believe that a deeper, multiscale analysis of energy cascades using wavelet-based functional spaces (such as Besov and Triebel--Lizorkin spaces) may provide the key mathematical tools required to resolve this conjecture.
 
 \section{Guided Exercises and Challenges}
+
 \begin{enumerate}[label=\textbf{\arabic*.}]
-  \item Define a multiresolution analysis (MRA) of $L^2(\mathbb{R})$ and explain how it is used to construct an orthonormal wavelet basis.
-  \item State the difference between the Fourier transform and the Continuous Wavelet Transform in terms of time-frequency localization.
-  \item What is a quasicrystal and how does Meyer's mathematical theory of model sets explain their diffraction properties?
+  \item \textbf{Multiresolution Analysis and the Scaling Equation}
+
+  Let $\{V_j\}_{j \in \mathbb{Z}}$ be a multiresolution analysis (MRA) of $L^2(\mathbb{R})$ with scaling function $\phi(x) \in V_0$ such that $\{\phi(x - k)\}_{k \in \mathbb{Z}}$ is an orthonormal basis of $V_0$.
+
+  \begin{enumerate}[label=(\Alph*)]
+    \item Show that because $V_0 \subset V_1$, the scaling function $\phi(x)$ must satisfy the relation
+    \[
+    \phi(x) = \sqrt{2} \sum_{n=-\infty}^\infty h_n \phi(2x - n),
+    \]
+    and derive an expression for the filter coefficients $h_n$ as an inner product in $L^2(\mathbb{R})$.
+
+    \item Prove that the orthonormality of the integer translates $\{\phi(x - k)\}_{k \in \mathbb{Z}}$ implies that the filter coefficients $h_n$ must satisfy the discrete orthogonality condition:
+    \[
+    \sum_{n=-\infty}^\infty h_n h_{n - 2k} = \delta_{k, 0} \quad \text{for all } k \in \mathbb{Z}.
+    \]
+
+    \item For the Haar scaling function $\phi(x) = \chi_{[0, 1)}(x)$, compute the filter coefficients $h_n$ explicitly, and verify that they satisfy the orthogonality condition derived in part (B).
+  \end{enumerate}
+
+  \textbf{Hint:} For part (A), write $\phi(x)$ in terms of the orthonormal basis $\{\sqrt{2}\phi(2x-n)\}_{n\in\mathbb{Z}}$ of $V_1$. For part (B), substitute the scaling equation into the inner product $\langle \phi(x), \phi(x-k) \rangle = \delta_{k,0}$ and perform a change of variables.
+
+  \item \textbf{The Haar Wavelet System and Completeness}
+
+  Define the Haar mother wavelet $\psi(x)$ on $\mathbb{R}$ by:
+  \[
+  \psi(x) =
+  \begin{cases}
+  1 & 0 \le x < 1/2, \\
+  -1 & 1/2 \le x < 1, \\
+  0 & \text{otherwise}.
+  \end{cases}
+  \]
+  We define the scaled and translated family $\psi_{j, k}(x) = 2^{j/2} \psi(2^j x - k)$ for $j, k \in \mathbb{Z}$.
+
+  \begin{enumerate}[label=(\Alph*)]
+    \item Let $\phi(x) = \chi_{[0, 1)}(x)$ be the Haar scaling function. Show that $\psi(x)$ is orthogonal to $\phi(x - k)$ for all $k \in \mathbb{Z}$, and prove that the set $\{\psi_{j, k}(x)\}_{j, k \in \mathbb{Z}}$ is mutually orthonormal in $L^2(\mathbb{R})$, meaning
+    \[
+    \langle \psi_{j, k}, \psi_{j', k'} \rangle = \delta_{j, j'} \delta_{k, k'}.
+    \]
+
+    \item Consider the step function $f(x)$ defined on $[0, 1)$ by:
+    \[
+    f(x) =
+    \begin{cases}
+    3 & 0 \le x < 1/4, \\
+    1 & 1/4 \le x < 1/2, \\
+    -2 & 1/2 \le x < 3/4, \\
+    4 & 3/4 \le x < 1.
+    \end{cases}
+    \]
+    Express $f(x)$ as a linear combination of the scaling function $\phi(x)$ and the wavelets $\psi_{j, k}(x)$ for appropriate indices $j, k$.
+
+    \item Prove that the Haar wavelet system is complete in $L^2([0, 1])$, meaning that any function $g \in L^2([0, 1])$ can be approximated to arbitrary accuracy in the $L^2$ norm by a finite linear combination of Haar wavelets and the scaling function $\phi$.
+  \end{enumerate}
+
+  \textbf{Hint:} For part (A), split the inner product integral into intervals where the functions have constant sign. For part (B), compute the coefficients $c_k = \langle f, \phi(\cdot - k) \rangle$ and $d_{j,k} = \langle f, \psi_{j,k} \rangle$ for $j \ge 0$. Note that for a function supported on $[0, 1]$, only $j \ge 0$ and $0 \le k < 2^j$ are needed. For part (C), use the fact that step functions are dense in $L^2([0, 1])$.
+
+  \item \textbf{The Time-Frequency Uncertainty Principle}
+
+  The Heisenberg uncertainty principle in signal processing sets a fundamental limit on joint time-frequency localization. Let $f \in L^2(\mathbb{R})$ be a differentiable function with $\|f\|_2 = 1$, and define its Fourier transform by $\hat{f}(\xi) = \int_{-\infty}^\infty f(x) e^{-2\pi i x \xi} dx$. Assume for simplicity that the mean time and mean frequency are zero: $\int x |f(x)|^2 dx = 0$ and $\int \xi |\hat{f}(\xi)|^2 d\xi = 0$.
+
+  \begin{enumerate}[label=(\Alph*)]
+    \item Define the time variance $\sigma_t^2$ and frequency variance $\sigma_\xi^2$ by:
+    \[
+    \sigma_t^2 = \int_{-\infty}^\infty x^2 |f(x)|^2 dx, \quad \sigma_\xi^2 = \int_{-\infty}^\infty \xi^2 |\hat{f}(\xi)|^2 d\xi.
+    \]
+    Show that $\sigma_t \sigma_\xi \ge \frac{1}{4\pi}$.
+
+    \item Show that equality in the uncertainty relation $\sigma_t \sigma_\xi = \frac{1}{4\pi}$ is achieved if and only if $f(x)$ is a Gaussian function of the form $f(x) = C e^{-a x^2}$ for some $a > 0$ and constant $C$. Find $C$ in terms of $a$ to ensure $\|f\|_2 = 1$.
+
+    \item Explain the implications of this result for the Short-Time Fourier Transform (STFT) and contrast it with how the Continuous Wavelet Transform (CWT) tiles the time-frequency plane. In particular, sketch or describe the shape of the time-frequency resolution cells for both transforms.
+  \end{enumerate}
+
+  \textbf{Hint:} For part (A), write the integral $1 = \int_{-\infty}^\infty |f(x)|^2 dx$. Use integration by parts to rewrite this as $- \int_{-\infty}^\infty x \frac{d}{dx}(|f(x)|^2) dx = -2 \operatorname{Re} \int_{-\infty}^\infty x f(x) \overline{f'(x)} dx$. Apply the Cauchy-Schwarz inequality to show that $1 \le 4 \left( \int x^2 |f(x)|^2 dx \right) \left( \int |f'(x)|^2 dx \right)$. Finally, use Plancherel's theorem and the derivative property of the Fourier transform to relate $\int |f'(x)|^2 dx$ to $\sigma_\xi^2$.
 \end{enumerate}
 
 \section{Curriculum Map and Further Reading}

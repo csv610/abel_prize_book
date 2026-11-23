@@ -19,8 +19,12 @@
 
 \hypersetup{
     pdfauthor={Chaman Singh Verma},
-    pdfsubject={A comprehensive report on the Abel Prize laureates},
-    pdfkeywords={Abel Prize, mathematics, laureates, mathematical history}
+    pdfsubject={A problem-driven undergraduate introduction to mathematics through Abel Prize work},
+    pdfkeywords={Abel Prize, mathematics, undergraduate mathematics, mathematical problems},
+    colorlinks=true,
+    linkcolor=abelblue,
+    citecolor=abelblue,
+    urlcolor=abelblue
 }
 
 \pdfstringdefDisableCommands{%
@@ -36,76 +40,18 @@
 \definecolor{abelgray}{RGB}{100,100,100}
 \definecolor{abelfill}{RGB}{245,245,250}
 
-\usepackage[most]{tcolorbox}
-
-% --- Pedagogical Boxes for Undergraduate Students ---
-\tcbset{
-    pedagogybox/.style={
-        enhanced,
-        breakable,
-        sharp corners,
-        boxrule=0.5pt,
-        fonttitle=\bfseries,
-        attach boxed title to top left={yshift=-2mm, xshift=2mm},
-        boxed title style={sharp corners, boxrule=0.5pt},
-        before skip=12pt,
-        after skip=12pt,
-        lines before break=5,
-    }
-}
-
-\newtcolorbox{knowledgebridge}[1]{
-    pedagogybox,
-    colback=abelfill,
-    colframe=abelblue,
-    colbacktitle=abelblue,
-    title={Knowledge Bridge: #1},
-    coltitle=white
-}
-
-\newtcolorbox{primer}[1]{
-    pedagogybox,
-    colback=white,
-    colframe=abelgray,
-    colbacktitle=abelgray,
-    title={Quick Primer: #1},
-    coltitle=white,
-    borderline={0.5pt}{0pt}{abelgray, dashed}
-}
-
-\newtcolorbox{bigidea}{
-    pedagogybox,
-    colback=abelblue,
-    colframe=abelblue,
-    colbacktitle=abelblue,
-    title={The Big Idea},
-    coltitle=white,
-    coltext=white,
-    fontupper=\itshape
-}
-
-\newtcolorbox{whyitmatters}{
-    pedagogybox,
-    colback=white,
-    colframe=abelgreen,
-    colbacktitle=abelgreen,
-    title={Why This Matters},
-    coltitle=white
-}
-
-\newtcolorbox{analogy}{
-    pedagogybox,
-    colback=white,
-    colframe=abelred,
-    colbacktitle=abelred,
-    title={Analogy Corner},
-    coltitle=white
-}
+% Plain pedagogical headings: the mathematics, not visual containers, carries
+% the teaching.
+\newenvironment{knowledgebridge}[1]{\par\medskip\noindent\textbf{Knowledge Bridge: #1}\par\smallskip}{\par\medskip}
+\newenvironment{primer}[1]{\par\medskip\noindent\textbf{Quick Primer: #1}\par\smallskip}{\par\medskip}
+\newenvironment{bigidea}{\par\medskip\noindent\textbf{The Big Idea}\par\smallskip}{\par\medskip}
+\newenvironment{whyitmatters}{\par\medskip\noindent\textbf{Why This Matters}\par\smallskip}{\par\medskip}
+\newenvironment{analogy}[1]{\par\medskip\noindent\textbf{Analogy: #1}\par\smallskip}{\par\medskip}
 
 
 \setlength{\headheight}{17pt}
 
-\title{The Abel Prize Laureates\\A Comprehensive Report}
+\title{The Abel Prize Laureates\\A Problem-Driven Undergraduate Introduction}
 \author{Chaman Singh Verma}
 \date{}
 
@@ -115,7 +61,8 @@
 \fancyhead[RO]{\rightmark}
 \fancyfoot[C]{\thepage}
 
-\setcounter{tocdepth}{2}
+\setcounter{tocdepth}{0}
+\setcounter{secnumdepth}{0}
 
 \begin{document}
 \hypersetup{pageanchor=false}
@@ -134,7 +81,7 @@
     \vspace*{2cm}
     {\Huge\bfseries The Abel Prize Laureates\par}
     \vspace{0.5cm}
-    {\Large\itshape A Comprehensive Report for Students and Science Writers\par}
+    {\Large\itshape A Problem-Driven Course for Undergraduate Students\par}
     \vspace{2cm}
     {\Large\bfseries Chaman Singh Verma\par}
     \vfill
@@ -152,33 +99,28 @@
 \include{chapters/preface}
 \include{chapters/connections}
 
-\include{chapters/serre}
-\include{chapters/atiyah}
-\include{chapters/singer}
-\include{chapters/lax}
-\include{chapters/carleson}
-\include{chapters/varadhan}
-\include{chapters/thompson}
-\include{chapters/tits}
-\include{chapters/gromov}
-\include{chapters/tate}
-\include{chapters/milnor}
-\include{chapters/szemeredi}
-\include{chapters/deligne}
-\include{chapters/sinai}
-\include{chapters/nash}
-\include{chapters/nirenberg}
-\include{chapters/wiles}
-\include{chapters/meyer}
-\include{chapters/langlands}
-\include{chapters/uhlenbeck}
-\include{chapters/furstenberg}
-\include{chapters/margulis}
-\include{chapters/lovasz}
-\include{chapters/wigderson}
-\include{chapters/sullivan}
-\include{chapters/caffarelli}
-\include{chapters/talagrand}
+\include{chapters/2003_serre}
+\include{chapters/2004_atiyah_singer}
+\include{chapters/2005_lax}
+\include{chapters/2006_carleson}
+\include{chapters/2007_varadhan}
+\include{chapters/2008_thompson_tits}
+\include{chapters/2009_gromov}
+\include{chapters/2010_tate}
+\include{chapters/2011_milnor}
+\include{chapters/2012_szemeredi}
+\include{chapters/2013_deligne}
+\include{chapters/2014_sinai}
+\include{chapters/2015_nash_nirenberg}
+\include{chapters/2016_wiles}
+\include{chapters/2017_meyer}
+\include{chapters/2018_langlands}
+\include{chapters/2019_uhlenbeck}
+\include{chapters/2020_furstenberg_margulis}
+\include{chapters/2021_lovasz_wigderson}
+\include{chapters/2022_sullivan}
+\include{chapters/2023_caffarelli}
+\include{chapters/2024_talagrand}
 
 \backmatter
 \include{chapters/glossary}
@@ -200,13 +142,13 @@
             {\Large\itshape Deciphering the Giants of Modern Mathematics}
         };
         \node[align=left,text=white,text width=0.72\paperwidth] at (current page.center) {
-            Mathematics is the invisible architecture of the modern world. From secure messaging and image compression to climate models, optimization, and the theory of computation, ideas developed by Abel Prize laureates shape both pure research and daily technology.\\[0.45cm]
+            Mathematics is built by asking precise questions and developing tools that make those questions answerable. This volume uses Abel Prize work to teach that process: from intuition and examples to definitions, theorems, proof strategies, and exercises.\\[0.45cm]
             Established in 2002 and first awarded in 2003, the Abel Prize is one of mathematics' highest honors. This volume follows the complete sequence of 22 prize years from Jean-Pierre Serre in 2003 through Michel Talagrand in 2024, covering 27 individual laureates and the fields they transformed.\\[0.45cm]
-            Inside are biographical sketches, high-level explanations, human stories, applied-science connections, guided exercises, reading maps, a glossary, and a generated index for students, science writers, and mathematically curious readers.
+            Inside are problem statements, mathematical intuition, prerequisite tools, proof strategies, guided exercises, reading maps, a glossary, and a generated index. Biography, history, applications, and legacy appear where they help explain the mathematics.
         };
         \node[align=center,text=white,text width=0.72\paperwidth] at ($(current page.south)+(0,1.85in)$) {
             {\large\bfseries Audience}\\[0.12cm]
-            Undergraduate students \quad | \quad Science communicators \quad | \quad General readers\\[0.35cm]
+            Proof-oriented undergraduates \quad | \quad Mathematics learners \quad | \quad Curious readers\\[0.35cm]
             {\large\bfseries Category}\\[0.12cm]
             History of mathematics \quad | \quad Modern mathematical ideas \quad | \quad Applied mathematics
         };

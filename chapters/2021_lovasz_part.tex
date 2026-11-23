@@ -1,14 +1,20 @@
-\chapter{L\'aszl\'o Lov\'asz (2021)}\index{Lov\'asz, L\'aszl\'o}
+\chapter{2021: L\'aszl\'o Lov\'asz}\index{Lov\'asz, L\'aszl\'o}
 
-\section{Biographical Sketch}
+\noindent\textit{Prerequisites:} basic graph theory, elementary probability, and linear algebra. Semidefinite programming is introduced in the chapter.
+
+\section{The Mathematical Problem}
+
+How can global structure be found when many local graph constraints interact? Lovász combined probabilistic, geometric, combinatorial, and algorithmic tools, including the local lemma and graph-limit methods, to make that structure visible.
+
+\section{Biography}
 
 L\'aszl\'o Lov\'asz was born on 9 March 1948 in Budapest, Hungary. He studied at E\"otv\"os Lor\'and University in Budapest, where he completed his PhD in 1971 under the supervision of Tibor Gallai, with a dissertation on graph theory\index{Graph theory} and combinatorics\index{Combinatorics}. He held positions at E\"otv\"os Lor\'and University (1971--1983), Yale University (1983--1999), and Microsoft Research (1999--2013). Lov\'asz has received numerous honors, including the Abel Prize in 2021, the Wolf Prize in Mathematics in 1999, the Knuth Prize in 1999, the Kyoto Prize in 2010, and the Fulkerson Prize in 1982 and 2012.
 
 Lov\'asz was a prodigy in combinatorial mathematics. By age 16, he had already published his first research paper, and by his early twenties he was one of the leading graph theorists in the world. His work is characterized by an extraordinary ability to bring sophisticated mathematical tools---from linear algebra, topology, and optimization---to bear on problems in discrete mathematics.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Lov\'asz Do?}
+\noindent\textbf{What Did Lov\'asz Do?}\par\smallskip
 
 Imagine you have a massive social network with billions of users. You want to find communities, recommend friends, and detect fraud. The mathematical language for studying networks is \emph{graph theory}.
 
@@ -16,7 +22,7 @@ Lov\'asz transformed graph theory by bringing in powerful methods from algebra, 
 
 He also gave the world the Lov\'asz Local Lemma\index{Lov\'asz local lemma}, a tool that changed how mathematicians prove the existence of structures with desirable properties, and the LLL algorithm\index{LLL algorithm}, which finds short vectors in lattices and has profound implications for cryptography.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 His work has transformed:
 \begin{itemize}
@@ -27,7 +33,7 @@ His work has transformed:
 \item \textbf{Mathematics}: Deep connections between combinatorics, algebra, and optimization.
 \end{itemize}
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{The Shannon Capacity of a Graph}
 
@@ -42,11 +48,19 @@ For a channel where some symbols can be confused, the zero-error capacity is giv
 
 Computing $\Theta(G)$ was known to be extremely difficult. For example, the Shannon capacity of the 5-cycle $C_5$ was an open problem for over 20 years until Lov\'asz computed it as $\sqrt{5}$ using his $\vartheta$ function.
 
+\begin{primer}{A small graph example}
+For the cycle $C_5$, an independent set can contain at most two vertices, so $\alpha(C_5)=2$. One use of $\vartheta(C_5)=\sqrt{5}$ is therefore immediate:
+\[
+2=\alpha(C_5)\leq \vartheta(C_5)=\sqrt{5}.
+\]
+The bound is not merely a numerical curiosity. Because $\vartheta$ is multiplicative under the strong graph product, it controls the independence numbers of $C_5^{\boxtimes n}$ and hence the asymptotic zero-error communication rate.
+\end{primer}
+
 \subsection{The Probabilistic Method and Dependent Events}
 
 A recurring theme in combinatorics is proving that a combinatorial object exists by showing that a random construction works with positive probability. However, when events are not independent, calculating probabilities becomes difficult. The Lov\'asz Local Lemma was developed to handle precisely this situation: it gives a condition under which a collection of unlikely events can all be avoided simultaneously, even when the events are dependent.
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{The \texorpdfstring{$\vartheta$}{theta} Function of a Graph}
 
@@ -74,7 +88,11 @@ Semidefinite programming (SDP) generalizes linear programming by allowing variab
 
 The Lov\'asz Local Lemma (LLL) states: if $\mathcal{E}_1, \ldots, \mathcal{E}_n$ are events, each with probability $p$, and each event depends on at most $d$ other events, then if $ep(d+1) < 1$, there is a positive probability that none of the events occur.
 
-More generally, if each event $\mathcal{E}_i$ has probability at most $p_i$ and depends on at most $d$ other events, and if $\sum_{i=1}^n p_i 2^d < 1/2$ (in the symmetric version), then with positive probability none of the events occur.
+More generally, choose numbers $x_i\in(0,1)$. If
+\[
+\Pr(\mathcal{E}_i)\leq x_i\prod_{j\sim i}(1-x_j)
+\]
+for every event, where $j\sim i$ means that $\mathcal{E}_j$ is a dependency-neighbor of $\mathcal{E}_i$, then with positive probability none of the events occur. The symmetric condition above is a convenient special case, not the general theorem.
 
 \begin{bigidea}
 The Lov\'asz Local Lemma shows that rare events can be avoided \textbf{even when they are not independent}, as long as each event depends on only a few others. This is like a party where each guest will complain only if a specific friend misbehaves: if friendship groups are small enough, everyone can be kept happy. The LLL gives a simple condition on the dependency graph guaranteeing a ``good'' outcome with positive probability.
@@ -94,7 +112,7 @@ Lov\'asz developed a complete theory of dense graph limits, providing an analyti
 
 This theory connects graph theory to analysis, probability, and statistics, providing a continuous analogue for discrete graph structures.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \begin{itemize}
 \item \textbf{The $\vartheta$ Function}: A semidefinite programming bound for the Shannon capacity of a graph. Lov\'asz showed that $\Theta(C_5) = \sqrt{5}$ using this tool, solving a problem that had been open for 20 years.
@@ -142,7 +160,7 @@ The problems he opened---the power of approximation, the structure of large netw
 
 \section{Behind the Breakthrough: The Human Story}
 
-Lov\'asz was a prodigy who published his first research paper at age 16, and by his early twenties he was one of the foremost graph theorists in the world. The LLL algorithm, developed with Arjen and Hendrik Lenstra, was originally conceived as a tool for factoring polynomials over the rational numbers. To the surprise of its creators, it was soon discovered that the algorithm could break almost every knapsack-based cryptosystem, showing how a pure mathematics tool from lattice theory could have a direct, devastating impact on computer security.
+Lov\'asz was a prodigy who published his first research paper at age 16, and by his early twenties he was one of the foremost graph theorists in the world. The LLL lattice-basis reduction algorithm was developed by Arjen Lenstra, Hendrik Lenstra, and Lov\'asz, with applications including polynomial factorization over the rationals. It also showed that low-density subset-sum (knapsack) cryptosystems can be vulnerable to lattice reduction; this does not mean that it breaks almost every knapsack cryptosystem.
 
 \section{Pedagogical Metaphors and Lineage}
 \subsection{Signature Metaphor}

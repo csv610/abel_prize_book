@@ -1,6 +1,12 @@
-\chapter{Robert Langlands (2018)}
+\chapter{2018: Robert Langlands}
 
-\section{Biographical Sketch}
+\noindent\textit{Prerequisites:} abstract algebra and elementary number theory are useful. Automorphic forms and adeles are previewed conceptually before their technical definitions are needed.
+
+\section{The Mathematical Problem}
+
+Can arithmetic symmetries be translated into analytic and representation-theoretic objects? Langlands proposed a broad set of conjectures and tools for building this dictionary through representations, $L$-functions, and functoriality.
+
+\section{Biography}
 
 Robert Phelan Langlands was born on 6 October 1936 in New Westminster, British Columbia, Canada. He studied at the University of British Columbia, where he earned his BA in 1957, and Yale University, where he completed his PhD in 1961 under the supervision of Cassius Ionescu-Tulcea. His early work on the spectral theory of automorphic forms immediately established him as one of the most original mathematicians of his generation.
 
@@ -10,21 +16,21 @@ Langlands' mathematical career is unusual in its trajectory. His earliest work w
 
 \subsection{Mathematical Lineage}
 
-Robert Langlands' academic lineage links him directly to the central figures of twentieth-century functional analysis, operator theory, and classical complex analysis. His formal PhD advisor at Yale University was Cassius Ionescu-Tulcea, a Romanian-American mathematician who made significant contributions to probability theory (such as the Ionescu-Tulcea extension theorem) and functional analysis. Under Ionescu-Tulcea, Langlands completed his doctoral dissertation in 1961, titled \emph{Semi-groups and Representations of Lie Groups}. Ionescu-Tulcea himself completed his doctorate at Yale in 1959 under the supervision of Einar Hille, one of the giants of semi-group theory and functional analysis. 
+Robert Langlands' academic lineage links him directly to the central figures of twentieth-century functional analysis, operator theory, and classical complex analysis. His formal PhD advisor at Yale University was Cassius Ionescu-Tulcea, a Romanian-American mathematician who made significant contributions to probability theory (such as the Ionescu-Tulcea extension theorem) and functional analysis. Under Ionescu-Tulcea, Langlands completed his doctoral dissertation in 1961, titled \emph{Semi-groups and Representations of Lie Groups}. Ionescu-Tulcea himself completed his doctorate at Yale in 1959 under the supervision of Einar Hille, one of the giants of semi-group theory and functional analysis.
 
 Hille, in turn, had earned his doctorate in 1918 from Stockholm University under the direction of Marcel Riesz, the eminent Hungarian mathematician known for the Riesz representation theorem, Riesz fractional integration, and his work on Riesz potentials. Riesz's own advisor was Lip\'ot Fej\'er, the leader of the legendary Hungarian school of analysis in Budapest, whose students included John von Neumann, Paul Erd\H{o}s, and George P\'olya. Fej\'er completed his doctorate under Hermann Schwarz (of the Cauchy--Schwarz inequality), who was himself a student of Karl Weierstrass, one of the founders of modern rigorous analysis.
 
 This lineage highlights how Langlands' early training was firmly rooted in classical analysis, spectral theory, and functional analytic structures. While the Langlands Program is today viewed as a cornerstone of algebraic number theory, its conceptual origins were deeply informed by this analytic heritage. Langlands famously utilized these analytical tools---particularly the spectral theory of operators, boundary values, and harmonic analysis---to approach the arithmetic of automorphic forms, merging the rigorous analysis of his academic ancestors with the arithmetic structures of Galois groups.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Langlands Do?}
+\noindent\textbf{What Did Langlands Do?}\par\smallskip
 
 Mathematics has two great streams: number theory (the study of integers, prime numbers, and Diophantine equations) and harmonic analysis (the study of symmetry, waves, and group representations). For most of history, these streams ran separately.
 
 In 1967, Robert Langlands wrote a famous 17-page letter to Andr\'e Weil, outlining a series of conjectures that suggested these two streams are deeply connected. He proposed what is now called the \emph{Langlands program}---a sweeping vision that connects number theory, representation theory, and algebraic geometry.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 The Langlands program is:
 \begin{itemize}
@@ -34,7 +40,7 @@ The Langlands program is:
 \item Connected to theoretical physics through the geometric Langlands program.
 \end{itemize}
 
-\subsection{Signature Metaphor}
+\noindent\textbf{Signature Metaphor}\par\smallskip
 
 Imagine two vast, ancient civilizations that have developed in complete isolation on opposite sides of a planet. One civilization, representing Number Theory and Galois theory, speaks in the language of polynomials, arithmetic equations, and discrete symmetries. They study the hidden structure of prime numbers and the ways roots of equations permute. The other civilization, representing Harmonic Analysis, speaks in the language of continuous waveforms, frequencies, resonance, and smooth infinite-dimensional spaces. They study how waves propagate, how complex vibrations decompose into simpler harmonics, and how continuous symmetries operate on physical fields.
 
@@ -60,7 +66,7 @@ Beyond pure mathematical exploration, the algorithms and results of the Langland
 
 Below is the structured overview of the Approximate Functional Equation algorithm, representing the core numerical method used by libraries like `lcalc` to evaluate L-functions:
 
-\begin{tcolorbox}[colback=white, colframe=abelgray, sharp corners, boxrule=0.5pt, title={Algorithm: Approximate Functional Equation for $L(s)$}]
+\noindent\textbf{Algorithm: Approximate Functional Equation for $L(s)$}\par\smallskip
 \begin{enumerate}
     \item \textbf{Input:} Dirichlet coefficients $a_1, \dots, a_N$; complex gamma factors $\mu_i$; conductor $Q$; root number $\epsilon$; evaluation point $s \in \mathbb{C}$; and a target precision $P$.
     \item \textbf{Determine number of terms:} Set $N_{\text{terms}} \gets \lceil C \cdot \sqrt{Q} \rceil$, where $C$ is a constant scaling with the target precision $P$.
@@ -87,9 +93,9 @@ Below is the structured overview of the Approximate Functional Equation algorith
     L(s) \approx S_1 + X(s) \cdot S_2
     \]
 \end{enumerate}
-\end{tcolorbox}
+\par\medskip
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{Class Field Theory}
 
@@ -109,6 +115,10 @@ certain harmonic functions on the adeles. The Langlands program
 asks: what if the symmetry is more complicated---say, two- or
 three-dimensional? What harmonic objects correspond then?
 \end{knowledgebridge}
+
+\begin{primer}{The $n=1$ dictionary in one example}
+The extension $\mathbb{Q}(i)/\mathbb{Q}$ is abelian: its Galois group has two elements, the identity and complex conjugation. In the $n=1$ case, class field theory packages this symmetry using a one-dimensional character (here, a quadratic Dirichlet character). The Langlands program asks for a comparable dictionary when the symmetry acts on an $n$-dimensional vector space with $n>1$.
+\end{primer}
 
 \subsection{Non-Abelian Extensions}
 
@@ -143,7 +153,7 @@ Harish-Chandra's work on the representation theory of semisimple Lie groups\inde
 
 Harish-Chandra also made deep contributions to harmonic analysis on $p$-adic groups, establishing the foundations on which the local Langlands correspondence is built.
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{The Langlands Correspondence}
 
@@ -311,7 +321,7 @@ Comparing trace formulas for different groups yields deep results on the Langlan
 
 The stable trace formula, developed by Arthur, refines the trace formula by grouping terms into stable conjugacy classes, which are the natural objects for the Langlands correspondence.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{The Langlands Program}
 

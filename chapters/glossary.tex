@@ -25,13 +25,13 @@ This appendix contains short, accessible definitions of the advanced mathematica
 
     \item[Elliptic Curve] A smooth projective curve of genus 1 with a specified base point. Its points form an abelian group via the chord-tangent law. Central to modern number theory (FLT, BSD, cryptography).
 
-    \item[Elliptic Operator] A partial differential operator whose symbol is invertible outside the zero section. Elliptic operators have smooth solutions and finite-dimensional kernel/cokernel; their index is a topological invariant (Atiyah-Singer).
+    \item[Elliptic Operator] A partial differential operator whose principal symbol is invertible outside the zero section. Under suitable regularity and boundary hypotheses, elliptic operators have strong regularity and finite-dimensional kernel/cokernel; their index is a topological invariant in the Atiyah--Singer setting.
 
     \item[Ergodicity] A property of a dynamical system where time averages equal space averages for almost every trajectory. Equivalent to: the only invariant sets have measure 0 or 1.
 
     \item[Étale Cohomology] A cohomology theory for algebraic varieties mimicking singular cohomology but working over fields of positive characteristic. Uses étale covers (analogs of covering spaces) as the site. Essential for proving the Weil conjectures.
 
-    \item[Faltings Height] An arithmetic height function on abelian varieties measuring their complexity. Defined using Arakelov geometry; has the property that only finitely many abelian varieties of bounded height exist in fixed dimension.
+    \item[Faltings Height] An arithmetic height measuring the complexity of an abelian variety. Finiteness statements require fixing the dimension and working up to the appropriate notion of isomorphism (and, in some formulations, a polarization or field of definition).
 
     \item[Galois Representation] A continuous homomorphism from the absolute Galois group $\mathrm{Gal}(\overline{K}/K)$ to a linear group (usually $GL_n$). Encodes arithmetic of varieties (elliptic curves, modular forms) in representation-theoretic terms.
 
@@ -43,7 +43,7 @@ This appendix contains short, accessible definitions of the advanced mathematica
 
     \item[Homotopy Groups] $\pi_n(X)$ classifies maps $S^n \to X$ up to homotopy. Much harder to compute than homology; $\pi_n(S^k)$ are largely unknown. Serre's spectral sequence and mod $\mathcal{C}$ theory gave first systematic results.
 
-    \item[Isogeny] A surjective homomorphism of algebraic groups (e.g., elliptic curves) with finite kernel. In cryptography, isogeny-based cryptosystems (SIDH, CSIDH) use the difficulty of finding isogenies between curves.
+    \item[Isogeny] A surjective homomorphism of algebraic groups (for example, elliptic curves) with finite kernel. Isogenies are important in arithmetic geometry and have inspired cryptographic proposals; SIDH was broken in 2022, so it should not be presented as a currently secure system. Other proposals require separate security assumptions.
 
     \item[K-Theory] A generalized cohomology theory built from vector bundles. $K^0(X)$ is the Grothendieck group of vector bundles on $X$. Bott periodicity: $K(S^{n+2}) \cong K(S^n)$. Essential for Atiyah-Singer index theorem.
 
@@ -51,19 +51,19 @@ This appendix contains short, accessible definitions of the advanced mathematica
 
     \item[Langlands Program] A vast web of conjectures connecting number theory (Galois representations) to harmonic analysis (automorphic forms). For $n=1$: class field theory; $n=2$: modularity theorem; general $n$: Langlands correspondence for $GL_n$.
 
-    \item[Modular Form] A holomorphic function on the upper half-plane with high symmetry under $SL(2,\mathbb{Z})$ (or congruence subgroups) and controlled growth at cusps. Fourier coefficients encode arithmetic; weight $k$ modular forms correspond to Galois representations.
+    \item[Modular Form] A holomorphic function on the upper half-plane satisfying a transformation law under a modular group (often a congruence subgroup), together with a growth condition at the cusps. Fourier coefficients can encode arithmetic; only suitable eigenforms and weights give the standard Galois-representation correspondences.
 
     \item[Modularity Theorem] Every elliptic curve over $\mathbb{Q}$ is modular: its $L$-function equals the $L$-function of a weight-2 cusp form. Proved by Wiles (1995), Taylor-Wiles (1995), Breuil-Conrad-Diamond-Taylor (2001). Implied FLT via Frey-Ribet.
 
     \item[Morse Theory] Studies topology of a manifold via critical points of a smooth function $f: M \to \mathbb{R}$. Nondegenerate critical points of index $\lambda$ correspond to attaching $\lambda$-handles. Morse inequalities relate critical point counts to Betti numbers.
 
-    \item[N-Groups] Finite groups in which every proper subgroup is solvable. Thompson classified all simple N-groups, providing a template for the Classification of Finite Simple Groups.
+    \item[N-Groups] Finite groups whose relevant local subgroups (normalizers of nontrivial $p$-subgroups) are solvable. This notion belongs to Thompson's local analysis and should not be confused with a minimal simple group, whose every proper subgroup is solvable.
 
     \item[Perfectoid Space] A class of $p$-adic analytic spaces (Scholze) where the $p$-th power map is an isomorphism on the structure sheaf. Allows comparison of characteristic $p$ and characteristic 0 geometry; central to modern $p$-adic Hodge theory and Langlands.
 
     \item[Postnikov Tower] A decomposition of a space $X$ into stages $X \to \cdots \to X_n \to X_{n-1} \to \cdots \to *$ where each fiber is an Eilenberg-Mac Lane space $K(\pi_n(X), n)$. Used by Serre to compute homotopy groups via spectral sequences.
 
-    \item[Selmer Group] A finite subgroup of Galois cohomology $H^1(K, E)$ (for an elliptic curve $E$) defined by local conditions. Controls the Mordell-Weil group $E(K)$ and the Tate-Shafarevich group $\mathrm{Sha}(E/K)$. Central to BSD conjecture.
+    \item[Selmer Group] An $n$-Selmer group is a finite subgroup of Galois cohomology $H^1(K,E[n])$ defined by local conditions. It fits into an exact sequence relating $E(K)/nE(K)$ to the $n$-torsion of the Tate--Shafarevich group and is central to descent and the BSD conjecture.
 
     \item[Serre Class] A collection of abelian groups closed under subgroups, quotients, extensions, and $\otimes$/$\mathrm{Tor}$. Examples: finite groups, $p$-groups, torsion groups. Serre's mod $\mathcal{C}$ Hurewicz theorem computes homotopy groups modulo a class.
 

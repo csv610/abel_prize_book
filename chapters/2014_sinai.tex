@@ -1,22 +1,28 @@
-\chapter{Yakov G. Sinai (2014)}
+\chapter{2014: Yakov G. Sinai}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
+
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
+
+How can deterministic systems produce reliable statistical laws even when their trajectories look chaotic? Sinai developed ergodic, entropy, and mixing methods that make this transition from dynamics to probability precise.
+
+\section{Biography}
 
 Yakov Grigorievich Sinai was born on 21 September 1935 in Moscow, Russia. He studied at Moscow State University, where he completed his PhD in 1960 under the supervision of Andrey Kolmogorov. His doctoral dissertation on the entropy of dynamical systems marked the beginning of a career that would fundamentally reshape the mathematical foundations of statistical mechanics and dynamical systems theory. He held positions at Moscow State University and the Landau Institute for Theoretical Physics, and since 1993, he has been a professor at Princeton University. Sinai has received numerous honors, including the Wolf Prize in Mathematics (1997), the Nemmers Prize (2002), and the Abel Prize (2014).
 
 Sinai was a member of the legendary Russian school of mathematics that flourished in Moscow in the mid-twentieth century, alongside figures like Kolmogorov, Arnold, and Novikov. His work is characterized by a rare combination of mathematical rigor and physical intuition, allowing him to tackle fundamental problems in both pure and applied mathematics.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Sinai Do?}
+\noindent\textbf{What Did Sinai Do?}\par\smallskip
 
 Imagine a gas of billions of molecules bouncing around inside a sealed box. Each molecule follows Sir Isaac Newton's laws of motion, colliding with the walls and with other molecules. It is impossible to track every single molecule. But we can predict the macroscopic behavior: the gas will settle into equilibrium, with a uniform temperature and pressure throughout the box.
 
 This, in a nutshell, is the mystery that Yakov Sinai helped to explain. How do the deterministic laws of physics at the microscopic level produce the predictable, statistical behavior we observe at the macroscopic level?
 
-The mathematical framework for this explanation is called \emph{ergodic theory\index{Ergodic theory}}. Sinai proved that for certain idealized systems---most famously, a gas of hard spheres (like billiard\index{Sinai billiards} balls)---the motion is indeed chaotic and unpredictable at the microscopic level, which is exactly why the statistical laws of thermodynamics work.
+The mathematical framework for this explanation is called \emph{ergodic theory\index{Ergodic theory}}. Sinai proved deep chaos and statistical properties for important idealized systems---most famously, dispersing billiards\index{Sinai billiards}. These results illuminate why statistical descriptions can emerge from deterministic dynamics, although they do not by themselves constitute a complete derivation of thermodynamics.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Sinai's work provides the mathematical foundation for:
 \begin{itemize}
@@ -33,9 +39,9 @@ Sinai's work provides the mathematical foundation for:
 \item \textbf{Economics}: Financial markets exhibit chaotic fluctuations. Sinai's work on dynamical systems helps economists understand the statistical properties of market movements.
 \end{itemize}
 
-\subsection{The Big Picture Question}
+\noindent\textbf{The Big Picture Question}\par\smallskip
 
-Sinai's overarching contribution is to provide a rigorous mathematical foundation for the second law of thermodynamics---the law that entropy always increases. While Boltzmann and Gibbs had proposed statistical explanations in the nineteenth century, it was Sinai and his collaborators who put these explanations on a firm mathematical footing by proving that the underlying dynamics are chaotic enough to justify the statistical assumptions.
+Sinai's work provided rigorous models in which chaotic dynamics, invariant measures, and entropy can be studied precisely. These results strengthen the mathematical foundations of statistical mechanics, but the macroscopic second law requires additional physical assumptions and is not a single theorem of Sinai's.
 
 
 \begin{center}
@@ -51,7 +57,7 @@ Sinai's overarching contribution is to provide a rigorous mathematical foundatio
 \end{tikzpicture}
 \end{center}
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{The Boltzmann--Gibbs Program}
 
@@ -87,7 +93,7 @@ The challenge Sinai addressed was:
 \item Can we derive the Boltzmann equation from Newtonian mechanics?
 \end{enumerate}
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{Entropy of Dynamical Systems}
 
@@ -125,7 +131,7 @@ Deterministic chaos means that a system's future is completely determined by its
 
 The curvature of the obstacles causes nearby trajectories to diverge exponentially. More precisely, the collision with a curved obstacle is a defocusing mechanism: a bundle of parallel incoming trajectories becomes divergent after reflection. This creates the positivity of the Lyapunov exponents and the hyperbolicity of the system.
 
-The key inequality: for a collision with a circular obstacle of radius $R$ at distance $d$, the angle between two nearby trajectories grows by a factor of $1 + 2d/R$ per collision. Over many collisions, this compounds to exponential growth.
+The amount of separation between nearby trajectories depends on the free-flight length, the obstacle curvature, and the collision angle. There is no single factor $1+2d/R$ that describes every collision. In a dispersing billiard, the geometric defocusing mechanism yields expanding and contracting directions, and under standard hypotheses the expansion accumulates exponentially.
 
 A more precise analysis uses the collision map $T: M \to M$, where $M$ is the collision space (the set of collision points together with the reflection angles). The derivative $DT$ has eigenvalues $\lambda_1 > 1 > \lambda_2$, with $\lambda_1 \lambda_2 = 1$ (since the map is area-preserving). The Lyapunov exponent is:
 \[
@@ -193,7 +199,7 @@ For a one-dimensional lattice system with interaction potential $\Phi$, a Gibbs 
 \]
 where $H_i$ is the Hamiltonian of the interaction of site $i$ with all other sites.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{The KS-Entropy}
 
@@ -206,13 +212,13 @@ It plays the role for dynamical systems that Shannon entropy plays for informati
 
 \subsection{Ergodicity of Hard-Sphere Systems}
 
-Sinai proved that the system of $N$ hard spheres in a periodic box is ergodic for $N \geq 2$. This was the first rigorous proof of ergodicity for a realistic model of a gas.
+For suitable hard-ball systems in a periodic box, Sinai and collaborators proved ergodicity under the geometric and dimensional hypotheses of the model. This was a landmark rigorous result for a realistic class of gas models; the hypotheses matter, so it should not be read as an unconditional statement for every $N$ and every configuration.
 
-The proof uses the technique of \emph{temporal flipping} and shows that the collision dynamics creates exponential instability. The method was later extended by Bunimovich, Liverani, Wojtkowski, and others. The hard-sphere system is now known to be Bernoulli (the strongest mixing property) for $N \geq 2$.
+The proof combines geometric control of collisions with hyperbolicity and ergodic-theoretic arguments. Later work established stronger mixing properties for important subclasses of these systems, but those conclusions also depend on the precise model and hypotheses.
 
 \subsection{The Boltzmann--Sinai Theorem}
 
-Sinai proved that the Boltzmann equation can be derived from Newtonian dynamics in the Boltzmann--Grad limit (low density, large number of particles). This limit, known as the Boltzmann--Sinai theorem, provides the rigorous connection between microscopic and macroscopic descriptions of gases.
+The Boltzmann--Grad limit asks whether Newtonian dynamics approaches the Boltzmann equation at low density and large particle number. Lanford proved a short-time version under restrictive assumptions; Sinai's broader work on dynamical systems and statistical mechanics belongs to the surrounding rigorous framework, but this result should not be attributed to a single ``Boltzmann--Sinai theorem.''
 
 The Boltzmann--Grad limit scales the number of particles $N$ and their diameter $\epsilon$ such that $N \epsilon^{d-1} = \text{constant}$ as $\epsilon \to 0$ and $N \to \infty$. In this limit:
 \begin{itemize}

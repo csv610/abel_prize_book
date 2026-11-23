@@ -1,6 +1,12 @@
-\chapter{John G. Thompson (2008)}
+\chapter{2008: John G. Thompson}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
+
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
+
+How can local information reveal the global structure of a finite group? Thompson's theorems, including the odd-order theorem, supplied decisive tools for the classification of finite simple groups.
+
+\section{Biography}
 
 John Thompson was born on 13 October 1932 in Ottawa, Kansas, USA. He studied at Yale University and the University of Chicago, where he completed his PhD in 1959 under the supervision of Saunders Mac Lane. He held positions at the University of Chicago, the University of Cambridge, and the University of Florida. Thompson received the Abel Prize (jointly with Tits) in 2008, the Fields Medal in 1970, the Wolf Prize in 1992, and the Steele Prize in 2000.
 
@@ -10,17 +16,17 @@ John Thompson's mathematical ancestry is rooted in the very foundations of moder
 
 On the other side of this lineage, Thompson has been an exceptionally influential mentor, guiding a generation of algebraic researchers. Among his doctoral students is Robert Griess\index{Griess, Robert}, who famously constructed the Monster group\index{Monster group} (the largest sporadic simple group) by hand in 1982. Other prominent students include Richard Lyons and Ronald Solomon, who would go on to lead the second-generation classification program of finite simple groups. Through this rich network of teachers and students, Thompson's conceptual style has become deeply embedded in algebraic research worldwide.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did they Do?}
+\noindent\textbf{What Did Thompson Do?}\par\smallskip
 
 Imagine you have a collection of shapes---triangles, squares, pentagons---and you want to understand all the ways you can rotate and reflect them so they land back on themselves. For a square, there are 8 such motions: 4 rotations and 4 reflections. For a regular pentagon, there are 10. This collection of motions is called a \emph{symmetry group}.
 
 Now imagine the ultimate challenge: classify all possible symmetry groups, in any number of dimensions, with any number of elements. This is the problem of classifying \emph{finite simple groups}---the atomic building blocks of all finite symmetry groups. Thompson played a central role in this monumental achievement.
 
-\paragraph{Thompson's Contribution:} Thompson proved that every finite group of odd order is solvable---the celebrated "odd order theorem" (also called the Feit--Thompson theorem). This was the first major step toward the classification of all finite simple groups. He also discovered several new sporadic simple groups, developed the theory of N-groups that became the template for the entire classification program, and uncovered deep connections between finite groups and modular forms that anticipated the monstrous moonshine phenomenon.
+\paragraph{Thompson's Contribution:} With Walter Feit, Thompson proved that every finite group of odd order is solvable---the celebrated Feit--Thompson theorem. His later work on local subgroup structure, minimal simple groups, and several sporadic groups helped shape the classification program. The connection with monstrous moonshine is historically later and should not be presented as a direct theorem of Thompson's work.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Symmetry groups are everywhere in mathematics and physics:
 
@@ -34,7 +40,7 @@ Symmetry groups are everywhere in mathematics and physics:
 
 The classification of finite simple groups is one of the greatest intellectual achievements of all time, comparable to the classification of chemical elements in the periodic table.
 
-\subsection{Signature Metaphor}
+\noindent\textbf{Signature Metaphor}\par\smallskip
 
 To grasp the essence of Thompson's contribution, imagine a massive archaeological sieve designed to sort a vast desert of ancient symmetry artifacts. In this desert, the artifacts are finite groups, representing every conceivable form of discrete rotation, reflection, and permutation in higher dimensions. The ultimate goal is to find the "indivisible atoms" of symmetry—the finite simple groups.
 
@@ -42,7 +48,7 @@ Before Thompson's work, the desert was unstructured, and mathematicians did not 
 
 \section{Behind the Breakthrough: The Human Story}
 
-The story of the Feit-Thompson theorem is a saga of intellectual courage, stubborn persistence, and the breaking of long-held mathematical taboos. In the late 1950s, finite group theory was widely seen as a stagnant field. The quest to classify all finite simple groups was considered by many to be a fool's errand, an impossibly complex task that would lead only to dead ends. When Walter Feit, an expert in representation theory, and John Thompson, a brilliant young PhD graduate, set out to prove William Burnside's 1911 conjecture that every group of odd order is solvable, they were warned by senior colleagues that the problem was far too difficult.
+Walter Feit and John Thompson proved that every finite group of odd order is solvable. Published in 1963, their proof was a landmark in finite group theory and, at the time, the longest published mathematical proof. The result established a strong structural fact about groups of odd order and contributed important methods to the later classification of finite simple groups.
 
 Working at Cornell University and the University of Chicago, the two mathematicians embarked on an intense collaboration that lasted for over two years. Their offices were filled with towering piles of scratch paper covered in complex calculations of group characters and subgroup structures. As they pushed deeper into the proof, they realized that standard techniques were insufficient. To overcome the obstacles, they had to invent entirely new mathematical tools, such as the theory of signalizer functors and complex character-theoretic bounds, which had never been conceived before.
 
@@ -92,7 +98,7 @@ The Schreier-Sims algorithm is particularly crucial. Given a set of generating p
 
 Beyond computer science, group-theoretic algorithms find application in quantum error-correcting codes, where the stabilizer formalism uses finite abelian and non-abelian groups to protect quantum information from decoherence. In structural chemistry and crystallography, symmetry groups classify the 230 space groups of crystals, allowing software to automate the analysis of X-ray diffraction data and predict the physical properties of new materials.
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{Group Theory and Symmetry}
 
@@ -184,7 +190,7 @@ Classifying finite simple groups is like creating a periodic table for symmetry.
 \label{fig:finite_simple_groups_thompson}
 \end{figure}
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{Thompson's Odd Order Theorem}
 
@@ -200,11 +206,11 @@ The Feit--Thompson theorem says: every finite group of odd order is solvable. In
 
 \subsection{Thompson's N-Group Theory}
 
-Thompson developed the theory of \emph{N-groups}---finite groups in which every proper subgroup is solvable. He classified all simple N-groups in a monumental series of papers, showing that they are exactly the minimal simple groups (those whose proper subgroups are all solvable).
+Thompson developed the theory of finite \emph{N-groups}, in which the relevant local subgroups (normalizers of nontrivial $p$-subgroups) are solvable. This should be distinguished from a \emph{minimal simple group}, whose every proper subgroup is solvable. The two notions are related but are not definitions of one another.
 
 This work provided the foundation for the classification by reducing the general problem to the analysis of specific configurations.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{The Feit--Thompson Theorem}
 

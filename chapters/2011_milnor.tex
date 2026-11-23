@@ -97,26 +97,13 @@ His construction proceeds as follows. Consider the total space $M_{k,l}$ of an $
 \]
 where $f_{k,l}: S^3 \to SO(4)$ is a map of type $(k,l)$ and ``$\cdot$'' denotes the action of $SO(4)$ on $S^3$.
 
-Using Morse theory, Milnor showed that $M_{k,l}$ has exactly two critical points (a maximum and a minimum), implying it is homeomorphic to $S^7$. The topological type is therefore $S^7$.
+For suitable bundle parameters, $M_{k,l}$ is a homotopy 7-sphere. Milnor proved that his examples are homeomorphic to $S^7$ but not diffeomorphic to the standard smooth sphere. They cannot have a Morse function with exactly two critical points, since that would force diffeomorphism to the standard sphere.
 
-However, the smooth type depends on $(k,l)$. The Pontryagin class $p_1(M_{k,l})$ can be computed using the following reasoning. The tangent bundle of $M_{k,l}$, when restricted to the zero section $S^4$, splits as the tangent bundle of $S^4$ plus the normal bundle (the $S^3$-bundle itself). The Pontryagin class $p_1$ of $S^4$ is zero, so $p_1(M_{k,l})$ comes entirely from the bundle.
+The smooth type depends on the bundle parameters. For homotopy-sphere total spaces, the tangent bundle has no nonzero first Pontryagin class on the sphere itself because $H^4(S^7)=0$; smooth structures are instead distinguished through invariants of bounding manifolds.
 
-The computation yields:
-\[
-p_1(M_{k,l}) = \pm 2(k-l) \cdot u,
-\]
-where $u \in H^4(S^4; \mathbb{Z})$ is the fundamental class.
+Characteristic-number calculations are made on an 8-dimensional manifold bounding the homotopy sphere. The sphere itself has trivial fourth cohomology, so its first Pontryagin class cannot be a nonzero class in $H^4(M_{k,l};\mathbb{Z})$.
 
-The Hirzebruch signature theorem states that for an 8-dimensional manifold $M$ (note that $M_{k,l}$ is 7-dimensional, but its product with $S^1$ is 8-dimensional, and the signature is multiplicative), the signature $\tau(M)$ is related to the Pontryagin classes by:
-\[
-\tau(M) = \frac{1}{45}(7p_2 - p_1^2)[M].
-\]
-
-Applying this to $M_{k,l} \times S^1$ and simplifying gives:
-\[
-\text{signature}(M_{k,l}) = \frac{(k-l)^2 - 1}{45},
-\]
-which is an integer only when $k-l \equiv \pm 1 \pmod{7}$, and the value mod 28 distinguishes the smooth structures.
+The Hirzebruch signature theorem relates the signature of a closed 8-manifold to its Pontryagin numbers. Here, characteristic-number calculations on bounding manifolds, together with the Eells--Kuiper invariant, distinguish smooth structures on homotopy 7-spheres. Applying the signature formula to $M_{k,l}\times S^1$ is not a valid way to compute a signature for $M_{k,l}$.
 
 \begin{figure}[htbp]
 \centering
@@ -170,10 +157,10 @@ The Hirzebruch signature theorem was essential because it connected a topologica
 Milnor's use of the signature theorem was the first time this connection was exploited to produce new smooth invariants.
 
 \begin{bigidea}
-Milnor's revolutionary insight was to use the \textbf{Hirzebruch signature theorem} as a detector of smooth structure. The signature is a topological invariant, but the Pontryagin classes are smooth invariants. By forcing the signature formula to yield an integer, Milnor obtained a Diophantine condition $(k-l)^2 \equiv 1 \pmod{45}$ that selects exactly the dimensions where exotic spheres exist.
+Milnor used characteristic classes and the signature theorem as part of the investigation of smooth structures. The signature theorem applies to closed manifolds of dimension divisible by four; for homotopy 7-spheres, smooth structures are distinguished using invariants derived from bounding 8-manifolds.
 \end{bigidea}
 
-\subsection{Morse Theory as the Analytical Foundation}
+\subsection{Morse Theory as a Topological Tool}
 
 Morse theory is the study of the relationship between the topology of a manifold and the critical points of smooth functions on it. Milnor's brilliant insight was to use Morse theory not just to study given manifolds, but to identify unknown manifolds.
 
@@ -184,25 +171,21 @@ The fundamental theorem of Morse theory states:
 M \simeq \text{CW-complex with one cell of dimension $\lambda$ for each critical point of index $\lambda$}.
 \]
 
-If $f$ has only two critical points (a minimum of index 0 and a maximum of index $n$), then $M$ has the homotopy type of $S^n$. If $M$ is also simply connected and $n \geq 5$, then by Smale's $h$-cobordism theorem, $M$ is homeomorphic to $S^n$.
+If a compact connected manifold has a Morse function with only a minimum and a maximum, then it is diffeomorphic to a standard sphere. Exotic spheres therefore require more complicated Morse functions, even though they are homotopy equivalent to spheres.
 
-Milnor showed that $M_{k,l}$ admits a Morse function with exactly two critical points by constructing an explicit function on the total space. The function is roughly:
-\[
-f([x,u]) = \frac{\text{Re}(u_1)}{\sqrt{1 + |x|^2}},
-\]
-where $x \in \mathbb{R}^4$ is a coordinate on $S^4$ (using stereographic projection) and $u = (u_1, u_2) \in S^3 \subset \mathbb{C}^2$.
+Milnor used Morse-theoretic and bundle arguments to analyze these manifolds. The existence of exotic smooth structures is detected by comparing invariants of the sphere with those of an 8-manifold that it bounds.
 
 \subsection{The Kervaire--Milnor Classification}
 
 Milnor and Michel Kervaire systematically studied the set $\Theta_n$ of homotopy $n$-spheres (smooth manifolds homeomorphic to $S^n$) in their landmark 1963 paper. They showed:
 \begin{itemize}
 \item $\Theta_n$ is a finite abelian group under connected sum.
-\item For $n \geq 5$, $\Theta_n$ is isomorphic to the cokernel of the $J$-homomorphism $\pi_n(SO) \to \pi_n^S$ (the stable homotopy groups of spheres).
+\item For $n \geq 5$, the groups $\Theta_n$ fit into an exact sequence involving the subgroup of spheres bounding parallelizable manifolds and the cokernel of the stable $J$-homomorphism; they are not in general simply the cokernel of $J$.
 \item The group $\Theta_n$ is trivial for $n = 1,2,3,5,6$.
-\item $\Theta_7 \cong \mathbb{Z}_{28}$, $\Theta_8 \cong \mathbb{Z}_2$, $\Theta_9 \cong \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_2$, etc.
+\item $\Theta_7 \cong \mathbb{Z}_{28}$, $\Theta_8 \cong \mathbb{Z}_2$, and $\Theta_9 \cong \mathbb{Z}_8$.
 \end{itemize}
 
-The relationship with the $J$-homomorphism is particularly deep. The $J$-homomorphism $J: \pi_k(SO) \to \pi_{k}^S$ maps a rotation of $S^k$ to a diffeomorphism of $S^{n+k}$ via the clutching construction. The cokernel of $J$ measures the smooth structures on spheres that are not ``linear''---those that cannot be realized as the boundary of a parallelizable manifold.
+The stable $J$-homomorphism sends homotopy classes of vector-bundle automorphisms to stable homotopy classes of spheres. Its cokernel is one ingredient in the classification of homotopy spheres, alongside the groups of spheres that bound parallelizable manifolds.
 
 \section{Biggest Contributions and New Tools}
 
@@ -211,15 +194,11 @@ The relationship with the $J$-homomorphism is particularly deep. The $J$-homomor
 Milnor's 1956 construction used 3-sphere bundles over $S^4$ with clutching functions $S^3 \to SO(4)$ classified by pairs of integers $(k,l)$. The total space $M_{k,l}$ satisfies:
 \begin{itemize}
 \item It is homeomorphic to $S^7$ (by the Poincar\'e conjecture for $n=7$, then a theorem).
-\item It is diffeomorphic to $S^7$ if and only if $k + l = \pm 1$ (in which case it is the standard sphere).
-\item For $k-l = 1$, the manifold generates the group $\Theta_7 \cong \mathbb{Z}_{28}$ of homotopy 7-spheres.
+\item For suitable choices of the clutching parameters, the total spaces are homotopy spheres, and some have exotic smooth structures.
+\item The group of oriented diffeomorphism classes of homotopy 7-spheres is $\Theta_7 \cong \mathbb{Z}_{28}$.
 \end{itemize}
 
-The key invariant is the Hirzebruch signature:
-\[
-\text{signature}(M_{k,l}) = \frac{(k-l)^2 - 1}{45},
-\]
-which is an integer only when $k-l \equiv \pm 1 \pmod{7}$, and the value mod 28 distinguishes the smooth structures.
+The key distinction is detected by invariants of a bounding 8-manifold, including the Eells--Kuiper invariant; the 7-sphere itself has no signature.
 
 \subsection{Morse Theory}
 
@@ -258,7 +237,7 @@ f(x) = f(p) - x_1^2 - \cdots - x_\lambda^2 + x_{\lambda+1}^2 + \cdots + x_n^2.
 }
 
 % Surface (mountain landscape)
-\draw[thick, fill=abelfill, smooth] 
+\draw[thick, fill=abelfill, smooth]
   plot[domain=0:5.5, samples=100] (\x, {0.8 + 2.0*exp(-(\x-2.5)^2/1.5) + 0.6*sin(deg(\x)*1.8)});
 
 % Critical points
@@ -382,7 +361,7 @@ The $h$-cobordism theorem has profound consequences:
 
 \subsection{Hyperbolic Geometry and the Milnor Conjecture}
 
-In geometric group theory, Milnor studied the growth of groups. The Milnor--Wolf theorem states that a finitely generated solvable group either has polynomial growth and is virtually nilpotent, or has exponential growth. This was a precursor to Gromov's theorem on groups of polynomial growth.
+In geometric group theory, Milnor studied the growth of groups. For finitely generated solvable groups, the Milnor--Wolf theorem says that polynomial growth is equivalent to being virtually nilpotent; otherwise, growth is exponential. Gromov later proved the corresponding polynomial-growth characterization for all finitely generated groups.
 
 More precisely, for a finitely generated group $G$ with generating set $S$, the growth function is:
 \[
@@ -397,7 +376,7 @@ The Milnor--Wolf theorem states:
 
 Milnor also made deep contributions to the study of negatively curved manifolds. The Milnor--Švarc lemma states that if $G$ acts properly discontinuously and cocompactly by isometries on a geodesic metric space $X$, then $G$ is finitely generated and quasi-isometric to $X$. This fundamental result connects the geometry of manifolds to the algebraic structure of their fundamental groups.
 
-On curvature and topology, Milnor proved a theorem relating sectional curvature to the growth of the fundamental group: if a complete Riemannian manifold $M$ has nonnegative Ricci curvature, then $\pi_1(M)$ has polynomial growth. Conversely, if $M$ has negative sectional curvature, then $\pi_1(M)$ has exponential growth.
+For a closed Riemannian manifold with nonnegative Ricci curvature, Milnor proved that the fundamental group has polynomial growth. For a closed manifold with strictly negative sectional curvature, the fundamental group has exponential growth.
 
 \subsection{The Milnor Invariant in Knot Theory}
 
@@ -558,7 +537,7 @@ Key results include:
 
 \subsection{The Smooth Poincaré Conjecture}
 
-The smooth Poincaré conjecture asks: is the standard smooth $n$-sphere the unique smooth manifold homeomorphic to $S^n$? The answer is known for all $n$ except $n=4$:
+The smooth Poincaré conjecture in dimension four asks whether every smooth manifold homeomorphic to $S^4$ is diffeomorphic to the standard smooth $S^4$. This remains open. In other dimensions, exotic smooth spheres are known in many dimensions, so uniqueness does not hold in general.
 \begin{itemize}
 \item $n=1,2,3$: True (classical).
 \item $n=4$: Open.

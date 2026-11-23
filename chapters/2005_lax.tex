@@ -1,14 +1,22 @@
-\chapter{Peter D. Lax (2005)}
+\chapter{2005: Peter D. Lax}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
 
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
 
+How should we understand and compute waves when smooth data develop shock discontinuities? Lax used conservation laws, entropy conditions, and stability ideas to make such nonlinear equations both mathematically tractable and numerically reliable.
+
+\section{Biography}
 
 Peter David Lax was born on 1 May 1926 in Budapest, Hungary. He moved to the United States in 1941 to escape the Nazi persecution of Jews. He studied at New York University (NYU), where he earned his bachelor's degree in 1947 and his PhD in 1949 under the supervision of Kurt Friedrichs. Lax spent most of his career at NYU, where he became the director of the Courant Institute of Mathematical Sciences (1972--1980). He received numerous honors, including the Abel Prize in 2005, the National Medal of Science (1986), and the Wolf Prize (1987).
 
-\section{High-Level View for a General Audience}
+\subsection{Mathematical Lineage}
 
-\subsection{What Did Lax Do?}
+Peter Lax's academic lineage is a direct link to the golden age of European mathematical physics. His doctoral advisor at New York University was Kurt O. Friedrichs, a giant of twentieth-century analysis. Friedrichs, in turn, was a student and close collaborator of Richard Courant, who founded the institute that bears his name. Courant himself was advised by the legendary David Hilbert at the University of G\"ottingen. This lineage connects Lax directly to the G\"ottingen school of mathematics, which pioneered the rigorous, physically motivated study of partial differential equations. Lax's work beautifully reflects this legacy, combining deep, abstract functional analysis with an intuitive grasp of physical phenomena and a pioneering commitment to numerical computation.
+
+\section{Intuition and First Examples}
+
+\noindent\textbf{What Did Lax Do?}\par\smallskip
 
 Imagine you are standing on the shore watching ocean waves roll in. The water moves, the wave shape changes, and eventually the wave breaks. This complex motion is described by a set of equations called \emph{partial differential equations} (PDEs). Peter Lax spent his career developing the mathematical tools to understand these equations---not just for water waves, but for shock waves, sound waves, and all kinds of wave phenomena.
 
@@ -24,7 +32,7 @@ Lax developed three key ideas that transformed the field:
 \item \textbf{Lax pairs}: A surprising connection between nonlinear wave equations and problems in linear algebra, which allowed mathematicians to solve some nonlinear equations exactly.
 \end{enumerate}
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 The equations Lax studied describe the physical world at every scale---from quantum mechanics to galaxy formation. His methods are used in:
 
@@ -39,6 +47,11 @@ The equations Lax studied describe the physical world at every scale---from quan
 
 Every time you check a weather forecast, drive a car designed with computer simulations, or receive a medical scan, you are benefitting from the mathematics of Peter Lax.
 
+\noindent\textbf{Signature Metaphor}\par\smallskip
+
+In standard wave dynamics, when two waves collide, they interfere with one another, scattering, dispersing, or combining in complex ways that permanently alter their initial shapes. This is the behavior we expect of physical systems, where energy is dissipated and configurations change. However, Lax's work on integrable systems revealed a completely different, almost magical behavior in certain nonlinear systems: waves that collide like billiard\index{Sinai billiards} balls and pass right through each other, emerging completely unchanged.
+
+Imagine two solitary waves, known as solitons\index{Solitons}, traveling along a narrow canal toward one another. As they draw close, they merge into a single, complex wave structure, seemingly losing their individual identities. Yet, a moment later, they emerge from the collision, continuing along their paths with their original shapes, heights, and speeds perfectly preserved, experiencing only a tiny phase shift. This metaphor highlights the hidden order within seemingly chaotic nonlinear equations: behind the complex surface dynamics lies an infinite set of conservation laws that act as invisible constraints, preserving the identity of the waves through their interactions.
 
 \begin{center}
 \begin{tikzpicture}[scale=0.8]
@@ -50,7 +63,57 @@ Every time you check a weather forecast, drive a car designed with computer simu
 \end{tikzpicture}
 \end{center}
 
-\section{The Origin of the Problem}
+\section{Behind the Breakthrough: The Human Story}
+
+Peter Lax's journey to the heights of mathematical achievement was forged in the turbulent fires of the mid-twentieth century. Growing up in Budapest in a highly intellectual secular Jewish family, Lax's mathematical talents were recognized early by his parents, both of whom were physicians, and by Hungary's legendary mathematical community. However, in 1941, as the shadow of Nazi Germany grew longer over Europe, his family made the painful but life-saving decision to flee. Traveling across Europe to Lisbon, they boarded one of the last passenger ships to the United States, arriving in New York City when Lax was just fifteen years old. The sudden transition from the classical schools of Budapest to the bustling classrooms of Stuyvesant High School was stark, but Lax's extraordinary mathematical ability quickly shone through, catching the attention of faculty at New York University.
+
+Lax's education was soon interrupted by World War II when he was drafted into the United States Army. Recognizing his scientific acumen, the military assigned him to the theoretical division at Los Alamos to work on the Manhattan Project. At Los Alamos, the teenage Lax found himself working alongside mathematical giants like John von Neumann, Richard Feynman, Enrico Fermi, and Stanislaw Ulam. He was tasked with performing the exhausting manual calculations required to model the implosion dynamics of the atomic bomb, using early desktop mechanical calculators. This experience was deeply formative. Under von Neumann's mentorship, Lax developed a profound appreciation for the role of computational mathematics and realized that computers would permanently reshape the study of partial differential equations and mathematical physics.
+
+Returning to NYU after the war, Lax completed his undergraduate and doctoral studies, earning his PhD in 1949 under the direction of Kurt O. Friedrichs. The Courant Institute of Mathematical Sciences was rapidly becoming the global epicenter of applied mathematics, and Lax was at its heart. He married Anneli Cahn, a brilliant mathematician in her own right, and the two became beloved figures in the mathematical community. Lax’s style of research was heavily shaped by Friedrichs' physical intuition and Richard Courant’s insistence that pure mathematical analysis must never be disconnected from physical reality. This philosophy guided Lax as he tackled the mathematical challenges of the Cold War era, where shock waves in aerodynamics and nuclear physics demanded rigorous and stable computational algorithms.
+
+\section{Applied Science and Computational Algorithms}
+
+The mathematical discoveries of Peter Lax form the bedrock of modern Computational Fluid Dynamics (CFD). When an aircraft flies at supersonic speeds or a space shuttle re-enters the atmosphere, shock waves form around the vehicle. Mathematically, these shock waves represent discontinuities where physical variables like pressure and density jump abruptly over infinitely small distances, meaning that space derivatives become undefined. Early attempts to simulate these equations on computers resulted in immediate instability, with codes either crashing or producing wildly oscillating, non-physical solutions. By introducing the Lax--Friedrichs scheme, Lax showed that adding a carefully calibrated amount of numerical viscosity (or dissipation) could smooth out these discontinuities at the grid scale, stabilizing the calculation and allowing computers to capture shock wave profiles accurately.
+
+In the realm of telecommunications, Lax's discoveries in soliton theory are actively applied to fiber-optic communications. The propagation of light pulses through an optical fiber is described by the nonlinear Schr\"odinger equation, an integrable system that admits soliton solutions. In standard optical transmission, pulses disperse and lose their shape over long distances, requiring frequent electronic regeneration. Because solitons are self-reinforcing waves that preserve their shape, they can transmit high-speed data across oceans with minimal signal degradation. Engineers use Lax's inverse scattering transform (IST) and numerical algorithms like the Split-Step Fourier Method (SSFM) to model and optimize pulse propagation in transoceanic fiber-optic networks, maximizing bandwidth and transmission efficiency.
+
+Modern scientific software libraries and packages, such as MATLAB's PDE Toolbox, Python's \texttt{SciPy}, and the specialized conservation laws package \texttt{Clawpack} (Conservation Laws Package), directly implement numerical methods based on Lax's theoretical foundations. \texttt{Clawpack}, for instance, is used globally by geophysicists and civil engineers to simulate storm surges, volcanic flows, and tsunamis. These packages solve systems of hyperbolic equations by solving Riemann problems at each cell interface, a technique that relies on Lax's mathematical analysis of shock and rarefaction waves.
+
+The primary numerical tool for simulating one-dimensional conservation laws is the classic Lax--Friedrichs scheme. Below is the structured pseudocode for the algorithm, illustrating how numerical dissipation is incorporated to ensure stability:
+
+\begin{center}
+\begin{minipage}{0.95\textwidth}
+\noindent\textbf{Algorithm: 1D Lax--Friedrichs Scheme}\par\smallskip
+\begin{tabbing}
+\quad \= \quad \= \quad \= \quad \= \kill
+\textbf{Input:} \\
+\> Initial data $u_0(x)$ for $x \in [X_L, X_R]$.\\
+\> Spatial step size $\Delta x$, time step size $\Delta t$, total time $T$.\\
+\> Flux function $f(u)$ and its derivative $f'(u)$.\\
+\\
+\textbf{Initialization:} \\
+\> Calculate number of spatial intervals $M = (X_R - X_L)/\Delta x$.\\
+\> Calculate number of time steps $N = T/\Delta t$.\\
+\> Define spatial grid points $x_j = X_L + j\Delta x$ for $j = 0, \dots, M$.\\
+\> Set initial values: $u_j^0 = u_0(x_j)$ for $j = 0, \dots, M$.\\
+\\
+\textbf{Time Integration:} \\
+\> \textbf{For} $n = 0$ \textbf{to} $N-1$ \textbf{do}:\\
+\>\> \textbf{For} $j = 1$ \textbf{to} $M-1$ \textbf{do}:\\
+\>\>\> Compute Lax--Friedrichs update:\\
+\>\>\> $u_j^{n+1} = \frac{1}{2}(u_{j+1}^n + u_{j-1}^n) - \frac{\Delta t}{2\Delta x}(f(u_{j+1}^n) - f(u_{j-1}^n))$\\
+\>\> \textbf{End For}\\
+\>\> Apply boundary conditions (e.g., periodic: $u_0^{n+1} = u_{M-1}^{n+1}$, $u_M^{n+1} = u_1^{n+1}$).\\
+\> \textbf{End For}\\
+\\
+\textbf{Output:} \\
+\> Approximate solution vector $u^N$ at final time $T$.
+\end{tabbing}
+\par\medskip
+\end{minipage}
+\end{center}
+
+\section{Problem Context and Prerequisites}
 
 \subsection{The Equations of Continuum Mechanics}
 
@@ -72,8 +135,6 @@ A conservation law says that a physical quantity --- mass, momentum, or energy -
 \end{knowledgebridge}
 
 \subsection{Shock Waves}
-
-A striking feature of nonlinear conservation laws is that smooth initial data can develop discontinuities in finite time. These discontinuities are called \emph{shock waves}. A shock wave is a surface across which the density, pressure, and velocity change abruptly.
 
 \begin{analogy}
 A traffic jam is a perfect real-world shock wave. Cars approach smoothly, then suddenly decelerate to a crawl --- an abrupt jump in density and velocity. Just as a shock wave in gas dynamics emerges from smooth conditions, a traffic jam forms from smooth flow. The mathematics Lax developed tells us which jams are ``real'' (physically admissible) and which are just mathematical artifacts.
@@ -98,7 +159,7 @@ The nonlinear nature of these equations makes analytical solutions impossible ex
 
 The challenge Lax addressed was: how can we design numerical methods that accurately capture shock waves without creating unphysical artifacts?
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{The Lax--Friedrichs Scheme}
 
@@ -117,7 +178,7 @@ The averaging term introduces numerical dissipation that stabilizes the computat
 
 Lax's most famous theoretical contribution is the \emph{Lax equivalence theorem}: for a well-posed linear initial value problem, a consistent finite difference scheme converges if and only if it is stable.
 
-This theorem provides the theoretical foundation for all numerical methods for PDEs:
+For linear, well-posed initial-value problems, this theorem gives a central stability test for finite-difference schemes. It is not a theorem about every numerical method or every nonlinear PDE:
 \begin{itemize}
 \item \textbf{Consistency}: Does the discrete equation approximate the continuous one?
 \item \textbf{Stability}: Do small errors stay bounded as the computation proceeds?
@@ -127,12 +188,12 @@ This theorem provides the theoretical foundation for all numerical methods for P
 The theorem says that consistency + stability = convergence. This simple yet profound result gave computational scientists a clear goal: design consistent methods and prove they are stable.
 
 \begin{bigidea}
-``Consistency plus stability equals convergence'' --- this three-word summary of the Lax equivalence theorem may be the most practical insight in all of numerical analysis. It tells every scientist writing a simulation: if your discrete equations approximate the right continuous ones and errors do not explode, then your answers will get better as you refine your grid. Without this guarantee, computational science would be guesswork.
+“Consistency plus stability implies convergence” is a useful summary in the theorem's stated linear setting. For nonlinear equations, discontinuous solutions, and methods such as finite elements or discontinuous Galerkin schemes, separate hypotheses and convergence arguments are needed.
 \end{bigidea}
 
 \subsection{The Lax--Richtmyer Theorem}
 
-Lax and Richtmyer extended the equivalence theorem to include boundary conditions and more general classes of problems. This generalization, known as the Lax--Richtmyer theorem, provides the theoretical framework for much of modern numerical analysis.
+The Lax equivalence theorem is also commonly called the Lax--Richtmyer equivalence theorem. Its precise hypotheses concern stable, consistent finite-difference approximations to well-posed linear initial-value problems; it is not a separate general extension to arbitrary boundary-value or nonlinear problems.
 
 \subsection{Lax Pairs and Integrable Systems}
 
@@ -169,7 +230,7 @@ The Lax pair construction leads to the \emph{inverse scattering transform}, a no
 
 This method allowed mathematicians to solve the KdV equation, the nonlinear Schr\"odinger equation, the sine-Gordon equation, and many other nonlinear PDEs exactly.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{Hyperbolic Conservation Laws}
 
@@ -313,39 +374,75 @@ Peter Lax's contributions to mathematics and its applications are extraordinary 
 
 The Abel Prize citation recognized Lax "for his groundbreaking contributions to the theory and application of partial differential equations and to the computation of their solutions." This concise statement captures a career that transformed our ability to understand and predict the physical world.
 
-
-\section{Behind the Breakthrough: The Human Story}
-Lax worked on the Manhattan Project at Los Alamos during World War II while still a teenager, performing mathematical calculations for the atomic bomb alongside giants like John von Neumann and Richard Feynman.
-
-\section{Pedagogical Metaphors and Lineage}
-\subsection{Signature Metaphor}
-``Waves that collide like billiard\index{Sinai billiards} balls and pass right through each other, emerging completely unchanged.''
-
-\subsection{Mathematical Lineage}
-Advised by Richard Courant (co-author of the classic Courant-Hilbert text), who was advised by David Hilbert.
-
-\section{Applied Science and Computational Algorithms}
-\subsection{Key Takeaways for Applied Science}
-Lax pairs and soliton theory are applied in fiber-optic communications (where solitons transmit signals over long distances without distortion) and in oceanography for modeling shallow-water waves and tsunamis.
-
-\subsection{Algorithms and Numerical Implementations}
-The Inverse Scattering Transform (IST) and the Split-Step Fourier Method (SSFM) are numerical algorithms used to simulate solitons and solve the Korteweg-de Vries (KdV) and nonlinear Schr\"odinger equations.
-
 \section{The Research Frontier}
-The stability of multi-soliton solutions under non-integrable perturbations of wave equations, and the development of high-order shock-capturing numerical schemes for multi-dimensional conservation laws.
+
+A major focus at the research frontier of partial differential equations is the stability and dynamics of multi-soliton solutions under non-integrable perturbations. While the Korteweg--de Vries (KdV) and nonlinear Schr\"odinger (NLS) equations are completely integrable, physical media in the real world always feature small non-integrable effects, such as atmospheric damping, high-frequency dispersion, or external noise. Mathematicians are actively working to prove whether solitons remain structurally stable over long periods under these conditions, or if they slowly decay by shedding radiative waves. This research is vital for long-distance telecommunications and the confinement of plasma in nuclear fusion reactors.
+
+Another formidable open problem is the analysis of multi-dimensional systems of hyperbolic conservation laws ($d \geq 2$), such as the compressible Euler equations. While Lax's work established a rigorous framework for one-dimensional problems using entropy conditions and Riemann solvers, these methods do not easily generalize to higher dimensions. In two and three dimensions, shock waves interact to form highly complex, non-planar geometries, vortex sheets, and ultimately physical turbulence. The existence, uniqueness, and physical admissibility of weak solutions for general multidimensional systems remain major open questions in analysis, and finding the correct multidimensional entropy condition is an active area of research.
+
+Finally, the integration of deep learning with scientific computing has opened up a new research frontier: proving the convergence and stability of Neural Network approximations to conservation laws. Physics-Informed Neural Networks (PINNs) have shown remarkable empirical success in solving high-dimensional PDEs where traditional grid-based methods fail due to the curse of dimensionality. However, there is currently no rigorous mathematical analog to the Lax equivalence theorem for neural networks. Mathematical researchers are working to establish theorems that guarantee neural networks converge to the physically correct entropy solutions without generating unphysical oscillations or converging to incorrect weak solutions.
 
 \section{Guided Exercises and Challenges}
+
 \begin{enumerate}[label=\textbf{\arabic*.}]
-  \item Prove that the Lax equation $dL/dt = [L, A]$ implies that the spectrum of the operator $L$ is independent of time.
-  \item Verify by direct substitution that the soliton wave $u(x,t) = -2 \operatorname{sech}^2(x - 4t)$ satisfies the KdV equation $u_t + 6uu_x + u_{xxx} = 0$.
-  \item Explain the role of entropy conditions in selecting physically relevant weak solutions for hyperbolic conservation laws.
+  \item \textbf{The Lax Equation and Conserved Quantities} \\
+  Let $L(t)$ and $A(t)$ be time-dependent linear operators (which can be represented by matrices) satisfying the Lax equation:
+  \[ \frac{dL}{dt} = [A, L] = AL - LA \]
+  where $A(t)$ is skew-adjoint, meaning $A^\dagger = -A$ (or $A^T = -A$ for real matrices).
+  \begin{enumerate}
+    \item \textbf{Subpart A}: Show that the time-evolution of $L(t)$ can be written in the form $L(t) = U(t) L(0) U^\dagger(t)$, where $U(t)$ is a unitary operator ($U^\dagger U = U U^\dagger = I$) satisfying the differential equation:
+    \[ \frac{dU}{dt} = A U, \quad U(0) = I. \]
+    \item \textbf{Subpart B}: Prove that the eigenvalues of the operator $L(t)$ are completely constant in time (independent of $t$).
+    \item \textbf{Subpart C}: Prove that for any positive integer $k$, the trace $\operatorname{Tr}(L(t)^k)$ is a conserved quantity.
+  \end{enumerate}
+  \textbf{Hint}: For Subpart A, take the time derivative of $U(t) L(0) U^\dagger(t)$ and use the differential equation for $U(t)$ along with the identity $\frac{dU^\dagger}{dt} = -U^\dagger A$ (which follows from differentiating $U^\dagger U = I$). For Subpart B, note that $L(t)$ and $L(0)$ are related by a unitary similarity transformation. For Subpart C, use the cyclic property of the trace, $\operatorname{Tr}(XYZ) = \operatorname{Tr}(ZXY)$, to show that the derivative of the trace is zero.
+
+  \item \textbf{Verification and Parameter Analysis of the KdV Soliton} \\
+  Consider the Korteweg--de Vries (KdV) equation:
+  \[ u_t + 6u u_x + u_{xxx} = 0 \]
+  which models shallow water waves.
+  \begin{enumerate}
+    \item \textbf{Subpart A}: Verify by direct calculation that the solitary wave profile:
+    \[ u(x, t) = -2 \operatorname{sech}^2(x - 4t) \]
+    is an exact solution to the KdV equation.
+    \item \textbf{Subpart B}: Generalize the ansatz to a wave traveling with arbitrary velocity $c > 0$, given by $u(x, t) = -a \operatorname{sech}^2(b(x - c t))$. Substitute this into the KdV equation to determine the algebraic relationships that must hold between the parameters $a$, $b$, and $c$.
+    \item \textbf{Subpart C}: Using the relations found in Subpart B, express the velocity $c$ and the amplitude $a$ of the soliton. What does this tell you about the relationship between the speed of a soliton and its height? Show that taller solitons travel faster.
+  \end{enumerate}
+  \textbf{Hint}: Recall the derivative identities $\frac{d}{dz} \operatorname{sech}(z) = -\operatorname{sech}(z)\tanh(z)$ and $\tanh^2(z) = 1 - \operatorname{sech}^2(z)$. Compute the partial derivatives $u_t$, $u_x$, and $u_{xxx}$ step-by-step and group the terms by powers of $\operatorname{sech}(z)$.
+
+  \item \textbf{The Lax--Friedrichs Scheme and Numerical Viscosity} \\
+  Consider the scalar linear advection equation representing a wave traveling at speed $a > 0$:
+  \[ u_t + a u_x = 0 \]
+  \begin{enumerate}
+    \item \textbf{Subpart A}: Write down the finite difference equation for the Lax--Friedrichs approximation of this equation on a uniform grid with spatial step size $\Delta x$ and time step size $\Delta t$, denoting the discrete solution at grid point $x_j$ and time $t^n$ as $u_j^n$.
+    \item \textbf{Subpart B}: Perform a Taylor expansion of the discrete terms in the Lax--Friedrichs update equation about the continuous point $(x_j, t^n)$ up to terms of $\mathcal{O}(\Delta t^2, \Delta x^2)$. Show that the scheme actually approximates the modified equation:
+    \[ u_t + a u_x = \mu u_{xx} \]
+    and determine the explicit formula for the numerical viscosity coefficient $\mu$.
+    \item \textbf{Subpart C}: Explain how the stability of the scheme relates to the coefficient $\mu$. Specifically, show that for $\mu > 0$ (which is necessary for stability, as negative viscosity causes exponential growth), the Courant--Friedrichs--Lewy (CFL) number $C = \frac{a \Delta t}{\Delta x}$ must satisfy $C \le 1$.
+  \end{enumerate}
+  \textbf{Hint}: Expand $u_j^{n+1} = u(x_j, t^n + \Delta t)$ and $u_{j \pm 1}^n = u(x_j \pm \Delta x, t^n)$ about $(x_j, t^n)$. Substitute these expansions back into the Lax--Friedrichs update, and replace $u_{tt}$ with $a^2 u_{xx}$ (since $u_t = -a u_x$ implies $u_{tt} = -a (u_x)_t = -a (u_t)_x = a^2 u_{xx}$).
 \end{enumerate}
 
 \section{Curriculum Map and Further Reading}
-For students wishing to delve deeper into the mathematical machinery underlying these breakthroughs, the following learning path is recommended:
+
+For students wishing to delve deeper into the mathematical machinery underlying Lax's breakthroughs, the following learning path is recommended:
+
 \begin{itemize}
-  \item Peter D. Lax, \emph{Hyperbolic Partial Differential Equations}, American Mathematical Society.
-  \item M. J. Ablowitz and P. A. Clarkson, \emph{Solitons, Nonlinear Evolution Equations and Inverse Scattering}, Cambridge.
+  \item \textbf{Introductory Level}:
+    \begin{itemize}
+      \item Walter A. Strauss, \emph{Partial Differential Equations: An Introduction}. A standard undergraduate text that provides the basic theory of wave equations and the method of characteristics.
+      \item Randall J. LeVeque, \emph{Numerical Methods for Conservation Laws}. An exceptionally clear introduction to finite difference and finite volume methods for hyperbolic systems, focusing on Riemann solvers.
+    \end{itemize}
+  \item \textbf{Intermediate Level}:
+    \begin{itemize}
+      \item Peter D. Lax, \emph{Hyperbolic Partial Differential Equations}, American Mathematical Society. Lax's own lecture notes, which offer a brilliant, hands-on exposition of the theory.
+      \item Peter D. Lax, \emph{Functional Analysis}, Wiley. A masterfully written graduate text that connects functional analysis to differential equations.
+    \end{itemize}
+  \item \textbf{Advanced Level}:
+    \begin{itemize}
+      \item L. C. Evans, \emph{Partial Differential Equations}, Graduate Studies in Mathematics, AMS. The standard graduate textbook for the mathematical theory of PDEs.
+      \item M. J. Ablowitz and P. A. Clarkson, \emph{Solitons, Nonlinear Evolution Equations and Inverse Scattering}, Cambridge University Press. The definitive reference for Lax pairs and the inverse scattering transform.
+    \end{itemize}
 \end{itemize}
 
 \section*{Bibliography}

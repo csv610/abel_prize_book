@@ -1,0 +1,402 @@
+\chapter{2024: Michel Talagrand}
+
+\noindent\textit{Prerequisites:} elementary probability, expectation, and variance are enough for the first examples. Gaussian processes and Banach-space geometry are introduced later as advanced topics.
+
+\section{The Mathematical Problem}
+
+Why do high-dimensional random systems often remain close to predictable values, and how can the maximum of a complicated random process be controlled? Talagrand developed concentration inequalities, generic chaining, and variational methods to answer both questions.
+
+\section{Biography}
+
+Michel Talagrand was born on 15 February 1952 in B\'eziers, France. He studied at the University of Paris VI (Pierre et Marie Curie), where he completed his PhD in 1977 under the supervision of Gustave Choquet. His early work on the geometry of Banach spaces and Gaussian processes established him as one of the leading probabilists of his generation.
+
+Talagrand spent most of his career at the Centre National de la Recherche Scientifique (CNRS) in Paris, where he was appointed a research director in 1985. He has received the Abel Prize in 2024, the Shaw Prize in Mathematical Sciences in 2018, the Lo\`eve Prize in 1997, and the Sophie Germain Prize in 2002.
+
+\subsection{Mathematical Lineage}
+
+Michel Talagrand completed his doctoral studies in 1977 under the supervision of the eminent French mathematician Gustave Choquet\index{Choquet, Gustave}. Choquet was a foundational figure in functional analysis, potential theory, and measure theory, famous for developing Choquet theory---which generalizes the Krein--Milman theorem to represent points of compact convex sets as integrals over extreme points. Choquet’s geometric and structural approach to analysis deeply influenced Talagrand's mathematical philosophy. Talagrand often recalls a key piece of advice from his mentor: ``Always formulate a problem in the setting that requires minimal hypotheses.'' This principle of seeking the absolute minimal, most general geometric framework became a defining feature of Talagrand's career.
+
+Through Choquet, Talagrand is connected to the long and rich history of French mathematical analysis. His lineage extends back through Choquet's advisor, Arnaud Denjoy, a pioneer of integration theory, to Paul Painlev\'e, Charles Hermite, and ultimately to giants like Joseph-Louis Lagrange and Pierre-Simon Laplace. This heritage of combining rigorous analysis with physical and probabilistic intuition is evident in Talagrand’s work. His early research was also shaped by close collaborations and intellectual exchange with key members of the French school of functional analysis, including Gilles Pisier\index{Pisier, Gilles} and Bernard Maurey\index{Maurey, Bernard}, whose work on Banach space geometry and vector-valued martingales laid the groundwork for modern high-dimensional probability.
+
+\section{Intuition and First Examples}
+
+\noindent\textbf{What Did Talagrand Do?}\par\smallskip
+
+Imagine you have a large collection of random variables---say, the daily returns of 10,000 stocks on the stock market. The average return is easy to predict. But what about the \emph{maximum} return? How large is it typically? How much does it vary from one day to the next?
+
+Michel Talagrand developed a powerful set of mathematical tools for answering such questions. His work centers on two interconnected ideas:
+
+\begin{enumerate}
+\item \textbf{Concentration of measure\index{Concentration of measure}}: In high-dimensional spaces, random quantities are extremely concentrated around their average. Like a sphere in a million-dimensional space: almost all of its surface area is concentrated near the equator.
+
+\item \textbf{Generic chaining}: A method for bounding the maximum of a random process by constructing a tree of approximations at different scales.
+\end{enumerate}
+
+Separately, Talagrand solved one of the most challenging problems in statistical physics: computing the exact free energy of the Sherrington--Kirkpatrick (SK) spin glass model, a problem that had been open for over 25 years.
+
+\noindent\textbf{Why Does It Matter?}\par\smallskip
+
+Talagrand's work is essential for:
+\begin{itemize}
+\item \textbf{Machine Learning}: Concentration inequalities are the theoretical foundation for understanding why learning algorithms generalize from training data to new data. They tell us that the performance on training data is typically close to the performance on new data.
+
+\item \textbf{Statistical Physics}: The solution of the SK model provides the mathematical foundation for understanding spin glasses---magnetic materials with random impurities.
+
+\item \textbf{High-Dimensional Statistics}: Modern data analysis deals with thousands or millions of variables. Talagrand's concentration inequalities explain why statistical methods work in high dimensions.
+
+\item \textbf{Functional Analysis}: Talagrand's work on the geometry of Banach spaces and the structure of Gaussian processes is fundamental.
+
+\item \textbf{Optimization}: The theory of stochastic processes is used in the analysis of random optimization algorithms.
+\end{itemize}
+
+\noindent\textbf{Signature Metaphor}\par\smallskip
+
+Talagrand’s signature metaphor for explaining the concentration of measure is:
+\begin{quote}
+``Why high-dimensional spheres behave like hairy tennis balls where almost all the hair sits exactly on the equator.''
+\end{quote}
+
+To understand this counterintuitive image, consider a three-dimensional tennis ball covered in short fuzz. If you look at a narrow strip around its equator, only a small fraction of the ball's surface area---and therefore only a tiny percentage of its fuzz---lies within that strip. However, as the dimension $N$ of the sphere grows toward infinity, the geometry changes dramatically. The volume and surface area of an $N$-dimensional sphere scale nonlinearly. Specifically, if you project the uniform surface measure of a high-dimensional sphere onto a line, the density is proportional to $(1 - x^2)^{(N-3)/2}$. For large $N$, this distribution behaves like a Gaussian distribution with a standard deviation of order $1/\sqrt{N}$, creating an extremely sharp peak at zero.
+
+For fixed $t$, a belt of thickness proportional to $t/\sqrt{N}$ captures a proportion of the surface area determined by a Gaussian distribution; the proportion becomes close to one only when $t$ is sufficiently large. This illustrates concentration on the sphere. Talagrand’s concentration inequalities establish related results in many product spaces, under suitable assumptions, but such spaces do not behave exactly like a sphere. The common phenomenon is that a function with limited sensitivity to many independent coordinates is likely to lie near its mean or median.
+
+\section{Behind the Breakthrough: The Human Story}
+
+Talagrand was born in Béziers in 1952 and grew up in Lyon. A genetic condition caused him to lose sight in one eye as a child and threatened the other when he was fifteen. In his autobiographical account, he describes spending about a month in hospital with his eyes bandaged; his father visited daily and taught him mathematics. He missed six months of school. Talagrand later said that the experience taught him the power of abstraction and that fear of blindness contributed to his commitment to mathematics.
+
+In his autobiographical account, Talagrand says that fear of blindness contributed to his dedication to mathematics. He later studied at the University of Lyon and joined the CNRS in 1974. Rather than entering the École Normale Supérieure, he followed a university route into research.
+
+Talagrand has described himself as a mathematical “plumber,” emphasizing detailed work on concrete problems. He made major contributions to the theory of stochastic processes, concentration inequalities, and spin glasses. Building on Guerra’s interpolation bound, he proved the Parisi formula for the Sherrington--Kirkpatrick model in 2006, giving a rigorous proof of a formula first proposed by Giorgio Parisi.
+
+\section{Applied Science and Computational Algorithms}
+
+Talagrand's work on concentration inequalities and empirical processes supplies tools used in probability and statistical learning theory. Generalization bounds can relate a model's training error to its expected error on new data, but their strength depends on assumptions about the data, model class, and learning procedure. These results do not by themselves guarantee that a neural network will generalize or prevent overfitting, and popular software packages should not be described as directly relying on Talagrand's inequalities without a specific documented connection.
+
+In signal processing and high-dimensional statistics, Talagrand’s work on spin glasses has inspired powerful new classes of algorithms. A classic problem is compressed sensing: recovering a sparse signal vector $x \in \mathbb{R}^N$ from a small number of noisy linear measurements $y = A x + w \in \mathbb{R}^M$ where $M \ll N$. To solve this non-convex problem efficiently, researchers developed the \textbf{Approximate Message Passing (AMP)}\index{Approximate Message Passing} algorithm. The iterations of AMP are directly inspired by the Thouless--Anderson--Palmer (TAP)\index{Thouless--Anderson--Palmer (TAP) equations} equations of spin glass theory. In high-dimensional limits, the convergence of AMP is tracked by a low-dimensional deterministic recursion known as State Evolution, which is rigorously proved using Talagrand's concentration inequalities.
+
+The mathematical formulation of the AMP algorithm for sparse recovery is outlined below. The critical feature of this algorithm is the inclusion of the \emph{Onsager reaction term}, which corrects for the feedback loop of a coordinate’s own influence on the residual, directly mirroring the physics of spin glasses.
+
+\noindent\textbf{Approximate Message Passing (AMP) Algorithm}\par\smallskip
+\begin{enumerate}
+    \item \textbf{Input:} A measurement matrix $A \in \mathbb{R}^{M \times N}$, an observation vector $y \in \mathbb{R}^M$, and a scalar denoiser function $\eta_t: \mathbb{R} \to \mathbb{R}$ (such as the soft thresholding operator $\eta_t(u) = \operatorname{sign}(u) \max(|u| - \tau_t, 0)$).
+    \item \textbf{Initialization:} Set $x^0 = 0 \in \mathbb{R}^N$ and $r^{-1} = 0 \in \mathbb{R}^M$. Set the measurement ratio $\delta = M/N$.
+    \item \textbf{Iterative Loop:} For $t = 0, 1, \dots, T_{max}-1$:
+    \begin{enumerate}
+        \item Compute the derivative of the denoiser, denoted by $\eta'_t$.
+        \item Calculate the Onsager correction term $b_t = \frac{1}{\delta} \langle \eta'_{t-1}(A^T r^{t-1} + x^{t-1}) \rangle$, where $\langle v \rangle = \frac{1}{N} \sum_{i=1}^N v_i$ denotes the empirical average of a vector.
+        \item Update the residual vector with the correction:
+        \[
+        r^t = y - A x^t + b_t r^{t-1}.
+        \]
+        \item Update the signal estimate by denoising the back-projected state:
+        \[
+        x^{t+1} = \eta_t(A^T r^t + x^t).
+        \]
+    \end{enumerate}
+    \item \textbf{Output:} The final reconstructed signal $x^{T_{max}}$.
+\end{enumerate}
+\par\medskip
+
+Beyond signal reconstruction, Talagrand’s concentration bounds are widely used in the analysis of randomized algorithms, random graphs (such as the Erd\H{o}s--R\'enyi model), and routing optimization in telecommunication networks. In error-correcting codes, particularly Low-Density Parity-Check (LDPC) codes used in 5G wireless systems, the decoding algorithms are analyzed using density evolution and concentration bounds. This ensures that under random noise, the decoding failure probability decays exponentially, providing reliable high-speed data transmission.
+
+\section{Problem Context and Prerequisites}
+
+\subsection{The Concentration of Measure Phenomenon}\index{Concentration of measure}
+
+The concentration of measure\index{Concentration of measure} phenomenon was discovered by Paul L\'evy in the 1910s. L\'evy observed that on a high-dimensional sphere $S^{n-1}$ (the set of points in $\mathbb{R}^n$ at distance 1 from the origin), almost all of the surface area is concentrated in a narrow band around the equator.
+
+If $A \subset S^{n-1}$ has measure at least $1/2$, then the $t$-neighborhood of $A$ has measure at least $1 - C e^{-c n t^2}$.
+
+\begin{knowledgebridge}{Why High Dimensions Are Strange}
+In three dimensions, a sphere's mass is spread evenly. But in a million dimensions, nearly all of the sphere's surface area lies right around the equator --- a phenomenon called \emph{concentration of measure}. This counterintuitive fact is the engine behind Talagrand's inequalities.
+\end{knowledgebridge}
+
+\begin{primer}{Worked example: coin tossing}
+Let $X_1,\ldots,X_n$ be independent random variables taking the values $-1$ and $1$ with equal probability, and let $S_n=X_1+\cdots+X_n$. Then $\mathbb{E}S_n=0$, while Hoeffding's inequality gives
+\[
+\mathbb{P}(|S_n|\geq t)\leq 2\exp\left(-\frac{t^2}{2n}\right).
+\]
+Equivalently, the average $S_n/n$ is typically within order $1/\sqrt{n}$ of zero. This elementary estimate is a model for the much sharper concentration phenomena developed by Talagrand.
+\end{primer}
+
+\subsection{Gaussian Processes}
+
+\begin{primer}{What Is a Gaussian Process?}
+A Gaussian process is a random function whose value at any finite set of points follows a joint normal (bell-curve) distribution. Stock prices, temperature readings over time, and the shape of a wiggly curve can all be modeled as Gaussian processes. The challenge is bounding their maximum --- how high the curve can jump.
+\end{primer}
+
+A Gaussian process is a collection of random variables $\{X_t : t \in T\}$ such that every finite linear combination is Gaussian. The supremum $\sup_{t \in T} X_t$ is of fundamental interest, but computing its distribution is extremely difficult.
+
+\subsection{The Sherrington--Kirkpatrick Model}
+
+In 1975, Sherrington and Kirkpatrick proposed a model of spin glass, a magnetic alloy with random impurities. The energy of a configuration $\sigma$ of $N$ spins is:
+\[
+H_N(\sigma) = -\frac{1}{\sqrt{N}} \sum_{i < j} J_{ij} \sigma_i \sigma_j - h \sum_i \sigma_i,
+\]
+where the $J_{ij}$ are independent standard Gaussian random variables.
+
+The free energy per spin at temperature $T$ is:
+\[
+f_N(\beta) = \frac{1}{N} \log \sum_{\sigma \in \{\pm 1\}^N} \exp(-\beta H_N(\sigma)).
+\]
+
+The problem is to compute $\lim_{N \to \infty} f_N(\beta)$.
+
+\begin{knowledgebridge}{What Is a Spin Glass?}
+A spin glass is a magnetic alloy where the magnetic impurities are placed randomly, creating a ``frustrated'' system --- neighboring spins disagree on which direction to point. The SK model is a simplified mathematical version that captures this frustration. Computing its total energy (free energy) was a legendary open problem until Talagrand solved it.
+\end{knowledgebridge}
+
+\section{The Mathematical Strategy}
+
+\subsection{Talagrand's Concentration Inequality}
+
+For a product probability space $\Omega^n$ and a function $f: \Omega^n \to \mathbb{R}$, Talagrand proved that $f$ is highly concentrated around its median if it is "Lipschitz" in a certain combinatorial sense.
+
+The simplest version: if $f$ depends on each coordinate in a bounded way, then:
+\[
+P(|f - M_f| \geq t) \leq C \exp(-c t^2 / L^2),
+\]
+where $M_f$ is the median of $f$ and $L$ is the Lipschitz constant.
+
+This inequality is remarkably general and applies to functions on the hypercube, on product spaces, and on Gaussian spaces.
+
+\begin{bigidea}
+Talagrand's inequality says: if a random outcome depends on many independent factors, each with limited influence, then the outcome is almost surely close to its average. This tells us why democracy works (many independent votes), why deep learning generalizes (many training examples), and why tall people are rare (height is a sum of many small genetic factors).
+\end{bigidea}
+
+\subsection{The Generic Chaining}
+
+The generic chaining method provides a way to bound the supremum of a stochastic process $\{X_t : t \in T\}$. The idea: construct a sequence of increasingly fine approximations to the index set $T$, and then sum the increments of the process at each scale.
+
+The bound is expressed in terms of the \emph{majorizing measures} or the $\gamma$-functionals:
+\[
+\mathbb{E}\left[\sup_{t \in T} X_t\right] \leq C \gamma_2(T, d),
+\]
+where $d(s,t) = \sqrt{\mathbb{E}[(X_s - X_t)^2]}$ is the canonical metric.
+
+\begin{analogy}{Chaining: A Folding Ruler for Random Processes}
+Imagine measuring a coastline with a ruler. You first use a coarse ruler (miles), then a finer one (feet), then a microscopic one (inches). Summing the measurements at each scale gives the true length. Generic chaining does the same for random processes: it bounds the maximum by approximating the process at successively finer scales.
+\end{analogy}
+
+\subsection{The Parisi Formula}
+
+In 1979, Giorgio Parisi proposed a formula for the free energy of the SK model based on a mathematical structure called "replica symmetry breaking." Parisi's formula is:
+\[
+\lim_{N \to \infty} f_N(\beta) = \inf_{m \in [0,1]} \left\{ \frac{\beta^2}{4}(1 - q)^2 + \cdots \right\},
+\]
+involving a functional order parameter $q(x)$ for $x \in [0,1]$.
+
+Talagrand proved the Parisi formula in 2006, confirming that Parisi's heuristically derived expression is correct. The proof uses an interpolation method and the theory of Gaussian processes.
+
+\section{Tools and Main Results}
+
+\subsection{Talagrand's Concentration Inequality}
+
+Talagrand's inequality is one of the most powerful tools in modern probability:
+\[
+P(|f - \mathbb{E}[f]| \geq t) \leq C \exp(-c t^2 / L^2) \quad \text{(for bounded differences)}.
+\]
+
+\subsection{The Generic Chaining and Majorizing Measures}
+
+The generic chaining method provides optimal bounds for Gaussian processes:
+\[
+\mathbb{E}[\sup_{t \in T} X_t] \asymp \gamma_2(T, d),
+\]
+where $\gamma_2(T,d)$ is the Talagrand $\gamma_2$ functional.
+
+\subsection{The Gaussian Correlation Inequality}
+
+The Gaussian correlation inequality states that for symmetric convex sets $A, B \subset \mathbb{R}^n$:
+\[
+P(A \cap B) \geq P(A) P(B).
+\]
+
+This inequality was conjectured by Pitt in 1977 and proved by Thomas Royen in 2014. It is a distinct result from Talagrand's work on concentration and Gaussian processes.
+
+\subsection{Proof of the Parisi Formula}
+
+The Parisi formula for the SK model:
+\[
+\lim_{N\to\infty} \frac{1}{N} \mathbb{E}[\log Z_N] = \mathcal{P}(\beta, h),
+\]
+where $\mathcal{P}$ is the Parisi functional. Talagrand's proof uses:
+\begin{itemize}
+\item An interpolation method comparing the SK model to a simpler model.
+\item The theory of Gaussian processes and concentration.
+\item The Ghirlanda--Guerra identities.
+\item Stochastic calculus and the analysis of the order parameter.
+\end{itemize}
+
+\subsection{Banach Space Geometry}
+
+Talagrand's contributions to Banach spaces include:
+\begin{itemize}
+\item \textbf{Type and Cotype}: The theory of type and cotype of Banach spaces, including the connection with Gaussian processes.
+\item \textbf{The Beckner--Talagrand Inequality}: A sharp inequality for the $L^p$ norms of functions on the hypercube.
+\item \textbf{Maurey's Factorization Theorem}: Talagrand's extension of Maurey's theorem to general Banach spaces.
+\end{itemize}
+
+\section{Impact of the Discovery in Science and Technology}
+
+\subsection{Impact on Mathematics}
+
+\begin{itemize}
+\item \textbf{Probability}: Talagrand's concentration inequality and generic chaining are among the most powerful tools in modern probability theory.
+
+\item \textbf{Statistical Mechanics}: The proof of the Parisi formula for the SK model resolved one of the central problems in the rigorous theory of spin glasses. It confirmed the replica symmetry breaking picture developed by Parisi and has been extended to other disordered systems.
+
+\item \textbf{Functional Analysis}: Talagrand's work on type and cotype and the geometry of Banach spaces is fundamental.
+
+\item \textbf{Gaussian Processes}: Talagrand's characterization of the supremum of Gaussian processes via majorizing measures solved a long-standing problem.
+\end{itemize}
+
+\subsection{Impact on Machine Learning and Data Science}
+
+\begin{itemize}
+\item \textbf{Generalization Bounds}: Talagrand's concentration inequalities provide the theoretical foundation for bounding the generalization error of learning algorithms. The Rademacher complexity and the VC dimension are studied using Talagrand's methods.
+
+\item \textbf{High-Dimensional Statistics}: The success of statistical methods in high dimensions is explained by concentration of measure phenomena first studied by Talagrand.
+
+\item \textbf{Random Matrices}: The spectral properties of large random matrices are studied using Talagrand's Gaussian process methods.
+\end{itemize}
+
+\begin{whyitmatters}
+When a neural network trained on 10,000 images correctly classifies a new image, Talagrand's inequalities explain why. They prove that the network's performance on training data is typically close to its performance on new data --- the mathematical guarantee that learning is possible.
+\end{whyitmatters}
+
+\subsection{Impact on Physics}
+
+\begin{itemize}
+\item \textbf{Spin Glasses}: The rigorous proof of the Parisi formula has been extended to many other models of disordered systems.
+
+\item \textbf{Optimization in Statistical Physics}: The methods developed for the SK model are used to study random optimization problems in physics.
+\end{itemize}
+
+\subsection{Overall Significance and Recognition}
+
+Michel Talagrand's work on concentration of measure, the supremum of Gaussian processes, and spin glasses has transformed probability theory and its applications. His concentration inequality is one of the most widely used tools in high-dimensional probability, and his proof of the Parisi formula resolved one of the most challenging problems in statistical physics. The Abel Prize citation recognized Talagrand ``for his groundbreaking contributions to probability theory and functional analysis, with outstanding applications in mathematical physics and statistics.''
+
+\section{Current Developments}
+
+\subsection{Extensions of the Parisi Formula}
+
+Current research extends Talagrand's results to:
+\begin{itemize}
+\item The Sherrington--Kirkpatrick model with external field.
+\item The mixed $p$-spin models.
+\item The spherical SK model.
+\item Structural glasses and jamming.
+\end{itemize}
+
+\subsection{Concentration in Machine Learning}
+
+Talagrand's concentration inequalities are being applied to:
+\begin{itemize}
+\item Deep neural networks and their generalization properties.
+\item Reinforcement learning and exploration bounds.
+\item Bayesian inference and posterior concentration.
+\end{itemize}
+
+\subsection{High-Dimensional Probability}
+
+The field of high-dimensional probability, built on Talagrand's foundations, continues to grow:
+\begin{itemize}
+\item Random matrix theory and its applications.
+\item Compressed sensing and signal recovery.
+\item Tensor completion and decomposition.
+\item \textbf{Maurey's Factorization Theorem}: Talagrand's extension of Maurey's theorem to general Banach spaces.
+\end{itemize}
+
+\subsection{Spin Glasses and Combinatorial Optimization}
+
+The connection between spin glasses and combinatorial optimization problems (like the max-cut problem and the traveling salesman problem) is an active area of research.
+
+\section{The Research Frontier}
+
+Despite major progress on mean-field spin glasses and high-dimensional concentration, important questions remain about the scope of universality. For the Sherrington--Kirkpatrick model, the limiting free energy is known to be universal across broad classes of coupling distributions under appropriate moment and regularity assumptions; Rademacher couplings are not an open counterexample to the Parisi formula. The precise hypotheses and extensions to more general models continue to be studied. Related questions ask when detailed features of the Gibbs-state structure, including ultrametricity, persist beyond the standard Gaussian setting.
+
+Another highly active research area is the study of multi-species spin glasses. In these models, the spins are partitioned into different groups with varying intra-group and inter-group coupling strengths. These models serve as a much better approximation for real-world complex systems, including neural networks with different layers and heterogeneous brain networks. While some partial results have been obtained using Guerra's interpolation and Talagrand's methods, a complete and general formula for the free energy of multi-species models is still lacking. The geometry of their Gibbs states appears to be much richer and more complicated than the single-species case, requiring new mathematical tools in high-dimensional probability.
+
+Finally, in the realm of machine learning, a critical frontier is the analysis of the optimization landscapes of deep neural networks. Although concentration of measure explains why neural network performance generalizes well, understanding why gradient descent can efficiently find global or near-global minima in these highly non-convex, high-dimensional loss landscapes remains a mystery. Researchers are working to adapt the Kac--Rice formula and spin glass energy landscape techniques to map the distribution of local minima and saddle points in deep architectures. Developing sharp concentration inequalities for dependent sequences of random variables (such as those generated by the steps of stochastic gradient descent) is essential to resolving this mystery.
+
+\section{Guided Exercises and Challenges}
+
+The following exercises are designed to guide advanced undergraduate students through the mathematical proofs and concepts developed by Talagrand.
+
+\subsection*{Exercise 1: Concentration of Measure on the High-Dimensional Hypercube}
+Let $Q_n = \{0, 1\}^n$ be the $n$-dimensional hypercube equipped with the uniform probability measure $P$. For a subset $A \subset Q_n$ and any point $x \in Q_n$, let $d(x, A) = \min_{y \in A} d_H(x, y)$ denote the Hamming distance, where $d_H(x, y) = \sum_{i=1}^n \mathbb{I}(x_i \neq y_i)$. Define the $t$-neighborhood of $A$ as $A_t = \{x \in Q_n : d(x, A) \leq t\}$.
+\begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Show that the function $g(x) = d(x, A)$ is 1-Lipschitz with respect to the Hamming distance. That is, show that $|g(x) - g(y)| \leq 1$ whenever $d_H(x, y) = 1$.
+    \item Apply McDiarmid's (bounded differences) inequality to $g(x)$ to prove that for any $t > 0$:
+    \[
+    P(|d(x, A) - \mathbb{E}[d(x, A)]| \geq t) \leq 2 \exp\left(-\frac{2t^2}{n}\right).
+    \]
+    \item Using the fact that if $P(A) \geq 1/2$, then the expectation $\mathbb{E}[d(x, A)]$ is bounded by $\sqrt{\frac{n \log 2}{2}}$, prove that for any $t > 0$:
+    \[
+    P(d(x, A) \geq t) \leq 2 \exp\left( -\frac{2 (t - \sqrt{n \log 2 / 2})^2}{n} \right).
+    \]
+    Explain how this demonstrates concentration of measure: as $n \to \infty$, almost all points in the hypercube are close to any subset $A$ that occupies at least half of the space.
+\end{enumerate}
+\textbf{Hint:} For (A), use the triangle inequality for the metric $d_H$. For (B), note that changing one coordinate of $x$ changes $d(x, A)$ by at most 1. For (C), note that $P(d(x, A) = 0) = P(A) \geq 1/2$.
+
+\subsection*{Exercise 2: Expected Free Energy and Concentration in the SK Model}
+Consider the Sherrington--Kirkpatrick (SK) Hamiltonian $H_N(\sigma) = -\frac{1}{\sqrt{N}} \sum_{1 \leq i < j \leq N} J_{ij} \sigma_i \sigma_j$ for a spin configuration $\sigma \in \{-1, 1\}^N$, where the couplings $J_{ij}$ are independent standard Gaussian random variables ($\mathcal{N}(0, 1)$). The partition function is defined as $Z_N(\beta) = \sum_{\sigma \in \{-1, 1\}^N} \exp(-\beta H_N(\sigma))$, and the free energy per spin is $f_N(\beta) = \frac{1}{N} \log Z_N(\beta)$.
+\begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Calculate the expectation of the partition function $\mathbb{E}[Z_N(\beta)]$ and prove that:
+    \[
+    \mathbb{E}[Z_N(\beta)] = 2^N \exp\left( \frac{\beta^2 (N - 1)}{4} \right).
+    \]
+    \item Use Jensen's inequality to establish the high-temperature ``annealed'' upper bound on the expected free energy:
+    \[
+    \frac{1}{N} \mathbb{E}[\log Z_N(\beta)] \leq \log 2 + \frac{\beta^2}{4}.
+    \]
+    \item Prove that the free energy concentrates around its expected value. Specifically, show that:
+    \[
+    P\left( \left| \frac{1}{N} \log Z_N(\beta) - \frac{1}{N} \mathbb{E}[\log Z_N(\beta)] \right| \geq t \right) \leq 2 \exp\left( -\frac{N t^2}{\beta^2} \right).
+    \]
+\end{enumerate}
+\textbf{Hint:} For (A), use the Gaussian moment-generating function $\mathbb{E}[e^{t J}] = e^{t^2/2}$ and the fact that $\sigma_i^2 \sigma_j^2 = 1$. For (B), apply the inequality $\mathbb{E}[\log Z] \leq \log \mathbb{E}[Z]$. For (C), view $F(J) = \frac{1}{N} \log Z_N$ as a function of the Gaussian variables $J = (J_{ij})$. Compute the partial derivatives $\partial F / \partial J_{ij}$ to show that the Lipschitz constant of $F$ is bounded by $\beta / \sqrt{N}$, and then apply the standard Gaussian concentration inequality.
+
+\subsection*{Exercise 3: The Chaining Technique and Covering Numbers}
+Let $(T, d)$ be a bounded metric space. A subset $N_\epsilon \subset T$ is an $\epsilon$-net if for every $t \in T$ there exists $s \in N_\epsilon$ such that $d(t, s) \leq \epsilon$. Let $N(T, d, \epsilon)$ denote the covering number, which is the minimum cardinality of an $\epsilon$-net. Let $\{X_t\}_{t \in T}$ be a stochastic process with sub-Gaussian increments: $P(|X_s - X_t| \geq \lambda) \leq 2 e^{-\lambda^2 / (2 d(s,t)^2)}$ for all $\lambda > 0$.
+\begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Let $T$ be a finite set. Use a simple union bound to show that for any $t_0 \in T$:
+    \[
+    \mathbb{E}\left[\sup_{t \in T} (X_t - X_{t_0})\right] \leq C \operatorname{diam}(T) \sqrt{\log |T|},
+    \]
+    where $\operatorname{diam}(T) = \sup_{s, t \in T} d(s, t)$ and $C$ is a universal constant.
+    \item Suppose $T$ is infinite but compact. To bound the supremum, we can approximate $T$ at different scales. Let $T_k \subset T$ be a sequence of nested nets at scales $\epsilon_k = 2^{-k}$ for $k \geq 0$. Write the difference $X_t - X_{t_0}$ as a telescoping sum along the path of approximations. Explain the key step in chaining: why does summing the union bounds at each scale $k$ prevent the infinity of $T$ from blowing up the bound?
+    \item State how Talagrand's $\gamma_2(T, d)$ functional improves upon the entropy bound of Dudley by choosing the nets $T_k$ of size $|T_k| \leq 2^{2^k}$ and defining:
+    \[
+    \gamma_2(T, d) = \inf \sup_{t \in T} \sum_{k=0}^\infty 2^{k/2} d(t, T_k),
+    \]
+    and explain the physical meaning of this functional.
+\end{enumerate}
+\textbf{Hint:} For (A), use the fact that the maximum of $M$ sub-Gaussian variables is bounded by $O(\sigma \sqrt{\log M})$. For (B), let $\pi_k(t)$ be the projection of $t$ onto the net $T_k$. Write $X_t - X_{t_0} = \sum_{k=1}^\infty (X_{\pi_k(t)} - X_{\pi_{k-1}(t)})$ and bound the expectation of each term.
+
+\section{Curriculum Map and Further Reading}
+For students wishing to delve deeper into the mathematical machinery underlying these breakthroughs, the following learning path is recommended:
+\begin{itemize}
+  \item Michel Talagrand, \emph{The generic chaining: upper and lower bounds of stochastic processes}, Springer.
+  \item Michel Talagrand, \emph{Spin Glasses: A Challenge for Mathematicians}, Springer.
+\end{itemize}
+
+\section*{Bibliography}
+\begin{enumerate}
+\item M. Talagrand, "A new look at independence," Annals of Probability 24 (1996), 1--34.
+\item M. Talagrand, "On the Russo--Walsh theorem and the behavior of the Sherrington--Kirkpatrick model," Probability Theory and Related Fields 108 (1997), 1--58.
+\item M. Talagrand, "Spin Glasses: A Challenge for Mathematicians," Springer, 2003.
+\item M. Talagrand, "The Parisi formula," Annals of Mathematics 163 (2006), 221--263.
+\item M. Talagrand, "Upper and Lower Bounds for Stochastic Processes," Springer, 2014.
+\item M. Talagrand, "What is a spin glass? A personal view," Notices of the American Mathematical Society 63 (2016), 376--382.
+\item S. Boucheron, G. Lugosi, and P. Massart, "Concentration Inequalities: A Nonasymptotic Theory of Independence," Oxford University Press, 2013.
+\item M. Ledoux, "The Concentration of Measure Phenomenon," American Mathematical Society, 2001.
+\item G. Pisier, "The Volume of Convex Bodies and Banach Space Geometry," Cambridge University Press, 1989.
+\item D. Panchenko, "The Sherrington--Kirkpatrick Model," Springer, 2013.
+\item T. Tao and V. Vu, "Random matrices: the distribution of the smallest singular values," Geometric and Functional Analysis 20 (2010), 1005--1038.
+\item G. Parisi, "A sequence of approximated solutions to the SK model for spin glasses," Journal of Physics A 13 (1980), L115--L121.
+\item F. Guerra, "Broken replica symmetry bounds in the mean field spin glass model," Communications in Mathematical Physics 233 (2003), 1--12.
+\item M. Talagrand, "Mean Field Models for Spin Glasses," Springer, 2011.
+\item M. Talagrand, "The Generic Chaining," Springer, 2005.
+\end{enumerate}

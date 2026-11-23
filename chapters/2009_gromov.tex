@@ -1,20 +1,26 @@
-\chapter{Mikhail Gromov (2009)}
+\chapter{2009: Mikhail Gromov}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
+
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
+
+How can mathematicians compare complicated geometric spaces when no single coordinate system describes them? Gromov developed compactness, convergence, hyperbolic, and symplectic methods that extract stable structure from global geometric behavior.
+
+\section{Biography}
 
 Mikhail Leonidovich Gromov was born on 23 December 1943 in Boksitogorsk, Russia. He studied at Leningrad State University, where he completed his PhD in 1969 under the supervision of Vladimir Rokhlin. He held positions at the Steklov Institute in Leningrad, Stony Brook University (New York), the University of Paris-Sud, and the Institut des Hautes \'Etudes Scientifiques (IH\'ES) near Paris, where he has been a permanent professor since 1982. Gromov has received numerous honors, including the Abel Prize in 2009, the Wolf Prize in 1993, the Balzan Prize in 1999, the Crafoord Prize in 2009, and the International Prize in 2004.
 
 Gromov is one of the most original mathematicians of the modern era. His work is characterized by extraordinary breadth and depth, touching virtually every area of geometry and topology. He has the rare ability to see deep connections between seemingly unrelated areas of mathematics and to create entirely new fields when existing tools prove insufficient.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Gromov Do?}
+\noindent\textbf{What Did Gromov Do?}\par\smallskip
 
 Imagine you have a piece of string. On a flat table, the shortest path between two points is a straight line. But what if the table is curved---like the surface of a saddle or a sphere? The shortest paths curve too, and the study of these curved paths is called \emph{geometry}.
 
 Mikhail Gromov transformed geometry by asking a radical question: what happens if we stop looking at specific shapes and instead look at all possible shapes at once? He developed ways to measure the ``shape'' of families of geometric objects, leading to discoveries that connect geometry to group theory, analysis, and topology.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Gromov's work shows that geometry is not just about measuring distances on specific surfaces. It is about understanding the possible shapes of the universe itself. His ideas have influenced:
 \begin{itemize}
@@ -24,7 +30,7 @@ Gromov's work shows that geometry is not just about measuring distances on speci
 \item The mathematics of data analysis (manifold learning, dimensionality reduction)
 \end{itemize}
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{Riemannian Geometry}
 
@@ -36,7 +42,7 @@ Riemannian geometry, founded by Bernhard Riemann in 1854, studies manifolds equi
 
 By the 1960s, much was known about manifolds with constant curvature, but the geometry of manifolds with varying curvature was poorly understood. The central problem was: what constraints does the topology of a manifold place on the metrics it can support?
 
-\subsection{The H\"uckel--Gromov Revolution}
+\subsection{Gromov\'s Geometric Contributions}
 
 Gromov introduced a series of revolutionary ideas that transformed Riemannian geometry:
 \begin{itemize}
@@ -45,11 +51,11 @@ Gromov introduced a series of revolutionary ideas that transformed Riemannian ge
 \item \textbf{Symplectic geometry}: Gromov's theory of pseudoholomorphic curves revolutionized the study of symplectic manifolds.
 \end{itemize}
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{Gromov's Boundedness Theorem}
 
-One of Gromov's earliest major results: for a given dimension and lower bound on Ricci curvature, there are only finitely many possible topological types of manifolds that can support such a metric, up to a certain scale. This finiteness theorem showed that curvature imposes profound constraints on topology.
+One of Gromov's major results is a finiteness theorem: in fixed dimension, compact Riemannian manifolds with uniformly bounded sectional curvature, bounded diameter, and a positive lower bound on volume have only finitely many diffeomorphism types. The hypotheses matter: a lower Ricci-curvature bound alone does not give this finiteness conclusion. The theorem showed how geometric bounds can constrain topology.
 
 The proof introduced a technique called \emph{geometric measure theory} into Riemannian geometry, using ideas from the calculus of variations to study minimal surfaces and their properties. The key idea is to construct an almost isometric embedding of the manifold into a Euclidean space of controlled dimension, then use the finiteness of the combinatorial types of convex polyhedra.
 
@@ -60,7 +66,7 @@ The Gromov--Hausdorff metric measures how far two compact metric spaces are from
 Gromov used this notion to prove a compactness theorem: any sequence of manifolds with bounded diameter and bounded Ricci curvature has a convergent subsequence. The limit may be a singular metric space, not a smooth manifold. This allowed the study of degenerations of Riemannian manifolds and opened up the geometry of non-smooth spaces.
 
 \begin{bigidea}
-Gromov's key insight: to understand all possible shapes, define a notion of \emph{distance between shapes themselves}. The Gromov--Hausdorff metric measures how far two metric spaces are from being isometric. This simple idea revolutionized geometry: it allowed Gromov to prove \emph{compactness theorems}---any sequence of manifolds with bounded curvature has a convergent subsequence---and to study the limits of geometric spaces even when the limits are singular. This is the geometric analog of the Bolzano--Weierstrass theorem for numbers.
+Gromov's key insight: to understand families of shapes, define a notion of \emph{distance between shapes themselves}. The Gromov--Hausdorff metric measures how far two compact metric spaces are from being isometric. Under suitable uniform geometric bounds, compactness theorems give convergent subsequences, whose limits may be singular metric spaces. This is the geometric analog of the Bolzano--Weierstrass theorem for numbers.
 \end{bigidea}
 
 The compactness theorem states: let $(M_i, g_i)$ be a sequence of compact $n$-dimensional Riemannian manifolds with $\mathrm{Ric}_{g_i} \geq (n-1)H$ and $\mathrm{diam}(M_i) \leq D$. Then there exists a subsequence $(M_{i_j}, g_{i_j})$ that converges in the Gromov--Hausdorff metric to a compact metric space $(X, d_X)$.
@@ -182,7 +188,7 @@ with respect to a compatible almost complex structure $J$.
 
 The key insight: pseudoholomorphic curves behave much like minimal surfaces, and their moduli spaces can be used to define symplectic invariants (Gromov--Witten invariants) that count the number of such curves.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{Riemannian Geometry}
 

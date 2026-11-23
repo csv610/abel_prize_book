@@ -1,6 +1,12 @@
-\chapter{Endre Szemer\'edi (2012)}
+\chapter{2012: Endre Szemer\'edi}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
+
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
+
+Must every sufficiently dense set of integers contain arbitrarily long arithmetic progressions? Szemerédi proved that it must, using regularity and density methods to find hidden order inside apparently disordered sets.
+
+\section{Biography}
 
 Endre Szemer\'edi was born on 21 August 1940 in Budapest, Hungary. He studied at E\"otv\"os Lor\'and University in Budapest, where he completed his PhD in 1970 under the supervision of Paul Erd\H{o}s. His doctoral work on extremal graph theory and arithmetic progressions immediately established him as one of the leading combinatorialists of his generation.
 
@@ -8,9 +14,9 @@ Szemer\'edi held positions at the Hungarian Academy of Sciences (1965--1973), th
 
 Szemer\'edi was a frequent collaborator with Paul Erd\H{o}s and was known for his deep, persistent approach to solving fundamental problems. His most celebrated result---Szemer\'edi's theorem on arithmetic progressions---took several years of sustained effort and required the development of an entirely new technique, the Szemer\'edi regularity lemma, which has become one of the most powerful and widely applied tools in combinatorics.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Szemer\'edi Do?}
+\noindent\textbf{What Did Szemer\'edi Do?}\par\smallskip
 
 Imagine you have a large collection of numbers---say, the first million positive integers. Now randomly select 1\% of them (10,000 numbers). Will this random selection necessarily contain three equally spaced numbers (like 17, 22, 27)?
 
@@ -22,7 +28,7 @@ This is deeply counterintuitive. A random subset of density $\delta$ has expecte
 
 The theorem completely settled a 1936 conjecture of Erd\H{o}s and Tur\'an.
 
-\subsection{The Core Ideas}
+\noindent\textbf{The Core Ideas}\par\smallskip
 
 Szemer\'edi's theorem is proved by an ingenious combinatorial argument that can be summarized as follows:
 \begin{enumerate}
@@ -35,7 +41,7 @@ Szemer\'edi's theorem is proved by an ingenious combinatorial argument that can 
 
 This density increment strategy, while simple in outline, is extremely difficult to implement. The main technical challenge is step 2-3: proving that a progression-free set must have a density increment on some subprogression.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Szemer\'edi's theorem is one of the deepest results in combinatorics:
 \begin{itemize}
@@ -46,7 +52,7 @@ Szemer\'edi's theorem is one of the deepest results in combinatorics:
 \item The regularity lemma has found applications in computer science, including property testing and machine learning.
 \end{itemize}
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{Van der Waerden's Theorem}
 
@@ -101,7 +107,7 @@ Szemer\'edi's breakthrough was to develop an entirely new approach based on grap
 Szemer\'edi's proof follows a simple but powerful pattern: assume a set $A$ has density $\delta$ and no $k$-term progression. Show that $A$ is \textbf{unevenly distributed}, so there is a subprogression where its density is at least $\delta + \epsilon$. Repeat. Since density cannot exceed 1, we must eventually find a progression. The difficulty lies in proving the existence of the density increment.
 \end{primer}
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{The Connection Between Progressions and Graphs}
 
@@ -180,7 +186,7 @@ for any set $A$ of positive measure in a probability space with an invertible me
 
 Each of these proofs has led to important developments in its respective field.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{Szemer\'edi's Theorem}
 
@@ -250,15 +256,11 @@ Szemer\'edi and Erd\H{o}s proved a fundamental result about the sum-product phen
 \]
 for some absolute constants $c, \epsilon > 0$.
 
-This theorem initiated the study of sum-product phenomena, which has become a major area of additive combinatorics. The best known bound is due to Konyagin and Rudnev:
-\[
-|A \cdot A + A \cdot A| \gg |A|^{4/3}
-\]
-for $A \subset \mathbb{R}$.
+This result initiated the study of sum-product phenomena, now a major area of additive combinatorics. Subsequent work has produced stronger quantitative bounds in various settings; the best exponent depends on the ambient field and on the precise sum and product sets being estimated.
 
 \subsection{The Erd\H{o}s--Szemer\'edi Theorem on Distinct Distances}
 
-In a separate collaboration, Szemer\'edi and Erd\H{o}s studied the problem of distinct distances in the plane. They proved that any set of $n$ points in the plane determines at least $cn^{1/2}$ distinct distances. This was later dramatically improved by Guth and Katz, who proved that at least $c n / \log n$ distinct distances are determined.
+The distinct-distances problem was posed by Paul Erd\H{o}s: how few distinct distances can $n$ points in the plane determine? Erd\H{o}s proved a lower bound of order $n^{1/2}$, and Guth and Katz later proved a lower bound of order $n/\log n$. This is separate from Szemer\'edi’s work.
 
 \subsection{Graph Theory and Algorithms}
 
@@ -390,9 +392,9 @@ The methods developed for Szemer\'edi's theorem have been extended to many other
 
 \subsection{The Erd\H{o}s--Tur\'an Conjecture on Additive Bases}
 
-The original Erd\H{o}s--Tur\'an conjecture was actually about additive bases---sets $A \subset \mathbb{N}$ such that every sufficiently large integer can be written as a sum of two elements of $A$. The conjecture on progressions was a separate problem that turned out to be more tractable.
+A different open problem, also due to Erd\H{o}s and Tur\'an, concerns additive bases: if every sufficiently large integer is a sum of two elements of $A \subset \mathbb{N}$, must the number of such representations be unbounded? This is distinct from the positive-density arithmetic progression conjecture that led to Szemer\'edi’s theorem.
 
-The additive bases problem---known as the Erd\H{o}s--Tur\'an conjecture on additive bases---remains open. It asks: if $A \subset \mathbb{N}$ is an asymptotic basis of order 2 (every sufficiently large integer is the sum of two elements of $A$), does $A$ necessarily contain arbitrarily long arithmetic progressions?
+The Erd\H{o}s--Tur\'an additive-bases conjecture asks whether the representation function $r_A(n)=|\{(a,b)\in A^2:a+b=n\}|$ must be unbounded when $A$ is an asymptotic basis of order 2. It does not ask whether $A$ contains arbitrarily long arithmetic progressions.
 
 \section{Conclusion}
 

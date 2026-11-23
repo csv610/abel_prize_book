@@ -1,12 +1,18 @@
-\chapter{John F. Nash Jr. (2015)}\index{Nash Jr., John F.}
+\chapter{2015: John F. Nash Jr.}\index{Nash Jr., John F.}
 
-\section{Biographical Sketch}
+\noindent\textit{Prerequisites:} multivariable calculus, linear algebra, and a first exposure to smooth manifolds. The intuition sections can be read without differential geometry.
+
+\section{The Mathematical Problem}
+
+Can an abstract curved space be realized inside Euclidean space without changing distances? Nash proved that such isometric embeddings exist with remarkable flexibility, using iterative approximation and rapidly oscillating corrections.
+
+\section{Biography}
 
 John Forbes Nash Jr. was born on 13 June 1928 in Bluefield, West Virginia, USA. He studied at Carnegie Institute of Technology (now Carnegie Mellon University) and Princeton University, where he completed his PhD in 1950 under the supervision of Albert W. Tucker. His 27-page doctoral dissertation introduced the concept of the Nash equilibrium\index{Nash equilibrium}, which revolutionized economics. Nash held positions at the Massachusetts Institute of Technology and Princeton University. He received the Nobel Prize in Economics in 1994 and the Abel Prize (jointly with Louis Nirenberg) in 2015. Nash's life and struggle with schizophrenia were the subject of the book and film ``A Beautiful Mind.''
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Nash Do?}
+\noindent\textbf{What Did Nash Do?}\par\smallskip
 
 Think about the shape of a soap film stretched across a wire frame. The film takes the shape that minimizes its surface area. This is a problem of geometry: given a boundary, find the surface of least area spanning it.
 
@@ -14,7 +20,7 @@ Now imagine that you are told the curvature of a surface at every point, but not
 
 Nash proved that any Riemannian manifold can be isometrically embedded\index{Isometric embedding} into Euclidean space with sufficiently many dimensions. In simple terms: any curved space can be placed inside a flat space of higher dimension in a way that preserves all distances. This is the Nash embedding theorem, one of the most surprising results in geometry.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 \begin{itemize}
 \item \textbf{Geometry and Physics}: The Nash embedding theorem tells us that curved spaces (like spacetime in general relativity) can be studied as subsets of flat spaces of higher dimension. This is a key insight for both mathematics and physics.
@@ -26,7 +32,7 @@ Nash proved that any Riemannian manifold can be isometrically embedded\index{Iso
 \item \textbf{Economics}: While separately famous for Nash equilibrium\index{Nash equilibrium} in game theory\index{Game theory}, Nash's mathematical work on embedding theorems has deep connections to the geometry of economic models and their representations.
 \end{itemize}
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{The Embedding Problem}
 
@@ -43,24 +49,32 @@ The isometric embedding problem was posed by Riemann himself in his 1854 habilit
 An isometric embedding places a curved space inside a flat space without stretching or tearing---preserving all internal distances. Think of crumpling a piece of paper: the paper's intrinsic geometry (distances measured along the surface) changes. An isometric embedding is like gently draping fabric over a curved frame so that the fabric's own measurements are preserved. Nash proved that any curved space, no matter how abstract, can be placed inside a flat Euclidean space of sufficiently high dimension with all distances intact.
 \end{knowledgebridge}
 
-\section{Deep Insight into the Problem}
+\begin{primer}{A one-dimensional model}
+Take the interval $[0,1]$ with the Riemannian metric $g=4\,dx^2$. Its intrinsic length is
+\[
+\operatorname{length}_g([0,1])=\int_0^1\sqrt{4}\,dx=2.
+\]
+The map $f(x)=2x$ into the real line has pullback metric $f^*(dy^2)=4\,dx^2$, so it is an isometric embedding. Nash's theorem is a vastly more difficult higher-dimensional version: the metric is a field of inner products, and the embedding must reproduce that field in every tangent direction.
+\end{primer}
+
+\section{The Mathematical Strategy}
 
 \subsection{Nash's \texorpdfstring{$C^1$}{C\^{}1} Embedding Theorem}
 
 In 1954, Nash stunned the mathematical world by proving that any Riemannian manifold can be isometrically embedded into Euclidean space. His first proof (the $C^1$ embedding theorem) used a remarkably simple idea: a series of small perturbations that gradually reduce the error in the embedding.
 
-The $C^1$ Nash embedding theorem: every compact Riemannian $n$-manifold admits a $C^1$ isometric embedding into $\mathbb{R}^{n+1}$.
+The $C^1$ Nash--Kuiper theorem says that every short $C^1$ immersion can be uniformly approximated by a $C^1$ isometric immersion. An embedding conclusion requires an appropriate initial embedding and dimensional/topological hypotheses; it is not true that every compact $n$-manifold embeds in $\mathbb{R}^{n+1}$.
 
 The construction works as follows:
 \begin{enumerate}
 \item Start with a short embedding (one that shrinks all distances).
 \item Decompose the difference between the metric $g$ and the pullback of the Euclidean metric into a sum of small ``elementary'' metrics.
 \item Each elementary metric corresponds to a perturbation that adds a wrinkle to the embedding in a new direction.
-\item With infinitely many wrinkles in $n+1$ directions, the metric error is corrected without changing the $C^1$ topology.
+\item By using rapidly oscillating corrections in suitable normal directions, the metric error is reduced while the maps converge in the $C^1$ topology.
 \end{enumerate}
 
 \begin{bigidea}
-Nash's revolutionary idea for $C^1$ embeddings is that adding tiny wrinkles in a new direction can correct metric errors without creating self-intersections. Start with an embedding that is too short (all distances are compressed). Decompose the metric error into a sum of small pieces, each of which can be fixed by adding a zigzag in a new dimension. By using infinitely many dimensions (directions), Nash can make the error vanish while keeping the map only $C^1$---continuous with a derivative, but not twice differentiable. The wrinkles do the work.
+Nash's revolutionary idea was that tiny, rapidly oscillating wrinkles can correct metric errors while the maps remain close in the $C^1$ topology. The construction is an iteration of increasingly fine corrections; it does not mean that infinitely many ambient dimensions are being added.
 \end{bigidea}
 
 \subsection{The Smooth Nash Embedding Theorem}
@@ -86,7 +100,7 @@ The key geometric construction in Nash's proof is the ``Nash twist''---a periodi
 Nash's twist works like a tailor adjusting a suit: to make a sleeve longer without tearing the fabric, the tailor adds a series of tiny pleats that expand the effective length. Each Nash twist adds a fast ripple to the embedding in a new direction, stretching the metric slightly in that direction without affecting the other directions. The ripples are so rapid that they average out smoothly, and because each twist operates in its own coordinate direction, none of the corrections interfere with each other.
 \end{analogy}
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{The Nash Embedding Theorem}
 
@@ -130,11 +144,11 @@ Nash's equilibrium concept, now called ``Nash equilibrium,'' transformed economi
 
 \subsection{Isometric Embedding in Low Codimensions}
 
-The minimal dimension needed for isometric embeddings remains an active area of research. Gunther improved Nash's bound to $N = \max\{n(n+1)/2 + n, n(n+1)/2 + 5\}$. The optimal dimension is conjectured to be $n(n+1)/2$ for compact manifolds and $n(n+1)/2 + n$ for non-compact ones.
+The minimal dimension needed for isometric embeddings remains an active area of research. Günther improved Nash's general upper bound to $N = \max\{n(n+1)/2 + n, n(n+1)/2 + 5\}$. No single optimal dimension is known for all compact or all non-compact manifolds; the minimum can depend on the manifold and its metric.
 
 \subsection{Fluid Dynamics and the Nash--Moser Theorem}
 
-The Nash--Moser theorem has been applied to the study of the Euler equations. In particular, De Lellis and Sz\'ekelyhidi used Nash-type iteration to construct non-unique weak solutions of the Euler equations, establishing the failure of Onsager's conjecture for low regularity.
+The Nash--Moser theorem is useful for nonlinear problems with loss of derivatives, including some free-boundary and fluid problems. Separately, De Lellis and Sz\'ekelyhidi used convex integration to construct non-unique weak solutions of the Euler equations; later work established dissipative solutions below the $1/3$ Hölder threshold, consistent with the sharp regularity predicted by Onsager's conjecture.
 
 \subsection{Game Theory and Machine Learning}
 

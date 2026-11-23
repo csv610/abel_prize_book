@@ -1,6 +1,12 @@
-\chapter{Andrew Wiles (2016)}
+\chapter{2016: Andrew Wiles}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
+
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
+
+How can Fermat's Last Theorem be proved without attacking its equation directly? Wiles translated a hypothetical solution into an elliptic curve and used modular forms, Galois representations, and deformation theory to show that the curve cannot exist.
+
+\section{Biography}
 
 Sir Andrew John Wiles was born on 11 April 1953 in Cambridge, England. He studied at King's College, Cambridge, where he earned his bachelor's degree in 1974. He completed his PhD in 1980 at Clare College, Cambridge, under the supervision of John Coates. After a junior research fellowship at Harvard, he moved to Princeton University, where he became a professor. Wiles received the Abel Prize in 2016, the Wolf Prize in 1995, the Schock Prize in 1995, and the Fermat Prize in 1995. He was knighted by Queen Elizabeth II. He is currently a professor at the University of Oxford.
 
@@ -8,15 +14,21 @@ Wiles' path to proving Fermat's Last Theorem\index{Fermat's Last Theorem} is one
 
 His 1993 announcement at the Isaac Newton Institute was front-page news worldwide. The proof was found to contain a gap, but Wiles, with the help of his former student Richard Taylor, repaired the gap in 1994. The final proof was published in the Annals of Mathematics in 1995.
 
-\section{High-Level View for a General Audience}
+\subsection{Mathematical Lineage}
 
-\subsection{What Did Wiles Do?}
+Andrew Wiles' advisor at the University of Cambridge was the Australian number theorist John Coates, who himself completed his doctorate under Kenkichi Iwasawa at Harvard. Iwasawa was a central figure in modern number theory and the creator of Iwasawa theory, which studies the growth of arithmetic objects (such as ideal class groups) in infinite towers of field extensions. Iwasawa, in turn, was supervised by Shokichi Iyanaga, who had studied under Teiji Takagi, the founder of class field theory. Takagi had been a student of David Hilbert, one of the most influential mathematicians of the 19th and 20th centuries, who was advised by Ferdinand von Lindemann. This lineage links Wiles directly to the great algebraic tradition of the 19th-century German and Japanese schools, combining the structural elegance of algebraic number theory with geometric intuition.
+
+In Wiles' early academic career, John Coates steered him away from working on Fermat's Last Theorem, which was widely seen as a career-ending mathematical dead end. Instead, Coates suggested that Wiles work on the arithmetic of elliptic curves and Iwasawa theory. This guidance proved crucial, as the methods and perspective Wiles developed during his doctoral research on the Iwasawa theory of elliptic curves provided him with the precise technical tools and deep insights needed to eventually conquer Fermat's Last Theorem.
+
+\section{Intuition and First Examples}
+
+\noindent\textbf{What Did Wiles Do?}\par\smallskip
 
 In 1637, the French mathematician Pierre de Fermat scribbled a note in the margin of his copy of Diophantus's ``Arithmetica,'' claiming that the equation $x^n + y^n = z^n$ has no integer solutions when $n > 2$. He wrote, ``I have discovered a truly marvelous proof of this, which this margin is too narrow to contain.''
 
 For 358 years, this claim---Fermat's Last Theorem\index{Fermat's Last Theorem}---defeated every attempt at proof. It became the most famous unsolved problem in mathematics. Andrew Wiles proved it in 1994, in one of the most celebrated achievements in the history of science.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Fermat's Last Theorem\index{Fermat's Last Theorem} itself is a curiosity: it asks a simple question about integers that no one needed to answer for practical purposes. But the proof was far from simple. Wiles proved a much more general result: the modularity theorem for elliptic curves\index{Elliptic curves}. This result:
 \begin{itemize}
@@ -26,7 +38,50 @@ Fermat's Last Theorem\index{Fermat's Last Theorem} itself is a curiosity: it ask
 \item Inspired new methods in number theory that continue to drive research.
 \end{itemize}
 
-\section{The Origin of the Problem}
+\noindent\textbf{Signature Metaphor}\par\smallskip
+
+Imagine two separate, vast islands separated by a deep, fog-shrouded ocean. The first island is the domain of \emph{elliptic curves}---geometric structures defined by cubic algebraic equations, whose solutions form abelian groups. The second island is the domain of \emph{modular forms}---highly complex, symmetric analytic functions that live in the upper half of the complex plane and exhibit extraordinary symmetry under group actions. For centuries, these two islands were explored by different groups of mathematical cartographers who spoke completely different languages and used different tools.
+
+The modularity conjecture, formulated by Yutaka Taniyama and Goro Shimura, was the audacious claim that these two islands were actually connected by a deep, hidden subterranean bridge: that every elliptic curve over the rational numbers is secretly a modular form in disguise. Wiles' breakthrough was to construct this bridge for the class of semistable elliptic curves. By building this link, Wiles showed that the algebraic questions on one side of the ocean (such as the existence of rational points) were equivalent to the analytic questions on the other. A hypothetical counterexample to Fermat's Last Theorem, if it existed, would correspond to a highly anomalous elliptic curve (the Frey curve) that could not be associated with any modular form. By proving that the bridge must exist, Wiles showed that such an anomaly is impossible, thereby resolving Fermat's centuries-old challenge.
+
+\section{Behind the Breakthrough: The Human Story}
+
+Andrew Wiles' obsession with Fermat's Last Theorem began at the age of ten. In 1963, while browsing the local public library in Cambridge, he stumbled upon Eric Temple Bell's book, \emph{The Last Problem}. The book described a simple algebraic statement scribbled in the margin of a book by a 17th-century French jurist, Pierre de Fermat, who claimed to have a proof that was too large to fit in the margin. The ten-year-old Wiles was mesmerized. He could understand the statement of the problem, yet he knew that the greatest minds in mathematics had failed to prove it for over three hundred years. From that moment on, Wiles resolved that he would be the one to solve it.
+
+During graduate study at Cambridge, Wiles worked on elliptic curves and Iwasawa theory. Ribet’s 1986 theorem showed that a counterexample to Fermat’s Last Theorem would produce a non-modular semistable elliptic curve. Since the modularity conjecture predicted that every semistable elliptic curve over $\mathbb{Q}$ is modular, proving this case would imply Fermat’s Last Theorem. Wiles then began working on the modularity problem.
+
+Understanding the intense interest and pressure that would surround any public attempt on the problem, Wiles chose to work in complete secrecy in his attic study at Princeton. For seven years, he shared his secret with no one except his wife, Nada. To deflect suspicion, Wiles strategically released segments of his prior research in small, periodic publications to maintain the appearance of a normal academic output. He described this period of intense, solitary concentration as a process of entering a dark, empty mansion: ``You enter the first room of the mansion and it's completely dark. You stumble around tripping over the furniture, but gradually you learn where each piece of furniture is. Finally, after six months or so, you find the light switch, turn it on, and suddenly it's all clarified.''
+
+In June 1993, Wiles decided the proof was complete. He delivered a series of three lectures at the Isaac Newton Institute in Cambridge, titled ``Modular Forms, Elliptic Curves, and Galois Representations.'' The lectures drew a growing crowd as rumors spread that Wiles was building toward Fermat's Last Theorem. At the conclusion of the third lecture, Wiles wrote Fermat's equation on the blackboard, concluded that he had proven the modularity conjecture for semistable elliptic curves, and quietly said, ``I think I will stop here.'' The announcement sent shockwaves through the global scientific community. However, the triumph was short-lived. During the peer-review process, Nick Katz and other referees discovered a subtle but devastating gap in Wiles' construction of an Euler system to bound the Selmer group. Wiles spent a year in intense stress, facing public scrutiny and the looming prospect of a public failure. In late 1994, working with his former student Richard Taylor, Wiles was on the verge of admitting defeat when, in a sudden flash of insight, he realized that the Iwasawa theory methods he had set aside years earlier could be combined with the Taylor--Wiles patching method to circumvent the gap. The proof was successfully repaired, securing Wiles' place in mathematical history.
+
+\section{Applied Science and Computational Algorithms}
+
+While Wiles' proof of the modularity theorem was conducted in the realm of pure mathematics, the arithmetic of elliptic curves and modular forms that it connected sits in the wider mathematical background of modern digital security. Elliptic Curve Cryptography (ECC) relies on the discrete logarithm problem over the abelian group of points on an elliptic curve. By utilizing curves over finite fields $\mathbb{F}_p$, ECC provides comparable classical security with significantly smaller key sizes than traditional RSA systems. For example, a 256-bit elliptic-curve key is often compared with a 3072-bit RSA key at a similar classical security level. This efficiency is critical for securing resource-constrained environments such as mobile devices, smart cards, and Internet of Things (IoT) hardware. The group law on elliptic curves is implemented in software libraries like OpenSSL and hardware security modules using projective or Jacobian coordinates that avoid costly division operations.
+
+In the search for post-quantum cryptographic primitives that can resist attacks by future quantum computers, isogeny-based cryptography studies the difficulty of finding paths between elliptic curves in an isogeny graph. Protocols such as CSIDH were designed in this direction, while the original SIDH construction was later broken by a classical attack and should not be presented as a secure current standard. These methods draw on the arithmetic geometry of elliptic curves; the connection is broader than Wiles' modularity theorem itself.
+
+From a computational perspective, the modularity theorem guarantees that we can represent the arithmetic of elliptic curves using the Fourier coefficients of modular forms. Computer algebra systems such as SageMath, PARI/GP, and Magma contain highly optimized algorithms to perform these translations. For instance, the Cremona database of elliptic curves is organized systematically by the conductor of the curve, which corresponds to the level of the associated modular form. John Cremona's `mwrank` program uses 2-descent algorithms to compute the rank and generators of the rational point group $E(\mathbb{Q})$, while Schoof's algorithm (along with its Elkies-Atkin improvements) is used to count the number of rational points on a curve over a finite field in polynomial time. These computational libraries allow researchers to verify conjectures, generate secure cryptographic parameters, and study the distributions of L-function coefficients.
+
+The fundamental algorithm for executing elliptic curve arithmetic in cryptographic applications is the \emph{double-and-add} algorithm for scalar multiplication. Given a point $P$ on an elliptic curve and a scalar $k \in \mathbb{Z}$, the algorithm computes the point $kP = P + P + \dots + P$ ($k$ times) in $O(\log k)$ group operations. Below is a pseudocode description of the double-and-add algorithm:
+
+\begin{verbatim}
+Algorithm: Double-and-Add for Scalar Multiplication
+Input: A point P on an elliptic curve E, and a positive integer k
+Output: The point Q = kP on E
+
+1:  Let Q be the point at infinity (the identity element O)
+2:  Let R be the point P
+3:  Convert k to its binary representation: k = (b_m ... b_1 b_0)_2
+4:  For i from 0 to m do:
+5:      If b_i == 1 then:
+6:          Q = PointAddition(Q, R)
+7:      R = PointDoubling(R)
+8:  Return Q
+\end{verbatim}
+
+This algorithm, combined with Montgomery reduction for modular arithmetic, forms the core of hardware-accelerated signature verification in modern communication protocols.
+
+\section{Problem Context and Prerequisites}
 
 \subsection{Fermat's Last Theorem}
 
@@ -201,7 +256,7 @@ The theory of Hecke operators on modular forms provides a bridge between modular
 
 Hecke operators $T_p$ act on the space of modular forms and are simultaneously diagonalizable. A modular form that is an eigenvector for all Hecke operators is called a Hecke eigenform. The eigenvalues $a_p$ of the Hecke operators are the same as the coefficients $a_p$ in the $L$-function.
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{Wiles' Strategy}
 
@@ -295,6 +350,7 @@ The key technical step is a numerical criterion for an isomorphism $R \cong \mat
 \]
 where $\eta_\mathbb{T}$ is the congruence ideal and $\Phi_R$ is the adjoint Selmer group. When equality holds, $R \cong \mathbb{T}$.
 
+\index{Cohomology}
 The congruence ideal $\eta_\mathbb{T}$ measures the failure of the Hecke algebra to be Gorenstein: $\eta_\mathbb{T} = \mathrm{Hom}_{\mathcal{O}}(\mathbb{T}, \mathcal{O})$ as a $\mathbb{T}$-module. The adjoint Selmer group $\Phi_R$ is defined using Galois cohomology\index{Cohomology} and measures the size of the tangent space of the deformation ring.
 
 \subsection{The Gap and Its Repair}
@@ -307,14 +363,15 @@ but the opposite inequality was needed. Wiles and Taylor spent over a year worki
 
 The solution came when Wiles realized that the methods of his original proof, when combined with a new idea about the choice of Taylor--Wiles primes (the ``Kolyvagin primes''), could be extended to give the needed bound. The key insight was to use Kolyvagin's theory of Euler systems to bound the Selmer group.
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{The Modularity Theorem}
 
-The theorem states that every elliptic curve over $\mathbb{Q}$ is modular. This was known as the Taniyama--Shimura conjecture and was proven in full by Wiles, Taylor, Breuil, Conrad, Diamond, and Taylor in 2001.
+The modularity theorem states that every elliptic curve over $\mathbb{Q}$ is modular. Wiles and Taylor proved the semistable case, enough for Fermat's Last Theorem; the remaining cases were established by Breuil, Conrad, Diamond, and Taylor, completing the theorem in 2001.
 
 \subsection{Fermat's Last Theorem}
 
+\index{Fermat's Last Theorem}
 The modularity theorem implies Fermat's Last Theorem because of Frey's construction: if $a^n + b^n = c^n$ were a counterexample, the associated Frey curve would be semistable but not modular, contradicting the modularity theorem.
 
 \subsection{The Taylor--Wiles Method}
@@ -351,6 +408,14 @@ The mathematics of elliptic curves, which Wiles' work helped illuminate, is now 
 \item Elliptic curve Diffie--Hellman (ECDH)
 \item Elliptic curve digital signature algorithm (ECDSA)
 \end{itemize}
+
+\subsection{Overall Significance}
+
+Andrew Wiles' proof of Fermat's Last Theorem is one of the greatest intellectual achievements of all time. It resolved a 358-year-old problem by creating a deep connection between elliptic curves and modular forms, a connection that now lies at the heart of modern number theory.
+
+The methods Wiles developed---modularity lifting, the Taylor--Wiles patching argument, and the R = T theorem---have become essential tools in the Langlands program and continue to drive research in number theory. The modularity theorem itself is now a cornerstone of arithmetic geometry, with applications from the Birch--Swinnerton-Dyer conjecture to the theory of $p$-adic Galois representations.
+
+Wiles' story also captured the public imagination like few mathematical achievements before or since. His seven years of secret work, the dramatic announcement, the discovery of the gap, and the eventual triumph inspired a new generation of mathematicians. The Abel Prize citation recognized Wiles ``for his stunning proof of Fermat's Last Theorem by way of the modularity conjecture for semistable elliptic curves, opening a new era in number theory.''
 
 \section{Current Developments}
 
@@ -408,39 +473,62 @@ The modularity theorem provides a powerful tool for studying the arithmetic of e
 \item It gives a formula for the special value $L(E, 1)$ in terms of the order of the Tate--Shafarevich group (the Birch--Swinnerton-Dyer formula).
 \end{itemize}
 
-\section{Conclusion}
-
-Andrew Wiles' proof of Fermat's Last Theorem is one of the greatest intellectual achievements of all time. It resolved a 358-year-old problem by creating a deep connection between elliptic curves and modular forms, a connection that now lies at the heart of modern number theory.
-
-The methods Wiles developed---modularity lifting, the Taylor--Wiles patching argument, and the R = T theorem---have become essential tools in the Langlands program and continue to drive research in number theory. The modularity theorem itself is now a cornerstone of arithmetic geometry, with applications from the Birch--Swinnerton-Dyer conjecture to the theory of $p$-adic Galois representations.
-
-Wiles' story also captured the public imagination like few mathematical achievements before or since. His seven years of secret work, the dramatic announcement, the discovery of the gap, and the eventual triumph inspired a new generation of mathematicians. The Abel Prize citation recognized Wiles ``for his stunning proof of Fermat's Last Theorem by way of the modularity conjecture for semistable elliptic curves, opening a new era in number theory.''
-
-\section{Behind the Breakthrough: The Human Story}
-Wiles worked on Fermat's Last Theorem in secret for seven years. To avoid suspicion, he would publish papers from his old research periodically so his colleagues wouldn't know he was working on it.
-
-\section{Pedagogical Metaphors and Lineage}
-\subsection{Signature Metaphor}
-``A bridge connecting elliptic curves and modular forms to prove that Fermat's equation $x^n + y^n = z^n$ has no solutions for $n \geq 3$.''
-
-\subsection{Mathematical Lineage}
-Advised by John Coates.
-
-\section{Applied Science and Computational Algorithms}
-\subsection{Key Takeaways for Applied Science}
-Wiles' proof laid the groundwork for post-quantum cryptographic schemes, specifically isogeny\index{Isogeny-based cryptography}-based cryptography (like CSIDH), which relies on maps between elliptic curves.
-
-\subsection{Algorithms and Numerical Implementations}
-Double-and-add scalar multiplication algorithms and modular arithmetic reduction schemes are implemented in hardware security modules to perform secure elliptic curve arithmetic.
-
 \section{The Research Frontier}
-Proving the modularity conjecture for higher-dimensional Galois representations (e.g., $GL_n$ modularity), which constitutes a large part of the Langlands program.
+
+The primary research frontier emerging directly from Wiles' work is the generalization of the modularity lifting technique to higher-dimensional Galois representations, which lies at the heart of the Langlands program. While Wiles established that two-dimensional Galois representations (arising from elliptic curves) correspond to weight 2 modular forms (which are automorphic forms for $GL_2(\mathbb{Q})$), the Langlands Reciprocity Conjecture predicts a similar correspondence between $n$-dimensional Galois representations and automorphic representations of $GL_n(\mathbb{A}_F)$ over a number field $F$. Extending the $R = T$ theorem to $n > 2$ is exceptionally difficult because the geometric spaces involved (such as Shimura varieties) become much more complex, and for general number fields, these spaces may not even exist, requiring mathematicians to work with the cohomology of arithmetic groups that are not algebraic.
+
+A major breakthrough in this direction is the Calegari--Geraghty program, which aims to extend the Taylor--Wiles patching method to situations where the relevant cohomology groups are not free, and where the classic Gorenstein properties of Hecke algebras fail. This program has achieved significant success in proving potential modularity results for $GL_2$ over arbitrary number fields, including imaginary quadratic fields. However, a full proof of modularity for higher-dimensional representations remains a major open problem, with researchers actively developing the theory of patchable modules, perfectoid spaces, and $p$-adic Hodge theory to bridge the gap.
+
+Another critical frontier is the Birch and Swinnerton-Dyer (BSD) conjecture for elliptic curves of rank greater than or equal to 2. While the modularity theorem, combined with the work of Gross--Zagier and Kolyvagin, has resolved the conjecture for curves of analytic rank 0 and 1, curves of higher rank remain largely mysterious. Current research focuses on constructing rational points of higher rank using generalizations of Heegner points, such as Stark-Heegner points, and studying the $p$-adic L-functions of elliptic curves in towers of number fields. Solving these problems requires a deeper understanding of the interaction between the geometry of modular curves and the algebraic structure of Selmer groups.
 
 \section{Guided Exercises and Challenges}
+
 \begin{enumerate}[label=\textbf{\arabic*.}]
-  \item Explain Gerhard Frey's construction of the elliptic curve $y^2 = x(x-a^p)(x+b^p)$ and why it violates modularity if $a^p+b^p=c^p$.
-  \item State the modularity theorem for elliptic curves over $\mathbb{Q}$ and explain its translation in terms of L-functions.
-  \item Describe the basic idea of deformation theory of Galois representations used by Wiles.
+  \item \textbf{The Frey Curve and its Discriminant}
+
+  Suppose there exists a non-trivial solution to Fermat's equation $a^p + b^p = c^p$ for an odd prime $p \geq 5$, where $a, b, c$ are coprime integers. Gerhard Frey constructed the elliptic curve $E$ given by the equation:
+  \[
+  E: y^2 = x(x - a^p)(x + b^p)
+  \]
+
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item Show that the roots of the cubic polynomial on the right-hand side are $e_1 = 0$, $e_2 = a^p$, and $e_3 = -b^p$. Use the fact that $c^p = a^p + b^p$ to express the differences $(e_i - e_j)$ in terms of $a, b$, and $c$.
+    \item The discriminant of a cubic curve of the form $y^2 = (x - e_1)(x - e_2)(x - e_3)$ is given by $\Delta = 16 (e_1 - e_2)^2 (e_2 - e_3)^2 (e_3 - e_1)^2$. Substitute the expressions from part A to show that the discriminant of the Frey curve is:
+    \[
+    \Delta = 16 (abc)^{2p}
+    \]
+    \item Explain the significance of the exponent $2p$ in the discriminant. In particular, discuss why a discriminant that is a high power of a product of integers implies that the curve has very low ramification at the prime $p$ when we look at the group of $p$-torsion points $E[p]$.
+  \end{enumerate}
+  \textbf{Hint:} For part A, write out the three differences $(e_1 - e_2) = -a^p$, $(e_2 - e_3) = a^p - (-b^p) = a^p + b^p = c^p$, and $(e_3 - e_1) = -b^p$. For part C, recall that the $p$-torsion field extension $\mathbb{Q}(E[p])$ is ramified only at the prime divisors of the discriminant and $p$. The large power $2p$ allows the reduction of the level in Ribet's theorem, showing that the representation $\bar{\rho}_{E,p}$ must come from a modular form of level 2.
+
+  \item \textbf{The Group Law and Explicit Point Addition}
+
+  Let $E$ be the elliptic curve $y^2 = x^3 + ax + b$ over $\mathbb{Q}$. Let $P_1 = (x_1, y_1)$ and $P_2 = (x_2, y_2)$ be two distinct rational points on $E$ such that $x_1 \neq x_2$.
+
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item The line passing through $P_1$ and $P_2$ has slope $\lambda = \frac{y_2 - y_1}{x_2 - x_1}$. The third point of intersection of this line with the curve is $R = (x_3, y_R)$. By substituting the line equation $y = \lambda(x - x_1) + y_1$ into the curve equation and using the fact that the sum of the roots of the resulting cubic in $x$ must equal $\lambda^2$, show that the coordinate $x_3$ is:
+    \[
+    x_3 = \lambda^2 - x_1 - x_2
+    \]
+    \item State the geometric definition of $P_1 + P_2$ and find the coordinates $(x_3, y_3)$ of the sum point in terms of $\lambda, x_1, x_2, y_1$.
+    \item Consider the curve $y^2 = x^3 - 2x + 2$ shown in Figure~\ref{fig:elliptic-curve-group}. Let $P = (-1, 1.732)$ (where $1.732 \approx \sqrt{3}$) and $Q = (1.5, 1.541)$ (where $1.541 \approx \sqrt{2.375}$). Using your formulas, calculate the slope $\lambda$ and compute the exact coordinates of $P+Q$ (express your answer using fractions or exact radicals, not decimals).
+  \end{enumerate}
+  \textbf{Hint:} For part B, the point $P_1 + P_2$ is the reflection of the third intersection point $R$ across the $x$-axis. Hence, if $R = (x_3, y_R)$, then $P_1 + P_2 = (x_3, -y_R)$. For part C, the exact coordinate of $P$ is $(-1, \sqrt{3})$ and $Q$ is $(3/2, \sqrt{19}/2\sqrt{2}) = (3/2, \sqrt{38}/4)$. Use these exact values to compute $\lambda$.
+
+  \item \textbf{Verifying Modularity for Conductor 11}
+
+  Consider the elliptic curve $E: y^2 + y = x^3 - x^2 - 10x - 20$. This curve has conductor $N=11$. The modularity theorem states that $E$ corresponds to the unique newform $f(z)$ of weight 2 and level 11, whose Fourier expansion is given by:
+  \[
+  f(z) = q \prod_{n=1}^\infty (1-q^n)^2(1-q^{11n})^2 = \sum_{n=1}^\infty a_n q^n = q - 2q^2 - q^3 + 2q^4 + q^5 + 2q^6 - 2q^7 - \dots
+  \]
+  where $q = e^{2\pi i z}$.
+
+  \begin{enumerate}[label=\textbf{\Alph*.}]
+    \item For the prime $p=2$, count the number of rational points $N_2$ on the curve $E$ over the finite field $\mathbb{F}_2$. (Do not forget to include the point at infinity $\mathcal{O}$ in your count).
+    \item For the prime $p=3$, count the number of rational points $N_3$ on $E$ over $\mathbb{F}_3$.
+    \item Verify that the trace of Frobenius $a_p = p + 1 - N_p$ matches the Fourier coefficients $a_2$ and $a_3$ of the modular form $f(z)$ given above.
+  \end{enumerate}
+  \textbf{Hint:} For part A, the equation over $\mathbb{F}_2$ simplifies to $y^2 + y = x^3 + x^2$. Substitute $x=0$ and $x=1$ into the equation and find the corresponding values of $y \in \mathbb{F}_2$. There are 4 such affine points. For part B, over $\mathbb{F}_3$, the equation simplifies to $y^2 + y = x^3 - x^2 - x - 2 \equiv x^3 + 2x^2 + 2x + 1 \pmod 3$. Substitute $x \in \{0, 1, 2\}$ and find the solutions.
 \end{enumerate}
 
 \section{Curriculum Map and Further Reading}
@@ -467,7 +555,7 @@ For students wishing to delve deeper into the mathematical machinery underlying 
 \item N. Koblitz, ``Elliptic Curve Cryptography,'' Springer, 1998.
 \item L. C. Washington, ``Elliptic Curves: Number Theory and Cryptography,'' CRC Press, 2008.
 \item B. Mazur, ``An introduction to the deformation theory of Galois representations,'' in ``Modular Forms and Fermat's Last Theorem,'' Springer, 1997.
-\item M. Harris and R. Taylor, ``The Geometry and Cohomology\index{Cohomology} of Some Simple Shimura Varieties,'' Princeton University Press, 2001.
+\item M. Harris and R. Taylor, ``The Geometry and Cohomology\index{Cohomology} of Some Shimura Varieties,'' Princeton University Press, 2001.
 \item M. A. Tsfasman, S. G. Vl\u{a}du\c{t}, and T. Zink, ``Modular curves, Shimura curves, and Goppa codes,'' in ``Arithmetic Geometry,'' Springer, 1994.
 \item C. Khare and J.-P. Wintenberger, ``Serre's modularity conjecture I,'' Inventiones Mathematicae 176 (2009), 485--504.
 \item M. Kisin, ``Modularity of 2-adic Barsotti--Tate representations,'' Inventiones Mathematicae 178 (2009), 587--634.

@@ -1,6 +1,12 @@
-\chapter{Dennis Sullivan (2022)}
+\chapter{2022: Dennis Sullivan}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
+
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
+
+How can complicated spaces be simplified without losing the topological information relevant to a problem? Sullivan developed rational homotopy, surgery, and dynamical methods that replace difficult spaces with algebraic models and structural invariants.
+
+\section{Biography}
 
 
 
@@ -10,9 +16,9 @@ After brief appointments at the University of California, Berkeley, and the Mass
 
 Sullivan is one of the most influential mathematicians of the late twentieth century, having made fundamental contributions spanning algebraic and geometric topology, complex dynamics, hyperbolic geometry, and conformal dynamics.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Sullivan Do?}
+\noindent\textbf{What Did Sullivan Do?}\par\smallskip
 
 Imagine you are trying to decide if two complicated objects---say, a teapot and a donut---are the same shape. A topologist says they are the same if one can be continuously deformed into the other. But what if we only care about the "skeleton" of the object, ignoring fine details like bumps and indentations?
 
@@ -20,7 +26,7 @@ Dennis Sullivan developed a powerful way to strip away the complicated details f
 
 More concretely, consider a sphere $S^n$. In ordinary homotopy\index{Homotopy groups} theory, the homotopy\index{Homotopy groups} groups $\pi_k(S^n)$ for $k > n$ are complicated, containing a great deal of "torsion" information (finite cyclic groups that measure winding numbers modulo some integer). Sullivan's insight was that if you ignore this torsion---that is, if you tensor everything with the rational numbers $\mathbb{Q}$---the resulting rational homotopy groups $\pi_k(S^n) \otimes \mathbb{Q}$ become beautifully simple and are completely described by a small number of basic building blocks that Sullivan called \emph{minimal models}.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Sullivan's work is fundamental for several reasons:
 
@@ -34,11 +40,11 @@ Sullivan's work is fundamental for several reasons:
 \item \textbf{Hyperbolic Geometry and 3-Manifolds}: Sullivan's work on Kleinian groups provided essential tools for understanding three-dimensional spaces, culminating in Thurston's geometrization program, which led to the proof of the Poincar\'e conjecture.
 \end{enumerate}
 
-\subsection{The Big Picture}
+\noindent\textbf{The Big Picture}\par\smallskip
 
 At the deepest level, Sullivan's work reveals a hidden unity between seemingly disparate areas of mathematics. The same algebraic structures---minimal models, differential graded algebras, and their invariants---appear in topology, geometry, dynamics, and number theory. Sullivan had the remarkable ability to see connections where others saw only separate fields.
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{The State of Algebraic Topology in the 1960s}
 
@@ -64,7 +70,7 @@ Sullivan's early work in surgery theory, particularly his thesis, addressed the 
 
 In a completely different direction, the study of dynamical systems---the iteration of functions---had been revolutionized by Smale's work on hyperbolic dynamics in the 1960s. However, the dynamics of rational maps of the Riemann sphere (complex dynamics) remained poorly understood. While Fatou and Julia had developed a deep theory in the early twentieth century, many fundamental questions remained open, including the structure of the Fatou set and the behavior of wandering domains.
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{Rational Homotopy Theory and Minimal Models}
 
@@ -77,7 +83,7 @@ The minimal model has the remarkable property that:
 V^n \cong \operatorname{Hom}(\pi_n(X), \mathbb{Q}).
 \]
 
-Thus, the rational homotopy groups of $X$ are simply the generators of the minimal model. This provides a complete algebraic description of rational homotopy: the rational homotopy type of $X$ is equivalent to the CDGA $A_{PL}(X)$ of polynomial differential forms on $X$ with rational coefficients.
+For a simply connected space of finite type, the generators of its minimal Sullivan model encode its rational homotopy groups. In this setting, the model provides an algebraic description of the rational homotopy type, which is represented by the CDGA $A_{PL}(X)$ of polynomial differential forms with rational coefficients.
 
 \begin{bigidea}
 Sullivan's minimal model replaces a complicated topological space $X$ with a purely algebraic object---a commutative differential graded algebra $(\wedge V, d)$. The generators $V^n$ correspond to the rational homotopy groups $\pi_n(X) \otimes \mathbb{Q}$, and the differential $d$ encodes how they interact. This is like summarizing a novel by listing its characters and their relationships: you lose fine details, but you capture the essential plot structure.
@@ -115,7 +121,7 @@ Sullivan's no-wandering-domains theorem (1985) proved that for rational maps, ev
 Sullivan's no-wandering-domains theorem says every Fatou component of a rational map is eventually periodic. Imagine a balloon whose surface is divided into regions by a fractal coastline. The theorem says no region can drift forever---after finitely many inflations and deflations, every region returns to a previously seen shape. This resolved a sixty-year-old problem and connected complex dynamics to hyperbolic geometry.
 \end{analogy}
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{Rational Homotopy Theory}
 
@@ -149,22 +155,13 @@ Sullivan's contributions to surgery theory include:
 
 \subsection{The Sullivan Conjecture on Finite Group Actions}
 
-One of Sullivan's most striking results is the \emph{Sullivan conjecture} (now the Sullivan--Miller theorem): the classifying space $B\mathbb{Z}/p$ is "contractible" with respect to finite-dimensional $\mathbb{F}_p$-algebras. More precisely, for a finite group $G$, the map $X \to X^{hG}$ from a space to its homotopy fixed point set induces an isomorphism on cohomology with finite coefficients.
+The Sullivan conjecture, proved by Haynes Miller, says that for a finite group $G$ and a finite-dimensional CW complex $X$, the space of pointed maps from the classifying space $BG$ to $X$ is weakly contractible. In particular, every pointed map $B(\mathbb{Z}/p)\to X$ is null-homotopic. This is a theorem about mapping spaces; it is not a general equivalence between a space and its homotopy fixed points.
 
 This conjecture, proved by Haynes Miller in 1984, has profound implications for the study of group actions on spaces and the homotopy theory of classifying spaces.
 
 \subsection{Complex Dynamics: The No-Wandering-Domains Theorem}
 
-Sullivan's proof of the no-wandering-domains theorem uses the theory of quasiconformal deformations and the Teichm\"uller theory of rational maps. The key steps are:
-
-\begin{enumerate}
-\item Assume a rational map $R$ has a wandering Fatou component $U$.
-\item Using quasiconformal deformation theory, construct a nontrivial family of rational maps $R_t$ that depend holomorphically on a parameter $t$.
-\item Show that this family gives a non-constant holomorphic map from the unit disk to the moduli space of rational maps of fixed degree.
-\item Use the Ahlfors finiteness theorem (the moduli space of rational maps has finite hyperbolic volume) to derive a contradiction: a non-constant holomorphic map from the disk to a finite-volume hyperbolic manifold cannot exist.
-\end{enumerate}
-
-This beautiful argument connected complex dynamics with Teichm\"uller theory, hyperbolic geometry, and the theory of moduli spaces.
+Sullivan proved that rational maps have no wandering Fatou components by combining quasiconformal deformation theory with Teichm\"uller theory and compactness arguments. The theorem is a deep rigidity result: every Fatou component of a rational map is eventually periodic. A short outline should not be mistaken for the full proof.
 
 \subsection{The Sullivan Dictionary}
 

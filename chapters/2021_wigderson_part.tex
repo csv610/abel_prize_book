@@ -1,20 +1,26 @@
-\chapter{Avi Wigderson (2021)}\index{Wigderson, Avi}
+\chapter{2021: Avi Wigderson}\index{Wigderson, Avi}
 
-\section{Biographical Sketch}
+\noindent\textit{Prerequisites:} discrete mathematics and basic algorithms. Complexity classes and cryptographic assumptions are introduced informally before they are used.
+
+\section{The Mathematical Problem}
+
+How can a computation be verified or made efficient when it is too large to inspect directly? Wigderson clarified the roles of randomness, interaction, proofs, and hardness in computational complexity.
+
+\section{Biography}
 
 Avi Wigderson was born on 9 September 1956 in Haifa, Israel. He studied at the Technion and Princeton University, where he completed his PhD in 1983 under the supervision of Richard Lipton. He held positions at the Hebrew University of Jerusalem (1983--1999) and the Institute for Advanced Study in Princeton (1999--present). Wigderson has received the Abel Prize in 2021, the Turing Award in 2023, the Wolf Prize in Mathematics in 2014, and the Knuth Prize in 2009.
 
 Avi Wigderson\index{Wigderson, Avi} is one of the founding figures of computational complexity theory\index{Complexity theory}. His work on interactive proofs, zero-knowledge protocols, and the role of randomness in computation has fundamentally shaped our understanding of what can be efficiently computed and verified.
 
-\section{High-Level View for a General Audience}
+\section{Intuition and First Examples}
 
-\subsection{What Did Wigderson Do?}
+\noindent\textbf{What Did Wigderson Do?}\par\smallskip
 
 Imagine you are using a computer program that relies on randomness---say, a cryptographic protocol for secure communication. Is the randomness truly necessary, or could the same result be achieved without it? Wigderson showed that randomness can be eliminated from many algorithms, provided we are willing to assume that certain computational problems are hard. This is the ``hardness versus randomness'' paradigm.
 
-Now imagine you want to convince someone that you know a secret without revealing the secret itself. Wigderson, together with Goldreich and Micali, proved that every NP problem has a \emph{zero-knowledge proof}\index{Zero-knowledge proofs}---a protocol that conveys the truth of a statement and nothing else.
+Now imagine you want to convince someone that you know a secret without revealing the secret itself. Goldreich, Micali, and Wigderson proved that every language in NP has a computational zero-knowledge proof system, assuming one-way functions and with the usual qualifications about the model and interaction.
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 His work has transformed:
 \begin{itemize}
@@ -25,7 +31,7 @@ His work has transformed:
 \item \textbf{P vs. NP}\index{P vs NP}: The hardness-vs-randomness paradigm connects the central open problem to the power of randomness.
 \end{itemize}
 
-\section{The Origin of the Problem}
+\section{Problem Context and Prerequisites}
 
 \subsection{The P vs. NP Problem and Randomness}
 
@@ -33,7 +39,7 @@ The P vs. NP problem asks whether problems that can be checked quickly can also 
 
 The class BPP (bounded-error probabilistic polynomial time) consists of problems that can be solved by randomized algorithms with high probability. The question of whether $P = BPP$---whether every problem solvable with randomness is also solvable without it---was a central open question.
 
-Wigderson's revolutionary insight was that the answer depends on the existence of hard problems: if there exists a problem that requires exponential-size circuits, then randomization is not needed. This ``hardness vs. randomness'' principle has become a cornerstone of computational complexity theory.
+Wigderson helped develop the hardness-versus-randomness paradigm: sufficiently strong, explicit circuit lower bounds can be converted into pseudorandom generators and derandomization results. The precise implication depends on the hardness assumption and resource bounds; an unspecified “hard problem” is not by itself enough.
 
 \subsection{Interactive Proofs and Zero-Knowledge}
 
@@ -43,11 +49,15 @@ Building on the work of Goldwasser, Micali, and Rackoff on interactive proofs, W
 An interactive proof is a conversation between a powerful prover $P$ and a skeptical verifier $V$. Unlike a static proof, the verifier can ask random questions. For example, to convince you two graphs are non-isomorphic, I might let you pick one at random and challenge me to identify it---if I keep answering correctly, you become convinced. Wigderson helped show this model captures all of PSPACE.
 \end{primer}
 
+\begin{primer}{A concrete zero-knowledge intuition}
+To prove that two graphs are not isomorphic, a prover can randomly relabel one graph and ask the verifier to identify which original graph was used. If the prover knows an isomorphism, it can answer every round; a prover without one succeeds with probability about $1/2$ per independent challenge. Repetition reduces the error probability, while formal zero-knowledge requires a simulator and precise computational assumptions. This example supplies the intuition, not the full theorem.
+\end{primer}
+
 The IP = PSPACE theorem says that the class of languages with interactive proofs is exactly the class of languages solvable with polynomial space. The key to the proof is an arithmetic technique for encoding Boolean formulas as polynomials, which allows the verifier to check properties of the formula by evaluating the polynomial at random points.
 
 \subsection{The PCP Theorem and Its Origins}
 
-The PCP theorem (probabilistically checkable proofs) grew out of the theory of interactive proofs and program checking. The theorem states that every NP problem has a proof that can be verified by reading only a constant number of bits of the proof.
+The PCP theorem (probabilistically checkable proofs) grew out of the theory of interactive proofs and program checking. In one standard formulation, every language in NP has a polynomial-length proof that can be verified with randomness while reading only a constant number of proof locations; the verifier's error probability and query model are part of the theorem.
 
 More precisely: NP is exactly the class of languages $L$ for which there exists a polynomial-time verifier $V$ such that:
 \begin{itemize}
@@ -61,7 +71,7 @@ The PCP theorem is one of the deepest results in theoretical computer science, w
 The PCP theorem says that for any NP statement, you can write a proof that can be checked by reading only a constant number of bits. It is as if a professor could grade a 100-page exam by checking only three randomly chosen lines---and still catch any error with high probability. This surprising fact implies that many optimization problems are not just hard to solve exactly, but even hard to approximate.
 \end{analogy}
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{The PCP Theorem and Inapproximability}
 
@@ -78,7 +88,7 @@ The proof of the PCP theorem is a tour de force of computational complexity, com
 
 Wigderson's framework: if there is a problem that requires exponential-size circuits (a hardness assumption), then randomness can be derandomized: $P = BPP$. This leads to explicit constructions of pseudo-random generators.
 
-The key insight: if a problem $L \in \text{DTIME}(2^{O(n)})$ does not have polynomial-size circuits, then there exists a pseudo-random generator $G: \{0,1\}^{O(\log n)} \to \{0,1\}^n$ such that no polynomial-time algorithm can distinguish the output of $G$ from truly random bits.
+In the Impagliazzo--Wigderson theorem, a sufficiently strong circuit lower bound for some language in exponential time (for example, circuit complexity $2^{\Omega(n)}$) implies that $\mathrm{BPP}=\mathrm{P}$. The proof constructs pseudorandom generators that fool the relevant polynomial-size circuits; the required hardness and seed length depend on the precise theorem and parameters. The much weaker assumption that a language merely lacks polynomial-size circuits does not suffice.
 
 This pseudo-random generator can be used to derandomize any BPP algorithm: instead of using truly random bits, the algorithm uses the output of $G$ seeded with all possible $O(\log n)$ seeds, and takes the majority vote.
 
@@ -92,12 +102,12 @@ A zero-knowledge proof is a protocol between a prover $P$ and a verifier $V$ in 
 
 The protocol works by committing to bits using a commitment scheme, then revealing just enough information through a series of challenges to convince the verifier. Crucially, the verifier could simulate the entire conversation without the prover, which is what makes the proof ``zero-knowledge.''
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \begin{itemize}
-\item \textbf{Zero-Knowledge Proofs}: With Goldreich and Micali, proving that every NP problem has a zero-knowledge proof system. A zero-knowledge proof allows a prover to convince a verifier of a statement without revealing any information beyond its truth.
+\item \textbf{Zero-Knowledge Proofs}: With Goldreich and Micali, proving under standard cryptographic assumptions that every language in NP has a computational zero-knowledge proof system. Such a proof lets a prover convince a verifier without revealing additional information beyond validity.
 \item \textbf{The PCP Theorem}: With Arora, Lund, Motwani, Sudan, and Szegedy: every NP proof can be encoded so that verification reads only a constant number of bits. This theorem is the foundation of the theory of hardness of approximation.
-\item \textbf{Hardness vs. Randomness}: If a problem exists requiring exponential-size circuits, then $P = BPP$ (with Impagliazzo). This gives explicit derandomization from hardness assumptions.
+\item \textbf{Hardness vs. Randomness}: Under suitable exponential circuit-hardness assumptions, one obtains pseudorandom generators strong enough to imply $P = BPP$ (with Impagliazzo). The exact theorem depends on the hardness and resource bounds.
 \item \textbf{Multiparty Computation}: Goldreich, Micali, Wigderson: secure multiparty computation tolerating any number of malicious parties. This result showed that any function can be computed securely by multiple parties who do not trust each other.
 \item \textbf{The Zig-Zag Product}: With Reingold and Vadhan: a new operation on graphs that constructs expanders\index{Expander graphs} with optimal parameters. The zig-zag product is a graph-theoretic analog of the semidirect product in group theory.
 \item \textbf{IP = PSPACE}: With Shamir: interactive proof systems capture all of polynomial space. This was a stunning result that showed the surprising power of interaction in proof systems.

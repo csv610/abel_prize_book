@@ -1,8 +1,12 @@
-\chapter{Luis A. Caffarelli (2023)}\index{Caffarelli, Luis A.}
+\chapter{2023: Luis A. Caffarelli}\index{Caffarelli, Luis A.}
 
-\section{Biographical Sketch}
+\section{The Mathematical Problem}
 
+\noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
 
+When nonlinear equations create unknown interfaces or singularities, when are their solutions nevertheless smooth? Caffarelli developed viscosity, comparison, blow-up, and free-boundary methods for proving regularity in elliptic and fluid equations.
+
+\section{Biography}
 
 Luis \'Angel Caffarelli was born on 8 December 1948 in Buenos Aires, Argentina. He studied at the University of Buenos Aires, earning his undergraduate degree in 1969, and at the University of C\'ordoba, where he completed his PhD in 1972 under the supervision of Calixto Calder\'on. His early work on free boundary problems immediately established him as a leading analyst.
 
@@ -10,9 +14,15 @@ Caffarelli held positions at the University of Minnesota (1973--1980), the Unive
 
 He is one of the most honored analysts of his generation, receiving the Abel Prize in 2023, the Wolf Prize in Mathematics in 2012, the Shaw Prize in Mathematical Sciences in 2018, the Leroy P. Steele Prize for Lifetime Achievement in 2019, and the Rolf Schock Prize in 2005.
 
-\section{High-Level View for a General Audience}
+\subsection{Mathematical Lineage}
 
-\subsection{What Did Caffarelli Do?}
+Luis Caffarelli's mathematical lineage connects him directly to some of the most influential classical analysts of the twentieth century. He completed his doctoral thesis in 1972 at the University of Buenos Aires under the supervision of Calixto Calder\'on. Calixto Calder\'on was a direct student of Alberto Calder\'on\index{Calder\'on, Alberto}, who, alongside his own doctoral advisor Antoni Zygmund\index{Zygmund, Antoni}, established the world-renowned Chicago school of harmonic analysis\index{Harmonic analysis}. This school transformed classical analysis by developing real-variable methods for singular integrals, now known as Calder\'on--Zygmund theory\index{Calder\'on--Zygmund theory}.
+
+Through Calixto Calder\'on, Caffarelli inherited a deep appreciation for the power of sharp Fourier analysis estimates, Hardy spaces, and real-variable harmonic analysis techniques. When Caffarelli began studying partial differential equations, he brought these powerful tools with him, blending the algebraic and Fourier-theoretic tools of the Chicago school with geometric intuition. His lineage also extends through collaborations at the University of Minnesota and the Institute for Advanced Study, where he worked with other leading figures such as Walter Littman, Robert Kohn, and Louis Nirenberg, further enriching his approach to analysis.
+
+\section{Intuition and First Examples}
+
+\noindent\textbf{What Did Caffarelli Do?}\par\smallskip
 
 Imagine a block of ice sitting in a warm room. The ice melts, and the boundary between ice and water moves over time. The shape of this moving boundary---the interface between solid and liquid---is not fixed in advance; it depends on the flow of heat in a complicated way.
 
@@ -20,7 +30,7 @@ This is a \emph{free boundary problem}\index{Free boundary problems}: you need t
 
 Luis Caffarelli developed the mathematical theory for understanding the regularity of free boundaries---showing that under very general conditions, these boundaries are smooth surfaces (except possibly for a small set of singularities).
 
-\subsection{Why Does It Matter?}
+\noindent\textbf{Why Does It Matter?}\par\smallskip
 
 Caffarelli's work on the regularity of solutions to partial differential equations (PDEs)\index{PDEs} is essential for understanding:
 \begin{itemize}
@@ -31,10 +41,9 @@ Caffarelli's work on the regularity of solutions to partial differential equatio
 \item \textbf{Image Processing}: Some of the most powerful techniques for denoising and enhancing images are based on PDEs that Caffarelli studied.
 \end{itemize}
 
-\subsection{The Big Picture}
+\noindent\textbf{The Big Picture}\par\smallskip
 
 Caffarelli's overarching contribution is to the \emph{regularity theory}\index{Regularity theory} of PDEs. When a physicist or engineer solves a differential equation on a computer, the solution is typically a smooth function. But mathematically, many PDEs can have solutions that are rough, singular, or even discontinuous. Caffarelli showed that for a very wide class of equations---including the most important ones from physics and geometry---the solutions are necessarily smooth, except for a small set of singularities that can be precisely characterized.
-
 
 \begin{center}
 \begin{tikzpicture}[scale=0.8]
@@ -46,7 +55,69 @@ Caffarelli's overarching contribution is to the \emph{regularity theory}\index{R
 \end{tikzpicture}
 \end{center}
 
-\section{The Origin of the Problem}
+\noindent\textbf{Signature Metaphor}\par\smallskip
+
+The signature metaphor for Luis Caffarelli's work is the prediction of the exact shape and evolution of a melting block of ice in a warm bath. Imagine a block of ice with complex, irregular edges submerged in warm water. Over time, the ice melts, and the boundary separating the solid ice from the liquid water moves. This boundary is not predefined; its motion depends on the temperature gradient at the interface, which in turn is determined by how heat flows through the liquid and solid regions.
+
+This interface is a \emph{free boundary}\index{Free boundary}. Caffarelli's breakthrough was to develop the mathematical "microscope" required to study this moving interface. Instead of analyzing the macroscopic shape of the ice block, his techniques zoom in on an arbitrary point of the boundary at an infinitesimally small scale. By analyzing these "blow-up" limits, Caffarelli proved that the melting boundary remains smooth ($C^\infty$) almost everywhere. His work shows that the physical forces driving the phase transition naturally smooth out any initial irregularities, preventing the boundary from forming wild, chaotic shapes, except at a highly restricted set of singular points where the ice may pinch off or form temporary sharp cusps.
+
+\section{Behind the Breakthrough: The Human Story}
+
+Luis Caffarelli was born in Buenos Aires, Argentina, in 1948. He studied at the University of Buenos Aires and completed his doctorate in 1972 under Calixto Calderón. He later moved to the United States, where his work on nonlinear partial differential equations, free boundaries, and the Monge--Ampère equation became influential.
+
+After moving to the United States, Caffarelli developed a research program in nonlinear PDE and free-boundary problems. His work brought geometric and scaling ideas to questions of regularity, including the obstacle problem.
+
+In his 1977 paper “The regularity of free boundaries in higher dimensions,” published in Acta Mathematica, Caffarelli developed regularity results for free boundaries arising in obstacle-type variational problems. This work helped establish a modern theory of free-boundary regularity in dimensions greater than two.
+
+Caffarelli held positions at the University of Chicago, the Institute for Advanced Study, and the University of Texas at Austin. His collaborations included work with Robert Kohn and Louis Nirenberg on partial regularity for the Navier--Stokes equations.
+
+\section{Applied Science and Computational Algorithms}
+
+While Luis Caffarelli's contributions are deeply theoretical, they form the mathematical foundation for a wide range of practical applications in science and engineering. Free boundary problems are the natural mathematical language for modeling physical systems undergoing phase transitions, such as the melting of ice, the solidification of casting metals in manufacturing, or the freezing of water in soil. In geophysics, these equations model the movement of glaciers and the flow of groundwater through porous rock (filtration problems). Beyond physics, Caffarelli's work on the obstacle problem has had a profound impact on financial mathematics. In quantitative finance, the pricing of an American option (which can be exercised at any time before expiration) is formulated as an obstacle problem, where the free boundary separates the state-space region where it is optimal to hold the option from the region where it should be exercised immediately.
+
+In recent years, the mathematical tools Caffarelli developed for the Monge--Amp\`ere equation have become central to the fields of optimal transport, computer vision, and machine learning. Optimal transport deals with the problem of moving resources from one distribution to another with minimal cost. In computer vision, this is used for image registration, shape matching, and texture synthesis. In machine learning, the Wasserstein distance, which is computed using optimal transport, is a standard loss function for training Generative Adversarial Networks (Wasserstein GANs). Caffarelli's regularity theorems guarantee that the optimal transport maps are smooth, which mathematically justifies the use of continuous neural networks to approximate these maps during training, ensuring stability and preventing training collapse.
+
+From a computational perspective, solving free boundary problems numerically is notoriously difficult because the boundary itself is a moving target that can change topology, merge, or develop sharp corners. Two primary classes of numerical methods are used: front-tracking methods, which explicitly track the interface using a moving mesh, and interface-capturing methods, such as the Level Set Method developed by Stanley Osher and James Sethian. The Level Set Method avoids tracking the interface explicitly by representing it as the zero level set of a higher-dimensional function. The evolution of this function is governed by a Hamilton--Jacobi equation. Caffarelli's viscosity solution theory provides the essential convergence and stability proofs for these numerical algorithms, guaranteeing that the discrete solutions computed by software libraries (such as those in MATLAB, FEniCS, or custom C++ codes) converge to the unique, physically correct solution.
+
+To solve the discretized obstacle problem, engineers and applied mathematicians often use the Projected Successive Over-Relaxation (PSOR) method. The obstacle problem can be written as finding a vector $u \in \mathbb{R}^N$ that minimizes the discrete Dirichlet energy subject to the constraint $u \geq \psi$, where $\psi$ represents the obstacle. Below is the pseudocode for the PSOR algorithm:
+
+\begin{center}
+\begin{minipage}{0.9\textwidth}
+\begin{tabular}{p{\textwidth}}
+\hline
+\textbf{Algorithm:} Projected Successive Over-Relaxation (PSOR) for the Obstacle Problem \\
+\hline
+\textbf{Input:} System matrix $A \in \mathbb{R}^{N \times N}$ (symmetric positive definite), load vector $f \in \mathbb{R}^N$, \\
+\phantom{\textbf{Input:}} obstacle vector $\psi \in \mathbb{R}^N$, relaxation parameter $\omega \in (0, 2)$, tolerance $\epsilon > 0$, \\
+\phantom{\textbf{Input:}} maximum iterations $K$, and initial guess $u^{(0)} \geq \psi$. \\
+\textbf{Output:} Approximate solution $u \in \mathbb{R}^N$ satisfying $u \geq \psi$. \\
+\hline
+1. \textbf{For} $k = 0, 1, 2, \dots, K-1$ \textbf{do}: \\
+2. \quad $\delta \leftarrow 0$ \\
+3. \quad \textbf{For} $i = 1, 2, \dots, N$ \textbf{do}: \\
+4. \quad \quad $\sigma \leftarrow 0$ \\
+5. \quad \quad \textbf{For} $j = 1$ \textbf{to} $i-1$ \textbf{do}: \\
+6. \quad \quad \quad $\sigma \leftarrow \sigma + A_{i,j} u_j^{(k+1)}$ \\
+7. \quad \quad \textbf{End For} \\
+8. \quad \quad \textbf{For} $j = i$ \textbf{to} $N$ \textbf{do}: \\
+9. \quad \quad \quad $\sigma \leftarrow \sigma + A_{i,j} u_j^{(k)}$ \\
+10. \quad \quad \textbf{End For} \\
+11. \quad \quad $r \leftarrow f_i - \sigma$ \\
+12. \quad \quad $\tilde{u}_i \leftarrow u_i^{(k)} + \frac{\omega}{A_{i,i}} r$ \\
+13. \quad \quad $u_i^{(k+1)} \leftarrow \max\left(\psi_i, \tilde{u}_i\right)$ \\
+14. \quad \quad $\delta \leftarrow \max\left(\delta, \left|u_i^{(k+1)} - u_i^{(k)}\right|\right)$ \\
+15. \quad \textbf{End For} \\
+16. \quad \textbf{If} $\delta < \epsilon$ \textbf{then} \\
+17. \quad \quad \textbf{Return} $u^{(k+1)}$ (Convergence achieved) \\
+18. \quad \textbf{End If} \\
+19. \textbf{End For} \\
+20. \textbf{Return} $u^{(K)}$ (Maximum iterations reached) \\
+\hline
+\end{tabular}
+\end{minipage}
+\end{center}
+
+\section{Problem Context and Prerequisites}
 
 \subsection{The Regularity Problem for Elliptic PDEs}
 
@@ -104,7 +175,7 @@ where $D^2 u$ is the Hessian matrix of $u$. This equation arises in:
 \item Fluid dynamics (Monge--Amp\`ere equation for potential flow).
 \end{itemize}
 
-\section{Deep Insight into the Problem}
+\section{The Mathematical Strategy}
 
 \subsection{The Viscosity Solution Approach}
 
@@ -133,7 +204,7 @@ This classification leads to the regularity of the free boundary: the set of reg
 Instead of examining the whole free boundary at once, Caffarelli's key idea was to zoom in on a single point --- like a microscope revealing the local structure. By studying these ``blow-up'' limits, he showed that only two patterns can appear: flat (smooth) or cusp-like (singular). This classification is the foundation of free boundary regularity.
 \end{bigidea}
 
-\section{Biggest Contributions and New Tools}
+\section{Tools and Main Results}
 
 \subsection{The Caffarelli--Kohn--Nirenberg Theorem on the Navier--Stokes Equations}
 
@@ -274,35 +345,54 @@ Luis Caffarelli's contributions to the regularity theory of nonlinear PDEs, free
 
 The Abel Prize citation recognized him "for his seminal contributions to regularity theory for nonlinear partial differential equations including free-boundary problems and the Monge--Amp\`ere equation."
 
-
-\section{Behind the Breakthrough: The Human Story}
-Caffarelli's physical intuition is legendary. Colleagues say he can 'see' the behavior of fluids and boundaries geometrically, allowing him to prove theorems that others find mathematically impenetrable.
-
-\section{Pedagogical Metaphors and Lineage}
-\subsection{Signature Metaphor}
-``Predicting the exact shape of a melting block of ice as it turns into water.''
-
-\subsection{Mathematical Lineage}
-Advised by Calixto Calder\'on.
-
-\section{Applied Science and Computational Algorithms}
-\subsection{Key Takeaways for Applied Science}
-Free boundary problems model physical phase transitions (melting ice), oil reservoir filtration (the Stefan problem), and pricing financial options (American options).
-
-\subsection{Algorithms and Numerical Implementations}
-Level Set methods (Osher-Sethian) and front-tracking finite element schemes numerically track moving boundaries and phase interfaces.
-
 \section{The Research Frontier}
-Regularity theory for non-local equations (fractional Laplacian operators) and applying viscosity solution techniques to non-linear turbulent flows.
+
+The mathematical legacy of Luis Caffarelli continues to drive research at the frontier of nonlinear analysis. One of the most active areas of current investigation is the regularity theory for nonlocal equations, particularly those involving the fractional Laplacian operator\index{Fractional Laplacian} $(-\Delta)^s$ for $0 < s < 1$. Unlike the classical Laplacian, which is a local differential operator, the fractional Laplacian is an integro-differential operator that requires integrating a function over all of space against a singular kernel. These operators model physical systems with long-range interactions, anomalous diffusion, and stochastic processes governed by L\'evy flights. The regularity theory for nonlocal free boundary problems (such as the fractional obstacle problem) is highly active. A primary frontier is the classification of free boundary points and the determination of sharp regularity estimates for equations with non-symmetric or anisotropic kernels.
+
+Another major research frontier is the mathematical analysis of the master equation in Mean Field Games\index{Mean field games}. Introduced by Jean-Michel Lasry and Pierre-Louis Lions, Mean Field Games describe the strategic decision-making of a vast number of rational agents interacting in a stochastic environment. When the system is subject to "common noise" (systemic shocks affecting all agents simultaneously), the coupled system of Hamilton--Jacobi--Bellman and Fokker--Planck equations becomes an infinite-dimensional partial differential equation known as the Master Equation. This equation is defined on the space of probability measures, making its analysis extremely challenging. Researchers are currently using generalizations of Caffarelli's viscosity solution methods and optimal transport theory to prove the existence, uniqueness, and regularity of solutions to the Master Equation. This is critical for showing that finite-agent game equilibria converge to the mean-field limit.
+
+Finally, the 3D Navier--Stokes equations remain a prominent open challenge. The Caffarelli--Kohn--Nirenberg theorem establishes that the singular set of a suitable weak solution has parabolic Hausdorff dimension at most one. A major frontier is to eliminate singularities entirely or construct a finite-time blow-up solution. Work continues on refining partial-regularity results and understanding possible blow-up profiles; the CKN theorem alone does not resolve global regularity.
 
 \section{Guided Exercises and Challenges}
+
+The following exercises are designed to guide advanced undergraduate and beginning graduate students through the mathematical concepts underlying Caffarelli's work.
+
 \begin{enumerate}[label=\textbf{\arabic*.}]
-  \item Formulate the classical obstacle problem as a variational inequality and identify the free boundary.
-  \item Describe the Caffarelli-Kohn-Nirenberg (CKN) theorem on the partial regularity of weak solutions to the Navier-Stokes equations.
-  \item What is a viscosity solution to a second-order elliptic PDE? Why is this concept essential for the Monge-Amp\'ere equation?
+  \item \textbf{The One-Dimensional Obstacle Problem}
+  \begin{enumerate}
+    \item In one dimension, the obstacle problem models an elastic string stretched over a rigid barrier. Let the domain be $\Omega = (-1, 1)$, and let the obstacle be the function $\psi(x) = 1 - 2x^2$. We seek a function $u \in C^1([-1, 1])$ such that $u(-1) = u(1) = 0$, $u(x) \geq \psi(x)$, and
+    \[
+    u''(x) \leq 0, \quad u''(x)(u(x) - \psi(x)) = 0 \quad \text{for } x \in (-1, 1).
+    \]
+    By symmetry, assume that the contact set is $C = \{ x \in [-1, 1] : u(x) = \psi(x) \} = [-x_0, x_0]$ for some $x_0 \in (0, 1)$. In the free region $x \in (x_0, 1)$, the equation reduces to $u''(x) = 0$. Solve this equation to express $u(x)$ in terms of $x$ and $x_0$ for $x \in (x_0, 1)$.
+    \item Apply the continuity of $u(x)$ and its derivative $u'(x)$ at the free boundary point $x = x_0$ (matching the free-region solution to the contact-region solution $u(x) = \psi(x)$) to show that the free boundary is located at $x_0 = 1/2$.
+    \item Write down the complete solution $u(x)$ for $x \in [-1, 1]$. Compute $u''(x)$ in each region and show that $u$ belongs to $C^{1,1}([-1, 1])$ (meaning its derivative is Lipschitz continuous) but is not $C^2([-1, 1])$.
+  \end{enumerate}
+  \textit{Hint: For (a), the general solution of $u''(x) = 0$ on $(x_0, 1)$ with $u(1) = 0$ is $u(x) = c(x - 1)$ for some constant $c$. For (b), set $u(x_0) = \psi(x_0)$ and $u'(x_0) = \psi'(x_0)$, then solve for $c$ and $x_0$.}
+
+  \item \textbf{Viscosity Solutions of a First-Order PDE}
+  \begin{enumerate}
+    \item Consider the first-order nonlinear PDE $|u'(x)| - 1 = 0$ for $x \in (-1, 1)$ with boundary conditions $u(-1) = u(1) = 0$. Show that there are infinitely many piecewise linear functions that satisfy $|u'(x)| = 1$ almost everywhere with $u(-1) = u(1) = 0$. Sketch two distinct examples.
+    \item A continuous function $u$ is a viscosity subsolution if for any $x_0 \in (-1, 1)$ and any $C^1$ test function $\phi$ such that $u - \phi$ has a local maximum at $x_0$, we have $|\phi'(x_0)| \leq 1$. It is a viscosity supersolution if for any $C^1$ test function $\psi$ such that $u - \psi$ has a local minimum at $x_0$, we have $|\psi'(x_0)| \geq 1$. It is a viscosity solution if it is both a subsolution and a supersolution. Let $u(x) = 1 - |x|$. Prove that $u$ is a viscosity solution of the PDE. (You only need to check the points where $u$ is not differentiable, i.e., $x_0 = 0$).
+    \item Let $v(x) = |x| - 1$. Show that $v$ is a viscosity subsolution but is NOT a viscosity supersolution. Identify a test function $\psi$ at $x_0 = 0$ that violates the supersolution condition.
+  \end{enumerate}
+  \textit{Hint: At $x_0 = 0$ for $u(x) = 1 - |x|$, if a $C^1$ function $\phi$ touches $u$ from above, its derivative must satisfy $\phi'(0) \in [-1, 1]$, which satisfies the subsolution condition $|\phi'(0)| \leq 1$. For $v(x) = |x| - 1$, any $C^1$ function $\psi$ touching $v$ from below at $x_0 = 0$ must have $\psi'(0) \in [-1, 1]$, but the supersolution condition requires $|\psi'(0)| \geq 1$, which is violated (e.g. choose $\psi(x) = -1$).}
+
+  \item \textbf{The Monge--Amp\`ere Equation and Convexity}
+  \begin{enumerate}
+    \item Let \(\Omega \subset \mathbb{R}^2\) be the unit disk. Consider the Dirichlet problem for the Monge--Amp\`ere equation:
+    \[
+    \det(D^2 u) = u_{xx} u_{yy} - u_{xy}^2 = 1 \quad \text{in } \Omega, \quad u = 0 \quad \text{on } \partial \Omega.
+    \]
+    By assuming a radially symmetric solution $u(x, y) = u(r)$ with $r = \sqrt{x^2 + y^2}$, show that the Hessian determinant can be written in polar coordinates as $\det(D^2 u) = u''(r) \frac{u'(r)}{r}$. Write down the resulting ordinary differential equation for $u(r)$.
+    \item Solve the ODE obtained in part (a) with the boundary condition $u(1) = 0$ and the regularity condition $u'(0) = 0$. Show that $u(x, y) = \frac{1}{2}(x^2 + y^2 - 1)$ is the unique radially symmetric, strictly convex solution.
+    \item Show that if we do not enforce the convexity condition, the function $v(x, y) = -\frac{1}{2}(x^2 + y^2 - 1)$ also satisfies $\det(D^2 v) = 1$. Explain why $v$ is not a valid solution under the elliptic theory of Monge--Amp\`ere equations.
+  \end{enumerate}
+  \textit{Hint: The equation $u''(r) u'(r) = r$ can be integrated by writing it as $\frac{1}{2} \frac{d}{dr} (u'(r))^2 = r$. Integrate both sides and use $u'(0) = 0$ to find $u'(r) = r$ (assuming convexity, so $u' \geq 0$). For (c), recall that elliptic PDEs require the linearized operator to be positive definite, which for the Monge--Amp\`ere equation is true if and only if the solution $u$ is convex.}
 \end{enumerate}
 
 \section{Curriculum Map and Further Reading}
+
 For students wishing to delve deeper into the mathematical machinery underlying these breakthroughs, the following learning path is recommended:
 \begin{itemize}
   \item Luis Caffarelli and Sandro Salsa, \emph{A Geometric Approach to Free Boundary Problems}, AMS Graduate Studies.
@@ -310,6 +400,7 @@ For students wishing to delve deeper into the mathematical machinery underlying 
 \end{itemize}
 
 \section*{Bibliography}
+
 \begin{enumerate}
 \item L. A. Caffarelli, "The regularity of free boundaries in higher dimensions," Acta Mathematica 139 (1977), 155--184.
 \item L. A. Caffarelli, R. Kohn, and L. Nirenberg, "Partial regularity of suitable weak solutions of the Navier--Stokes equations," Communications on Pure and Applied Mathematics 35 (1982), 771--831.
