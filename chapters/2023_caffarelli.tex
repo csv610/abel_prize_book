@@ -4,7 +4,7 @@
 
 \noindent\textit{Assumed background:} calculus, linear algebra, and proof-writing. The chapter introduces specialized ideas before using them; the curriculum map gives routes into the more advanced sections.
 
-When nonlinear equations create unknown interfaces or singularities, when are their solutions nevertheless smooth? Caffarelli developed viscosity, comparison, blow-up, and free-boundary methods for proving regularity in elliptic and fluid equations.
+When nonlinear equations create unknown interfaces or singularities, when are their solutions nevertheless smooth? Caffarelli developed comparison, blow-up, and free-boundary methods and established regularity results for nonlinear elliptic equations, often using the viscosity-solution framework.
 
 \section{Biography}
 
@@ -59,7 +59,7 @@ Caffarelli's overarching contribution is to the \emph{regularity theory}\index{R
 
 The signature metaphor for Luis Caffarelli's work is the prediction of the exact shape and evolution of a melting block of ice in a warm bath. Imagine a block of ice with complex, irregular edges submerged in warm water. Over time, the ice melts, and the boundary separating the solid ice from the liquid water moves. This boundary is not predefined; its motion depends on the temperature gradient at the interface, which in turn is determined by how heat flows through the liquid and solid regions.
 
-This interface is a \emph{free boundary}\index{Free boundary}. Caffarelli's breakthrough was to develop the mathematical "microscope" required to study this moving interface. Instead of analyzing the macroscopic shape of the ice block, his techniques zoom in on an arbitrary point of the boundary at an infinitesimally small scale. By analyzing these "blow-up" limits, Caffarelli proved that the melting boundary remains smooth ($C^\infty$) almost everywhere. His work shows that the physical forces driving the phase transition naturally smooth out any initial irregularities, preventing the boundary from forming wild, chaotic shapes, except at a highly restricted set of singular points where the ice may pinch off or form temporary sharp cusps.
+This interface is a \emph{free boundary}\index{Free boundary}. Caffarelli developed powerful methods for studying free boundaries. By zooming in near a boundary point and classifying blow-up limits, he proved regularity results for important classes of obstacle-type problems. The conclusions depend on the equation and its hypotheses; they do not assert that every melting interface is smooth almost everywhere or that physical evolution removes all irregularities.
 
 \section{Behind the Breakthrough: The Human Story}
 
@@ -75,9 +75,9 @@ Caffarelli held positions at the University of Chicago, the Institute for Advanc
 
 While Luis Caffarelli's contributions are deeply theoretical, they form the mathematical foundation for a wide range of practical applications in science and engineering. Free boundary problems are the natural mathematical language for modeling physical systems undergoing phase transitions, such as the melting of ice, the solidification of casting metals in manufacturing, or the freezing of water in soil. In geophysics, these equations model the movement of glaciers and the flow of groundwater through porous rock (filtration problems). Beyond physics, Caffarelli's work on the obstacle problem has had a profound impact on financial mathematics. In quantitative finance, the pricing of an American option (which can be exercised at any time before expiration) is formulated as an obstacle problem, where the free boundary separates the state-space region where it is optimal to hold the option from the region where it should be exercised immediately.
 
-In recent years, the mathematical tools Caffarelli developed for the Monge--Amp\`ere equation have become central to the fields of optimal transport, computer vision, and machine learning. Optimal transport deals with the problem of moving resources from one distribution to another with minimal cost. In computer vision, this is used for image registration, shape matching, and texture synthesis. In machine learning, the Wasserstein distance, which is computed using optimal transport, is a standard loss function for training Generative Adversarial Networks (Wasserstein GANs). Caffarelli's regularity theorems guarantee that the optimal transport maps are smooth, which mathematically justifies the use of continuous neural networks to approximate these maps during training, ensuring stability and preventing training collapse.
+Regularity results for the Monge--Amp\`ere equation are important in optimal transport and geometric analysis. Optimal transport also appears in applications such as image comparison and Wasserstein generative models. Smoothness of an optimal transport map requires assumptions on the cost, densities, and domains; Caffarelli's theorems do not guarantee smooth maps in every application or ensure neural-network training stability.
 
-From a computational perspective, solving free boundary problems numerically is notoriously difficult because the boundary itself is a moving target that can change topology, merge, or develop sharp corners. Two primary classes of numerical methods are used: front-tracking methods, which explicitly track the interface using a moving mesh, and interface-capturing methods, such as the Level Set Method developed by Stanley Osher and James Sethian. The Level Set Method avoids tracking the interface explicitly by representing it as the zero level set of a higher-dimensional function. The evolution of this function is governed by a Hamilton--Jacobi equation. Caffarelli's viscosity solution theory provides the essential convergence and stability proofs for these numerical algorithms, guaranteeing that the discrete solutions computed by software libraries (such as those in MATLAB, FEniCS, or custom C++ codes) converge to the unique, physically correct solution.
+Numerical methods for free-boundary problems include front-tracking and interface-capturing approaches such as level-set methods. Viscosity-solution theory provides comparison and stability tools for certain Hamilton--Jacobi equations, but convergence of a particular discretization requires its own hypotheses and proof. Caffarelli's regularity results do not by themselves guarantee convergence of software implementations to a unique physical solution.
 
 To solve the discretized obstacle problem, engineers and applied mathematicians often use the Projected Successive Over-Relaxation (PSOR) method. The obstacle problem can be written as finding a vector $u \in \mathbb{R}^N$ that minimizes the discrete Dirichlet energy subject to the constraint $u \geq \psi$, where $\psi$ represents the obstacle. Below is the pseudocode for the PSOR algorithm:
 
@@ -179,16 +179,16 @@ where $D^2 u$ is the Hessian matrix of $u$. This equation arises in:
 
 \subsection{The Viscosity Solution Approach}
 
-For fully nonlinear elliptic equations, classical solutions may not exist. Caffarelli, working with Evans, Krylov, and others, developed the theory of \emph{viscosity solutions}. A viscosity solution is defined using the comparison principle: $u$ is a viscosity subsolution if for any smooth test function $\phi$ that touches $u$ from above at a point $x_0$, we have:
+For fully nonlinear elliptic equations, classical solutions may not exist. The viscosity-solution framework, developed by several researchers including Crandall and Lions, defines solutions using smooth test functions. Caffarelli made major contributions to regularity theory within this framework. A viscosity subsolution is defined by requiring that whenever a smooth test function $\phi$ touches $u$ from above at a point $x_0$, the appropriate inequality holds; for the convention used here:
 \[
 F(D^2\phi(x_0), D\phi(x_0), \phi(x_0), x_0) \leq 0.
 \]
 
-The viscosity framework allows for the existence and uniqueness of solutions under very mild conditions, and Caffarelli showed that these solutions are more regular than one might expect.
+Comparison principles can yield uniqueness under suitable hypotheses. Caffarelli proved stronger regularity for important classes of these solutions; existence, uniqueness, and regularity each require their own assumptions.
 
 \subsection{The Evans--Krylov Theorem}
 
-The Evans--Krylov theorem, which Caffarelli helped extend and generalize, states that viscosity solutions of uniformly elliptic fully nonlinear equations are $C^{2,\alpha}$ in the interior. This is the optimal regularity result for these equations and is essential for all further developments.
+The Evans--Krylov theorem gives interior $C^{2,\alpha}$ regularity for solutions of uniformly elliptic, concave or convex fully nonlinear equations, under suitable structural and regularity hypotheses. It is not a conclusion for every uniformly elliptic nonlinear equation.
 
 \subsection{Free Boundary Regularity}
 
@@ -214,15 +214,15 @@ u_t + u \cdot \nabla u - \Delta u + \nabla p = 0,\quad \nabla \cdot u = 0,
 \]
 the question of whether smooth solutions exist for all time is one of the Clay Millennium Problems.
 
-Caffarelli, Kohn, and Nirenberg proved that for any weak solution satisfying a certain energy inequality, the singular set has zero one-dimensional Hausdorff measure. This means:
+Caffarelli, Kohn, and Nirenberg proved that for suitable weak solutions, the singular set has zero one-dimensional Hausdorff measure in the parabolic metric. This means:
 \begin{itemize}
-\item The singular set is at most a set of isolated points in space-time.
-\item The solution is smooth except possibly for a very small set of singularities.
-\item This is the best regularity result currently known for the 3D Navier--Stokes equations.
+\item The theorem gives a strong size bound on the singular set; it does not imply that singularities are isolated.
+\item The solution is smooth except possibly on a set that is small in parabolic Hausdorff measure.
+\item This partial-regularity theorem does not settle global regularity for the 3D Navier--Stokes equations.
 \end{itemize}
 
 \begin{analogy}{Navier--Stokes: The Ultimate Weather Forecast}
-Weather prediction solves the Navier--Stokes equations for the atmosphere. The Caffarelli--Kohn--Nirenberg theorem guarantees that even when a forecast breaks down into turbulence, the breakdown is confined to isolated points --- not entire storms. It is the best guarantee of predictability we have.
+Navier--Stokes equations model fluid flow, including atmospheric motion. The Caffarelli--Kohn--Nirenberg theorem constrains the size of possible singular sets for suitable weak solutions; it neither guarantees isolated singularities nor serves as a weather-prediction guarantee.
 \end{analogy}
 
 \subsection{Free Boundary Regularity}

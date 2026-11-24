@@ -111,12 +111,12 @@ Szemer\'edi's proof follows a simple but powerful pattern: assume a set $A$ has 
 
 \subsection{The Connection Between Progressions and Graphs}
 
-Szemer\'edi's brilliant idea was to encode arithmetic progressions in terms of graph properties. For $k=3$ (three-term progressions), the connection is straightforward: a three-term progression $x, x+d, x+2d$ corresponds to a triangle in a 3-uniform hypergraph. For longer progressions, Szemer\'edi used a more sophisticated encoding.
+Arithmetic progressions can be encoded as configurations in auxiliary graphs and hypergraphs. A three-term progression $x,x+d,x+2d$ is naturally represented by a constrained triple; it is not, by itself, a triangle in a 3-uniform hypergraph. The graph regularity lemma was a central tool in Szemer\'edi's original proof, while later proofs use different encodings and hypergraph methods.
 
 The key insight is that the problem of finding $k$-term arithmetic progressions in a dense set can be reduced to finding certain patterns in graphs and hypergraphs.
 
 \begin{bigidea}
-The crucial breakthrough was encoding arithmetic progressions as \textbf{graph patterns}. A three-term progression $x, x+d, x+2d$ becomes a triangle in a 3-uniform hypergraph. By translating a number-theoretic problem into a graph-theoretic one, Szemer\'edi unlocked powerful combinatorial tools---especially the regularity lemma---to attack a problem that had resisted Fourier methods for $k \geq 5$.
+The crucial breakthrough was to bring structural combinatorics to bear on a number-theoretic problem. Szemer\'edi used the graph regularity lemma in his original proof; later approaches encoded progressions with auxiliary graphs or hypergraphs. The precise encoding depends on the proof and should not be confused with a triangle in a 3-uniform hypergraph.
 \end{bigidea} This reduction allows combinatorial techniques---in particular, the regularity lemma---to be brought to bear.
 
 \subsection{The Density Increment Strategy}
@@ -229,7 +229,7 @@ Szemer\'edi proved that any subset of $\mathbb{Z}_N^2$ of positive density conta
 
 This theorem is important for several reasons:
 \begin{itemize}
-\item It is equivalent to Szemer\'edi's theorem for $k=3$ (three-term progressions) via a simple transformation.
+\item It is closely connected to density results for three-term progressions, though the reduction is not a simple equivalence of the two statements.
 \item It has a particularly clean proof using the Fourier transform.
 \item It generalizes to higher dimensions, where it becomes the density Hales--Jewett theorem.
 \item It is closely related to the coloring Hales--Jewett theorem, which is a combinatorial statement about $n$-dimensional tic-tac-toe.

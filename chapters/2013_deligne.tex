@@ -74,7 +74,7 @@ The Weil conjectures have consequences for arithmetic geometry, including estima
 \index{Elliptic curves}
 Point-counting estimates over finite fields are also useful in the study of elliptic-curve and abelian-variety cryptography. They help estimate group sizes and can inform parameter selection, but security depends on additional properties of the curve, the group, and the implementation. Deligne’s theorem does not by itself determine secure key sizes.
 
-From an algorithmic perspective, Deligne's work is implemented in computer algebra systems (such as SageMath, Magma, and PARI/GP) through point-counting algorithms. For example, Schoof's algorithm, and its extension, the Schoof-Elkies-Atkin (SEA) algorithm, computes the number of points on an elliptic curve over a finite field in polynomial time. These algorithms work by computing the Frobenius eigenvalues modulo small primes $\ell$. The search space and verification of these eigenvalues are directly constrained by the Hasse-Weil bound $|a_p| \leq 2\sqrt{p}$. Below is a simplified representation of how Deligne's bounds are utilized in Schoof's algorithm to determine the trace of Frobenius:
+Schoof's algorithm and its Schoof--Elkies--Atkin extension compute the number of points on an elliptic curve over a finite field in polynomial time. They determine the Frobenius trace modulo small primes and combine those residues using the Chinese remainder theorem; the Hasse bound $|a_p| \leq 2\sqrt{p}$ ensures the trace is uniquely determined once the modulus is large enough. Schoof's algorithm predates Deligne's proof and does not use Deligne's bounds as an algorithmic ingredient. The following outline is a simplified description of Schoof's method:
 
 \begin{center}
 \begin{minipage}{0.9\textwidth}
@@ -163,7 +163,7 @@ Weil conjectured:
      Betti numbers, revealing a deep link between arithmetic and
      geometry.};
 \end{tikzpicture}
-\caption{The four Weil conjectures, color-coded by prover. Grothendieck's $\ell$-adic cohomology proved (1) and (2); Deligne proved (3) and (4).}
+\caption{The four Weil conjectures. Grothendieck's $\ell$-adic cohomology established rationality, the functional equation, and the cohomological framework for the degree statements. Deligne proved the Riemann-hypothesis bounds.}
 \label{fig:weil-conjectures}
 \end{figure}
 
@@ -173,7 +173,7 @@ Weil himself proved the conjectures for curves (one-dimensional varieties) in th
 \[
 Z(C, t) = \frac{P_1(t)}{(1-t)(1-qt)},
 \]
-where $P_1(t) = 1 + \sum_{i=1}^{2g} a_i t^{2g} + q^g t^{2g}$.
+where $P_1(t)=\prod_{j=1}^{2g}(1-\alpha_j t)$ is a polynomial of degree $2g$ with integer coefficients and constant term $1$; its leading coefficient is $q^g$.
 
 The Riemann hypothesis for curves states that the roots of $P_1(t)$ have absolute value $q^{-1/2}$. Equivalently:
 \[
@@ -201,13 +201,13 @@ Cohomology is the art of turning geometric shapes into algebraic data. Instead o
 
 Weil's four conjectures for a smooth projective variety $X$ of dimension $n$ over $\mathbb{F}_q$:
 \begin{enumerate}
-\item \textbf{Rationality}: $Z(X, t) = \frac{P_1(t) \cdots P_{2n-1}(t)}{P_0(t) \cdots P_{2n}(t)}$ where $P_i(t) \in \mathbb{Z}[t]$.
+\item \textbf{Rationality}: $Z(X,t)=\prod_{i=0}^{2n}P_i(t)^{(-1)^{i+1}}$, where $P_i(t)\in\mathbb{Z}[t]$, $P_0(t)=1-t$, and $P_{2n}(t)=1-q^n t$.
 \item \textbf{Functional equation}: $Z(X, 1/(q^n t)) = \pm q^{n\chi/2} t^\chi Z(X, t)$.
 \item \textbf{Riemann hypothesis}: The roots of $P_i(t)$ have absolute value $q^{-i/2}$.
 \item \textbf{Betti numbers}: $\deg P_i(t) = b_i(X)$, the $i$th Betti number of $X(\mathbb{C})$.
 \end{enumerate}
 
-Grothendieck and his school proved (1) and (2) using $\ell$-adic cohomology. Deligne proved (3) and (4).
+Grothendieck and his school established rationality, the functional equation, and the cohomological framework that identifies the degrees with Betti numbers. Deligne proved the Riemann-hypothesis bounds, the deepest remaining part of the conjectures.
 
 \subsection{Deligne's Strategy for the Riemann Hypothesis}
 

@@ -116,7 +116,7 @@ The question becomes: what is the probability that the empirical measure differs
 \subsection{The Varadhan Functional and the Donsker--Varadhan Theory}
 
 \begin{bigidea}
-Varadhan's central insight: rare events follow a universal exponential decay law, and the rate of decay is determined by a \emph{rate function} that measures how ``costly'' the event is. For Markov processes, this cost has a beautiful variational formula: $I(\mu) = -\inf_{u>0} \int \frac{Lu}{u} d\mu$, which measures how far a probability measure $\mu$ is from being the stationary distribution. The farther the system tries to stray from equilibrium, the more exponentially unlikely it is---and the rate function tells us exactly how unlikely.
+Varadhan's central insight was that rare events often have an exponential scale described by a rate function. For empirical measures of Markov processes, Donsker and Varadhan obtained a variational expression under suitable hypotheses. It measures the exponential cost of observing a given empirical measure; it is not generally a distance from a unique stationary distribution.
 \end{bigidea}
 
 Varadhan's deep insight was that large deviations for Markov processes could be studied using a variational principle. He introduced the \emph{Donsker--Varadhan rate function} for the empirical measure of a Markov process:
@@ -125,7 +125,7 @@ I(\mu) = -\inf_{u > 0} \int \frac{Lu}{u} \, d\mu,
 \]
 where $L$ is the generator of the Markov process and the infimum is taken over positive functions $u$ in the domain of $L$.
 
-This rate function has a clear interpretation: $I(\mu)$ measures how far the measure $\mu$ is from being invariant for the process. The process would like to spend most of its time near the stationary distribution; deviations have an exponential cost measured by $I(\mu)$.
+The interpretation depends on the process and its hypotheses. In many irreducible settings, invariant measures have zero cost, but the rate function is not generally a metric distance from a stationary distribution.
 
 \subsection{The Large Deviation Principle}
 
@@ -155,7 +155,7 @@ This lemma provides a rigorous way to compute the exponential rate of integrals 
 
 \subsection{The Donsker--Varadhan Theory for Markov Processes}
 
-Varadhan's work with Monroe Donsker on large deviations for Markov processes is a landmark. They established the LDP for the empirical measure of a Markov process with a Feller generator, under mild regularity conditions.
+Varadhan's work with Monroe Donsker on large deviations for Markov processes is a landmark. Their empirical-measure large-deviation results require process-specific assumptions; having a Feller generator alone is not a sufficient general hypothesis.
 
 The rate function is given by:
 \[

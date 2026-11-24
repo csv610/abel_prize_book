@@ -38,7 +38,7 @@ Separately, Talagrand solved one of the most challenging problems in statistical
 
 Talagrand's work is essential for:
 \begin{itemize}
-\item \textbf{Machine Learning}: Concentration inequalities are the theoretical foundation for understanding why learning algorithms generalize from training data to new data. They tell us that the performance on training data is typically close to the performance on new data.
+\item \textbf{Statistical Learning}: Concentration inequalities can support generalization bounds under stated assumptions on the sample, hypothesis class, and learning procedure. They do not by themselves guarantee generalization for every learning algorithm.
 
 \item \textbf{Statistical Physics}: The solution of the SK model provides the mathematical foundation for understanding spin glasses---magnetic materials with random impurities.
 
@@ -72,28 +72,20 @@ Talagrand has described himself as a mathematical “plumber,” emphasizing det
 
 Talagrand's work on concentration inequalities and empirical processes supplies tools used in probability and statistical learning theory. Generalization bounds can relate a model's training error to its expected error on new data, but their strength depends on assumptions about the data, model class, and learning procedure. These results do not by themselves guarantee that a neural network will generalize or prevent overfitting, and popular software packages should not be described as directly relying on Talagrand's inequalities without a specific documented connection.
 
-In signal processing and high-dimensional statistics, Talagrand’s work on spin glasses has inspired powerful new classes of algorithms. A classic problem is compressed sensing: recovering a sparse signal vector $x \in \mathbb{R}^N$ from a small number of noisy linear measurements $y = A x + w \in \mathbb{R}^M$ where $M \ll N$. To solve this non-convex problem efficiently, researchers developed the \textbf{Approximate Message Passing (AMP)}\index{Approximate Message Passing} algorithm. The iterations of AMP are directly inspired by the Thouless--Anderson--Palmer (TAP)\index{Thouless--Anderson--Palmer (TAP) equations} equations of spin glass theory. In high-dimensional limits, the convergence of AMP is tracked by a low-dimensional deterministic recursion known as State Evolution, which is rigorously proved using Talagrand's concentration inequalities.
+Approximate Message Passing (AMP) is an iterative method used in some high-dimensional inference and compressed-sensing problems. Its Onsager correction is related to ideas from statistical physics, including the Thouless--Anderson--Palmer equations. For suitable random measurement matrices and denoisers, state-evolution results describe its high-dimensional behavior; these theorems require their own assumptions and are not consequences of Talagrand's inequalities alone.
 
 The mathematical formulation of the AMP algorithm for sparse recovery is outlined below. The critical feature of this algorithm is the inclusion of the \emph{Onsager reaction term}, which corrects for the feedback loop of a coordinate’s own influence on the residual, directly mirroring the physics of spin glasses.
 
 \noindent\textbf{Approximate Message Passing (AMP) Algorithm}\par\smallskip
 \begin{enumerate}
     \item \textbf{Input:} A measurement matrix $A \in \mathbb{R}^{M \times N}$, an observation vector $y \in \mathbb{R}^M$, and a scalar denoiser function $\eta_t: \mathbb{R} \to \mathbb{R}$ (such as the soft thresholding operator $\eta_t(u) = \operatorname{sign}(u) \max(|u| - \tau_t, 0)$).
-    \item \textbf{Initialization:} Set $x^0 = 0 \in \mathbb{R}^N$ and $r^{-1} = 0 \in \mathbb{R}^M$. Set the measurement ratio $\delta = M/N$.
-    \item \textbf{Iterative Loop:} For $t = 0, 1, \dots, T_{max}-1$:
-    \begin{enumerate}
-        \item Compute the derivative of the denoiser, denoted by $\eta'_t$.
-        \item Calculate the Onsager correction term $b_t = \frac{1}{\delta} \langle \eta'_{t-1}(A^T r^{t-1} + x^{t-1}) \rangle$, where $\langle v \rangle = \frac{1}{N} \sum_{i=1}^N v_i$ denotes the empirical average of a vector.
-        \item Update the residual vector with the correction:
-        \[
-        r^t = y - A x^t + b_t r^{t-1}.
-        \]
-        \item Update the signal estimate by denoising the back-projected state:
-        \[
-        x^{t+1} = \eta_t(A^T r^t + x^t).
-        \]
-    \end{enumerate}
-    \item \textbf{Output:} The final reconstructed signal $x^{T_{max}}$.
+    \item \textbf{Scaling assumption:} In the standard state-evolution setting, entries of $A$ are independent with variance $1/M$. Set $\delta=M/N$, $x^0=0$, and $r^0=y$.
+    \item \textbf{Iterate:} For $t=0,1,\ldots,T_{max}-1$, set $z^t=x^t+A^T r^t$ and
+    \[
+    x^{t+1}=\eta_t(z^t),\qquad
+    r^{t+1}=y-Ax^{t+1}+\frac{r^t}{\delta}\left(\frac{1}{N}\sum_{i=1}^N\eta_t'(z_i^t)\right).
+    \]
+    \item \textbf{Output:} The estimate $x^{T_{max}}$.
 \end{enumerate}
 \par\medskip
 
@@ -150,18 +142,10 @@ A spin glass is a magnetic alloy where the magnetic impurities are placed random
 
 \subsection{Talagrand's Concentration Inequality}
 
-For a product probability space $\Omega^n$ and a function $f: \Omega^n \to \mathbb{R}$, Talagrand proved that $f$ is highly concentrated around its median if it is "Lipschitz" in a certain combinatorial sense.
-
-The simplest version: if $f$ depends on each coordinate in a bounded way, then:
-\[
-P(|f - M_f| \geq t) \leq C \exp(-c t^2 / L^2),
-\]
-where $M_f$ is the median of $f$ and $L$ is the Lipschitz constant.
-
-This inequality is remarkably general and applies to functions on the hypercube, on product spaces, and on Gaussian spaces.
+Talagrand proved concentration inequalities for product probability spaces under specific sensitivity conditions. One standard result is the convex-distance inequality: for an event $A$ and the associated convex distance $d_T$, $\mathbb P(A)\,\mathbb P(d_T(X,A)\geq t)\leq e^{-t^2/4}$. Other concentration bounds have different assumptions and scales; bounded-difference inequalities, for example, are a separate result.
 
 \begin{bigidea}
-Talagrand's inequality says: if a random outcome depends on many independent factors, each with limited influence, then the outcome is almost surely close to its average. This tells us why democracy works (many independent votes), why deep learning generalizes (many training examples), and why tall people are rare (height is a sum of many small genetic factors).
+These inequalities show that certain functions of independent random inputs concentrate near a typical value when their sensitivity satisfies the theorem's hypotheses. Applications require checking those hypotheses for the quantity being studied.
 \end{bigidea}
 
 \subsection{The Generic Chaining}
@@ -180,11 +164,7 @@ Imagine measuring a coastline with a ruler. You first use a coarse ruler (miles)
 
 \subsection{The Parisi Formula}
 
-In 1979, Giorgio Parisi proposed a formula for the free energy of the SK model based on a mathematical structure called "replica symmetry breaking." Parisi's formula is:
-\[
-\lim_{N \to \infty} f_N(\beta) = \inf_{m \in [0,1]} \left\{ \frac{\beta^2}{4}(1 - q)^2 + \cdots \right\},
-\]
-involving a functional order parameter $q(x)$ for $x \in [0,1]$.
+In 1979, Giorgio Parisi proposed a variational formula for the free energy of the SK model, based on replica symmetry breaking. In its standard form, the limiting pressure is the infimum of the Parisi functional over probability measures on $[0,1]$. The functional is defined using a nonlinear partial differential equation; its full expression is beyond this overview.
 
 Talagrand proved the Parisi formula in 2006, confirming that Parisi's heuristically derived expression is correct. The proof uses an interpolation method and the theory of Gaussian processes.
 
@@ -192,10 +172,7 @@ Talagrand proved the Parisi formula in 2006, confirming that Parisi's heuristica
 
 \subsection{Talagrand's Concentration Inequality}
 
-Talagrand's inequality is one of the most powerful tools in modern probability:
-\[
-P(|f - \mathbb{E}[f]| \geq t) \leq C \exp(-c t^2 / L^2) \quad \text{(for bounded differences)}.
-\]
+Talagrand's concentration inequalities provide exponential tail bounds under particular product-space sensitivity assumptions. For functions with bounded coordinate differences, McDiarmid's bounded-differences inequality is a related but distinct result.
 
 \subsection{The Generic Chaining and Majorizing Measures}
 
